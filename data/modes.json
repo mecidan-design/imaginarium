@@ -1,0 +1,117 @@
+[
+  {
+    "id": "solo",
+    "name": "Solo Mode",
+    "shortDescription": "One student creates a complete story from the selected cards.",
+    "classroomUse": "Good for quiet writing, speaking practice, or homework.",
+    "requiredCategories": ["starters", "characters", "objects", "states"],
+    "optionalCategories": ["phrases", "plot_twists"],
+    "minimumPlayers": 1,
+    "supportsGroups": false,
+    "defaultRoundMinutes": 8,
+    "instructions": [
+      "Give the story a title.",
+      "Use the starter as the opening idea.",
+      "Make the object important.",
+      "Show or explain the state."
+    ]
+  },
+  {
+    "id": "pass_along",
+    "name": "Pass-Along Mode",
+    "shortDescription": "Students add to the same story one turn at a time.",
+    "classroomUse": "Good for pairs, small groups, and collaborative speaking.",
+    "requiredCategories": ["starters", "characters", "objects", "phrases"],
+    "optionalCategories": ["states", "plot_twists"],
+    "minimumPlayers": 2,
+    "supportsGroups": true,
+    "defaultRoundMinutes": 10,
+    "instructions": [
+      "The first student starts the story.",
+      "Each next student adds one sentence or short part.",
+      "The phrase card must be used exactly.",
+      "The group gives the story a title."
+    ]
+  },
+  {
+    "id": "echo",
+    "name": "Echo Mode",
+    "shortDescription": "Students repeat and extend a story pattern.",
+    "classroomUse": "Good for confidence, rhythm, pronunciation, and A2 sentence practice.",
+    "requiredCategories": ["characters", "objects", "phrases"],
+    "optionalCategories": ["states", "starters"],
+    "minimumPlayers": 1,
+    "supportsGroups": true,
+    "defaultRoundMinutes": 6,
+    "instructions": [
+      "One student says a simple sentence.",
+      "The next student repeats the idea and adds a detail.",
+      "Keep the language clear and A2-friendly."
+    ]
+  },
+  {
+    "id": "reverse_ending",
+    "name": "Reverse Ending Mode",
+    "shortDescription": "Students invent the ending first, then explain how the story got there.",
+    "classroomUse": "Good for creative reasoning and cause-and-effect language.",
+    "requiredCategories": ["plot_twists", "characters", "objects", "states"],
+    "optionalCategories": ["phrases", "starters"],
+    "minimumPlayers": 1,
+    "supportsGroups": true,
+    "defaultRoundMinutes": 8,
+    "instructions": [
+      "Start by imagining the ending.",
+      "Work backward to explain what happened.",
+      "Avoid simple endings where the main character dies."
+    ]
+  },
+  {
+    "id": "free",
+    "name": "Free Mode",
+    "shortDescription": "Students choose how to use the cards.",
+    "classroomUse": "Good when the teacher wants flexible creative play.",
+    "requiredCategories": ["characters", "objects"],
+    "optionalCategories": ["phrases", "plot_twists", "states", "starters"],
+    "minimumPlayers": 1,
+    "supportsGroups": true,
+    "defaultRoundMinutes": 10,
+    "instructions": [
+      "Choose a title.",
+      "Use at least two cards.",
+      "Tell, write, draw, or act the story."
+    ]
+  },
+  {
+    "id": "drawing",
+    "name": "Drawing Mode",
+    "shortDescription": "Students draw a scene inspired by the cards, then explain it.",
+    "classroomUse": "Good for visual learners and lower-pressure speaking.",
+    "requiredCategories": ["characters", "objects", "states"],
+    "optionalCategories": ["starters", "plot_twists", "phrases"],
+    "minimumPlayers": 1,
+    "supportsGroups": true,
+    "defaultRoundMinutes": 12,
+    "instructions": [
+      "Draw one important scene.",
+      "Give the drawing a title.",
+      "Explain how each card appears in the picture."
+    ]
+  },
+  {
+    "id": "acting",
+    "name": "Acting Mode",
+    "shortDescription": "Students act out a short scene using the cards.",
+    "classroomUse": "Good for movement, speaking, and playful classroom energy.",
+    "requiredCategories": ["characters", "objects", "phrases", "states"],
+    "optionalCategories": ["starters", "plot_twists"],
+    "minimumPlayers": 2,
+    "supportsGroups": true,
+    "defaultRoundMinutes": 8,
+    "instructions": [
+      "Give the scene a title.",
+      "Use the phrase exactly.",
+      "Show the state with voice, face, or movement.",
+      "Make the object important in the action."
+    ]
+  }
+]

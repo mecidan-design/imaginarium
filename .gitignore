@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build outputs & portable bundles
+dist/
+portable-demo/
+portable-demo-mac/
+Imaginarium - Aula (un solo archivo).html
+
+# Logs, local outputs & env secrets
+logs/
+Output/
+.env
+.env.local
+.env.*.local
+worker/.dev.vars
+worker/.wrangler/
+
+# Legacy backup files
+*.bak-*
+
+# Raw high-res source scans (keep safely on local disk; web-optimized WebPs live in src/assets/cards/)
+Characters/
+Objects/
+Phrases/
+Plot Twists/
+Starters/
+States/
+Rules/
+Backup/
+Instructions/
+public/assets/cards/
+
+# Editor / OS
+.DS_Store
+Thumbs.db

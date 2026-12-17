@@ -1,0 +1,257 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Nunito', sans-serif;
+    background-color: #FFF7EC;
+    color: #2D1A0E;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fredoka One', cursive;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  :focus-visible {
+    outline: 3px solid #E8640A;
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+}
+
+@layer components {
+
+  /* ══════════════════════════════
+     PAPER BACKGROUND
+  ══════════════════════════════ */
+  .bg-paper {
+    background-color: #FFF7EC;
+    background-image:
+      radial-gradient(circle at 12% 88%, rgba(245, 158, 11, 0.08) 0%, transparent 45%),
+      radial-gradient(circle at 88% 12%, rgba(92, 158, 95, 0.07) 0%, transparent 45%),
+      radial-gradient(circle at 50% 50%, rgba(232, 100, 10, 0.04) 0%, transparent 55%),
+      radial-gradient(circle at 72% 78%, rgba(124, 58, 237, 0.04) 0%, transparent 40%);
+  }
+
+  /* ══════════════════════════════
+     BUTTONS
+  ══════════════════════════════ */
+  .btn-pill {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-body text-lg leading-none transition-all duration-150 cursor-pointer select-none;
+    font-weight: 800;
+  }
+
+  .btn-pill:active {
+    transform: scale(0.95);
+  }
+
+  .btn-primary {
+    @apply btn-pill text-white shadow-warm;
+    background: linear-gradient(150deg, #F07820 0%, #D95808 100%);
+    border: none;
+    letter-spacing: 0.01em;
+  }
+
+  .btn-primary:hover {
+    background: linear-gradient(150deg, #E56A14 0%, #C44800 100%);
+    @apply shadow-warm-lg;
+    transform: translateY(-1px);
+  }
+
+  .btn-primary:active {
+    transform: scale(0.95) translateY(0);
+  }
+
+  .btn-secondary {
+    @apply btn-pill bg-white text-ink border-2 border-paper-200;
+    box-shadow: 0 2px 8px rgba(45, 26, 14, 0.08);
+  }
+
+  .btn-secondary:hover {
+    @apply bg-paper-100 border-paper-300;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(45, 26, 14, 0.12);
+  }
+
+  .btn-secondary:active {
+    transform: scale(0.95) translateY(0);
+  }
+
+  .btn-sage {
+    @apply btn-pill text-white;
+    background: linear-gradient(150deg, #68B36B 0%, #4A8D4D 100%);
+  }
+
+  .btn-sage:hover {
+    background: linear-gradient(150deg, #5EA862 0%, #3E7940 100%);
+    transform: translateY(-1px);
+  }
+
+  .btn-purple {
+    @apply btn-pill bg-machine-purple text-white;
+  }
+
+  /* ══════════════════════════════
+     CARD PANEL  — general panels with hover lift
+  ══════════════════════════════ */
+  .card-panel {
+    @apply bg-white rounded-3xl border border-paper-200 overflow-hidden;
+    box-shadow: 0 2px 14px -2px rgba(45, 26, 14, 0.12), 0 1px 0 rgba(255,255,255,0.9) inset;
+    transition: box-shadow 0.18s ease, transform 0.18s ease;
+  }
+
+  .card-panel:hover {
+    box-shadow: 0 8px 28px -4px rgba(45, 26, 14, 0.22), 0 1px 0 rgba(255,255,255,0.9) inset;
+    transform: translateY(-2px);
+  }
+
+  /* ══════════════════════════════
+     STORY CARD  — card-deck items
+  ══════════════════════════════ */
+  .story-card {
+    @apply card-panel flex flex-col cursor-pointer;
+    min-height: 220px;
+    border: 1.5px solid #EDCFA0;
+  }
+
+  .story-card:hover {
+    border-color: #D97706;
+  }
+
+  /* ══════════════════════════════
+     PAPER PANEL  — info / notes panels
+  ══════════════════════════════ */
+  .paper-panel {
+    @apply rounded-3xl border-2 border-paper-200 p-5;
+    background-color: #FFF7EC;
+    background-image:
+      radial-gradient(circle at 90% 10%, rgba(245, 158, 11, 0.06) 0%, transparent 60%),
+      radial-gradient(circle at 10% 90%, rgba(232, 100, 10, 0.05) 0%, transparent 60%);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.7);
+  }
+
+  /* ══════════════════════════════
+     SECTION TITLE
+  ══════════════════════════════ */
+  .section-title {
+    @apply font-display text-2xl text-ink;
+  }
+
+  /* ══════════════════════════════
+     NAV BAR
+  ══════════════════════════════ */
+  .nav-bar {
+    @apply fixed bottom-0 left-0 right-0 bg-white flex items-center justify-around px-2 py-2 z-50;
+    padding-bottom: env(safe-area-inset-bottom, 8px);
+    border-top: 2px solid #EDCFA0;
+    box-shadow: 0 -4px 20px rgba(45, 26, 14, 0.08);
+  }
+
+  .nav-item {
+    @apply flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-2xl text-ink-muted transition-all duration-150 cursor-pointer;
+    font-size: 0.68rem;
+    font-weight: 800;
+    font-family: 'Nunito', sans-serif;
+    min-width: 56px;
+  }
+
+  .nav-item.active {
+    @apply text-white;
+    background: linear-gradient(150deg, #F07820 0%, #D95808 100%);
+    box-shadow: 0 3px 10px rgba(232, 100, 10, 0.4);
+  }
+
+  .nav-item:hover:not(.active) {
+    @apply bg-paper-100;
+  }
+
+  /* ══════════════════════════════
+     CATEGORY BADGE
+  ══════════════════════════════ */
+  .category-badge {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-body border;
+    font-weight: 700;
+  }
+
+  /* ══════════════════════════════
+     CONSTRAINT ITEM
+  ══════════════════════════════ */
+  .constraint-item {
+    @apply flex items-start gap-3 px-4 py-3 rounded-2xl border;
+    background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 100%);
+    border-color: #FDE68A;
+    box-shadow: 0 1px 4px rgba(245, 158, 11, 0.12);
+  }
+
+  /* ══════════════════════════════
+     DICE
+  ══════════════════════════════ */
+  .dice-face {
+    @apply w-16 h-16 rounded-2xl bg-white border-2 border-paper-200 flex items-center justify-center shadow-card;
+    font-size: 1.75rem;
+  }
+
+  /* ══════════════════════════════
+     SCROLL AREA
+  ══════════════════════════════ */
+  .scroll-area {
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #EDCFA0 transparent;
+  }
+
+  .scroll-area::-webkit-scrollbar { width: 5px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #EDCFA0; border-radius: 3px; }
+
+  /* ══════════════════════════════
+     ANIMATION HELPERS
+  ══════════════════════════════ */
+  .animate-bob         { animation: bob 4s ease-in-out infinite; }
+  .animate-drift       { animation: drift 8s ease-in-out infinite; }
+  .animate-glide       { animation: glide 6s ease-in-out infinite; }
+  .animate-float-slow  { animation: float 5s ease-in-out infinite; }
+  .animate-dice-bounce { animation: dice-bounce 0.15s ease-in-out; }
+  .animate-card-pop    { animation: card-pop 0.25s cubic-bezier(0.34, 1.56, 0.64, 1); }
+  .animate-number-pop  { animation: number-pop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); }
+  .animate-slide-up    { animation: slide-up 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); }
+
+  /* ══════════════════════════════
+     APP FOOTER
+  ══════════════════════════════ */
+  .app-footer {
+    @apply flex flex-col items-center gap-1 pt-3 pb-4 px-4;
+    background: linear-gradient(to bottom, #FFF7EC, #F5E5CC);
+    border-top: 1px solid #EDCFA0;
+  }
+}
+
+@layer utilities {
+  .text-balance    { text-wrap: balance; }
+  .border-wobble   { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+  .border-wobble-2 { border-radius: 50% 50% 30% 70% / 50% 70% 30% 50%; }
+}
+
+/* ══════════════════════════════
+   PROJECTOR MODE
+══════════════════════════════ */
+.projector-mode {
+  background: #1A0E06;
+  color: #FFF7EC;
+}
+
+/* ══════════════════════════════
+   REDUCED MOTION
+══════════════════════════════ */
+@media (prefers-reduced-motion: reduce) {
+  .animate-bounce-slow, .animate-wiggle, .animate-float,
+  .animate-float-slow, .animate-spin-slow, .animate-bob,
+  .animate-drift, .animate-glide {
+    animation: none;
+  }
+}

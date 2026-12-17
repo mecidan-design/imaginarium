@@ -1,0 +1,41 @@
+{
+  "name": "mr-teacherdans-imaginarium-machine",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first storytelling game foundation for A2 English learners.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.app.json && vite build",
+    "preview": "vite preview",
+    "demo:windows": "npm run build && node scripts/create-windows-demo.mjs",
+    "demo:mac": "npm run build && node scripts/create-mac-demo.mjs",
+    "email-server": "node server/email-server.mjs",
+    "rebuild:cards": "node scripts/rebuild-cards-json.mjs",
+    "validate": "node scripts/validate-project.mjs",
+    "organize:dry-run": "node scripts/organize-cards.mjs --dry-run",
+    "organize": "node scripts/organize-cards.mjs",
+    "test:docx": "node scripts/test-docx-generation.mjs",
+    "test:save-email-flow": "node scripts/test-save-story-email-flow.mjs",
+    "build:single": "tsc -p tsconfig.app.json && vite build --config vite.config.single.ts"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.27.0"
+  },
+  "optionalDependencies": {
+    "nodemailer": "^6.9.16"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.6.0",
+    "vite": "^5.4.10",
+    "vite-plugin-singlefile": "^2.0.3"
+  }
+}

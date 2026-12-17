@@ -1,0 +1,17 @@
+{
+  "id": "session-example",
+  "modeId": "solo",
+  "title": "Untitled Imaginarium Story",
+  "selectedCards": [],
+  "rules": {
+    "everyStoryNeedsTitle": true,
+    "phrasesMustBeExact": true,
+    "avoidSimplisticDeathEndings": true
+  },
+  "constraints": [
+    "Every story needs a title.",
+    "Use the Starter card as the opening idea.",
+    "Make the Object card matter in the story."
+  ],
+  "notes": "This is only an example shape for frontend builders."
+}

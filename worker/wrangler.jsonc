@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "imaginarium-ai-spark",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-17",
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
+  },
+  // Non-secret runtime configuration.
+  // NEVER put GEMINI_API_KEY here!
+  // Production secret: `npx wrangler secret put GEMINI_API_KEY`
+  // Local dev secret:  create `worker/.dev.vars` with `GEMINI_API_KEY=your-key`
+  "vars": {
+    "GEMINI_MODEL": "gemini-2.5-flash",
+    "ALLOWED_ORIGINS": "https://mecidesign.com,https://mecidan-design.github.io,http://localhost:5173,http://localhost:3001"
+  }
+}

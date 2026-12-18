@@ -1,20 +1,19 @@
-import React, { useState, useEffect, useCallback } from 'react'
+import React, { useCallback, useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useGame } from '../context/GameContext'
-import { CATEGORY_STRIP_COLOR } from '../components/CategoryBadge'
-import type { SelectedCard } from '../types'
+import { DECK_THEMES } from '../config/theme'
+import { GAME_MODES } from '../config/gameModes'
 import { resolveCardImage } from '../services/cardImages'
+import type { SelectedCard } from '../types'
 
 type ProjectorView = 'title' | 'cards' | 'rules' | 'instructions'
-
 const VIEW_ORDER: ProjectorView[] = ['title', 'cards', 'rules', 'instructions']
 
 export function ProjectorModeScreen() {
   const navigate = useNavigate()
   const { currentSession } = useGame()
-  const [view, setView] = useState<ProjectorView>('title')
+  const [view, setView] = useState<ProjectorView>('cards')
   const [cardIndex, setCardIndex] = useState(0)
-  const [imgError, setImgError] = useState(false)
   const [isFullscreen, setIsFullscreen] = useState(false)
 
   function toggleFullscreen() {
@@ -26,37 +25,44 @@ export function ProjectorModeScreen() {
   }
 
   useEffect(() => {
-    function onFsChange() { setIsFullscreen(!!document.fullscreenElement) }
+    function onFsChange() {
+      setIsFullscreen(!!document.fullscreenElement)
+    }
     document.addEventListener('fullscreenchange', onFsChange)
     return () => document.removeEventListener('fullscreenchange', onFsChange)
   }, [])
 
-  const handleKey = useCallback((e: KeyboardEvent) => {
-    if (!currentSession) return
-    const cards = currentSession.selectedCards
-    if (e.key === 'ArrowRight') {
-      if (view === 'cards') {
-        if (cardIndex < cards.length - 1) { setCardIndex(i => i + 1); setImgError(false) }
-        else { setView('rules') }
-      } else {
-        const idx = VIEW_ORDER.indexOf(view)
-        if (idx < VIEW_ORDER.length - 1) setView(VIEW_ORDER[idx + 1])
-      }
-    } else if (e.key === 'ArrowLeft') {
-      if (view === 'cards') {
-        if (cardIndex > 0) { setCardIndex(i => i - 1); setImgError(false) }
-        else { setView('title') }
-      } else {
-        const idx = VIEW_ORDER.indexOf(view)
-        if (idx > 0) setView(VIEW_ORDER[idx - 1])
-      }
-    } else if (e.key === '1') setView('title')
-    else if (e.key === '2') { setView('cards'); setCardIndex(0); setImgError(false) }
-    else if (e.key === '3') setView('rules')
-    else if (e.key === '4') setView('instructions')
-    else if (e.key === 'f' || e.key === 'F') toggleFullscreen()
-    else if (e.key === 'Escape' && !document.fullscreenElement) navigate('/play')
-  }, [view, cardIndex, currentSession, navigate])
+  const handleKey = useCallback(
+    (e: KeyboardEvent) => {
+      if (!currentSession) return
+      const cards = currentSession.selectedCards
+      if (e.key === 'ArrowRight') {
+        if (view === 'cards') {
+          if (cardIndex < cards.length - 1) setCardIndex(i => i + 1)
+          else setView('rules')
+        } else {
+          const idx = VIEW_ORDER.indexOf(view)
+          if (idx < VIEW_ORDER.length - 1) setView(VIEW_ORDER[idx + 1])
+        }
+      } else if (e.key === 'ArrowLeft') {
+        if (view === 'cards') {
+          if (cardIndex > 0) setCardIndex(i => i - 1)
+          else setView('title')
+        } else {
+          const idx = VIEW_ORDER.indexOf(view)
+          if (idx > 0) setView(VIEW_ORDER[idx - 1])
+        }
+      } else if (e.key === '1') setView('title')
+      else if (e.key === '2') {
+        setView('cards')
+        setCardIndex(0)
+      } else if (e.key === '3') setView('rules')
+      else if (e.key === '4') setView('instructions')
+      else if (e.key === 'f' || e.key === 'F') toggleFullscreen()
+      else if (e.key === 'Escape' && !document.fullscreenElement) navigate('/play')
+    },
+    [view, cardIndex, currentSession, navigate]
+  )
 
   useEffect(() => {
     window.addEventListener('keydown', handleKey)
@@ -65,245 +71,231 @@ export function ProjectorModeScreen() {
 
   if (!currentSession) {
     return (
-      <div className="min-h-screen bg-ink flex flex-col items-center justify-center gap-6 text-paper-100">
-        <span className="text-7xl">📽</span>
-        <h2 className="font-display text-4xl">No active game</h2>
-        <button onClick={() => navigate('/modes')} className="btn-primary text-xl py-5 px-10">
-          Start a game first
-        </button>
+      <div className="min-h-screen bg-[#1C120B] text-paper-100 flex flex-col">
+        <div className="flex-1 flex flex-col items-center justify-center gap-5 p-6 text-center">
+          <span className="text-7xl">📽</span>
+          <h2 className="font-display text-4xl">No active story on the table</h2>
+          <button
+            type="button"
+            onClick={() => navigate('/modes')}
+            className="btn-primary text-lg py-3.5 px-8"
+          >
+            Start a Game First
+          </button>
+        </div>
+        <footer className="w-full text-center py-2.5 text-xs font-body text-paper-300/60 border-t border-white/10">
+          <a
+            href="https://mecidan-design.github.io/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: 'inherit', textDecoration: 'none' }}
+          >
+            Created by Prof. Dan Mecikovsky
+          </a>
+        </footer>
       </div>
     )
   }
 
-  const session = currentSession
-  const cards = session.selectedCards
+  const cards = currentSession.selectedCards
   const currentCard: SelectedCard | undefined = cards[cardIndex]
-
-  const modeEmojis: Record<string, string> = {
-    solo: '✏️', pass_along: '🔄', echo: '🔁',
-    reverse_ending: '⏪', free: '🎨', drawing: '🖍️', acting: '🎭',
-  }
+  const mode = GAME_MODES.find(m => m.id === currentSession.modeId)
 
   return (
-    <div className="min-h-screen bg-[#1A0E06] text-paper-100 flex flex-col" style={{ fontFamily: 'Fredoka One, cursive' }}>
-
-      {/* Top bar */}
-      <div className="flex items-center justify-between px-6 py-3 bg-black/40 border-b border-white/10 flex-shrink-0">
+    <div
+      className="h-screen overflow-hidden text-paper-100 flex flex-col"
+      style={{
+        background: 'radial-gradient(circle at 50% 20%, #342114 0%, #1A1009 75%)',
+      }}
+    >
+      {/* Top Bar */}
+      <div className="flex items-center justify-between px-4 py-2 bg-black/35 border-b border-white/10 gap-2 flex-shrink-0">
         <button
+          type="button"
           onClick={() => navigate('/play')}
-          className="text-sm text-paper-200 hover:text-white border border-white/20 rounded-full px-4 py-1.5 font-body font-extrabold transition-colors"
+          className="text-xs sm:text-sm text-paper-200 hover:text-white border border-white/20 rounded-full px-4 py-1.5 font-body font-extrabold"
         >
-          ← Exit
+          ← Back to Table
         </button>
 
-        <div className="flex gap-2">
+        <div className="flex gap-1.5 flex-wrap">
           {VIEW_ORDER.map((v, i) => (
             <button
               key={v}
-              onClick={() => { setView(v); if (v === 'cards') { setCardIndex(0); setImgError(false) } }}
-              className={`text-sm px-4 py-1.5 rounded-full font-body font-extrabold transition-all capitalize ${
+              type="button"
+              onClick={() => {
+                setView(v)
+                if (v === 'cards') setCardIndex(0)
+              }}
+              className={`text-xs sm:text-sm px-3.5 py-1.5 rounded-full font-body font-extrabold transition-all ${
                 view === v
-                  ? 'bg-machine-amber text-ink'
+                  ? 'bg-deck-object text-ink shadow-md'
                   : 'text-paper-200 hover:text-white border border-white/20'
               }`}
             >
-              <span className="text-xs opacity-60 mr-1">{i + 1}</span>
-              {v === 'title' ? '🏷 Title' : v === 'cards' ? '🃏 Cards' : v === 'rules' ? '📌 Rules' : '📋 How to Play'}
+              <span className="opacity-60 mr-1">{i + 1}</span>
+              {v === 'title'
+                ? '🏷 Title'
+                : v === 'cards'
+                  ? '🃏 Cards'
+                  : v === 'rules'
+                    ? '📌 Rules'
+                    : '📋 How to Play'}
             </button>
           ))}
         </div>
 
         <button
+          type="button"
           onClick={toggleFullscreen}
-          className="text-sm text-paper-200 hover:text-white border border-white/20 rounded-full px-4 py-1.5 font-body font-extrabold transition-colors"
-          title="Toggle fullscreen (F)"
+          className="text-xs sm:text-sm text-paper-200 hover:text-white border border-white/20 rounded-full px-4 py-1.5 font-body font-extrabold"
         >
           {isFullscreen ? '⊠ Exit Full' : '⛶ Fullscreen'}
         </button>
       </div>
 
-      {/* Main content */}
-      <div className="flex-1 flex flex-col items-center justify-center px-8 py-6 gap-6">
-
-        {/* TITLE VIEW */}
+      {/* Stage */}
+      <div className="flex-1 min-h-0 flex flex-col items-center justify-center px-6 py-3 gap-3 overflow-y-auto">
         {view === 'title' && (
           <div className="text-center max-w-3xl animate-card-pop">
-            <p className="text-machine-amber text-base font-body font-extrabold uppercase tracking-widest mb-5">
-              ✦ Mr TeacherDan's Imaginarium Machine ✦
+            <p className="text-deck-object text-sm font-body font-extrabold uppercase tracking-widest mb-4">
+              ✦ Mr TeacherDan&apos;s Imaginarium Machine ✦
             </p>
             <h1
               className="font-display text-white leading-tight"
-              style={{ fontSize: 'clamp(3.5rem, 10vw, 7rem)' }}
+              style={{ fontSize: 'clamp(2.8rem, 8vw, 5.8rem)' }}
             >
-              {session.title}
+              {currentSession.title || 'Story in Progress'}
             </h1>
-            {session.studentName && (
-              <p className="text-paper-100 text-2xl font-body font-extrabold mt-4">
-                Student's name: {session.studentName}
+            {currentSession.studentName && (
+              <p className="text-paper-200 text-2xl font-body font-bold mt-4">
+                by {currentSession.studentName}
               </p>
             )}
-            <div className="flex items-center justify-center gap-4 mt-8 flex-wrap">
-              <span className="bg-white/10 border border-white/20 rounded-full px-6 py-2.5 text-base font-body font-extrabold">
-                {modeEmojis[session.modeId]} {session.modeId.replace(/_/g, ' ')}
+            <div className="flex items-center justify-center gap-3 mt-7 flex-wrap">
+              <span className="bg-white/10 border border-white/20 rounded-full px-5 py-2 text-sm font-body font-extrabold">
+                🎭 {mode?.name ?? currentSession.modeId}
               </span>
-              <span className="bg-white/10 border border-white/20 rounded-full px-6 py-2.5 text-base font-body font-extrabold">
+              <span className="bg-white/10 border border-white/20 rounded-full px-5 py-2 text-sm font-body font-extrabold">
                 🃏 {cards.length} cards
               </span>
+              <span className="bg-white/10 border border-white/20 rounded-full px-5 py-2 text-sm font-body font-extrabold">
+                📚 Level {currentSession.cefrLevel ?? 'A2'}
+              </span>
             </div>
-            <p className="text-paper-300/50 text-sm font-body mt-8">Press → or click <strong>Cards</strong> to begin</p>
           </div>
         )}
 
-        {/* CARDS VIEW */}
-        {view === 'cards' && (
-          <div className="w-full max-w-lg flex flex-col items-center gap-6 animate-card-pop">
-            {currentCard && (
-              <div className="bg-white rounded-3xl overflow-hidden shadow-warm-lg w-full max-w-sm">
-                <div className={`h-3 w-full ${CATEGORY_STRIP_COLOR[currentCard.card.category]}`} />
-                <div className="p-5">
-                  {!imgError ? (
-                    <img
-                      src={resolveCardImage(currentCard.card.image)}
-                      alt={currentCard.card.text ?? `${currentCard.card.category} card`}
-                      className="w-full object-contain rounded-2xl"
-                      style={{ maxHeight: '60vh' }}
-                      onError={() => setImgError(true)}
-                    />
-                  ) : (
-                    <div className="h-64 flex items-center justify-center text-8xl">
-                      {getCategoryEmoji(currentCard.card.category)}
-                    </div>
-                  )}
-                  {currentCard.card.text && (
-                    <p className="font-body font-extrabold text-rose-800 text-2xl text-center mt-5 leading-snug">
-                      "{currentCard.card.text}"
-                    </p>
-                  )}
-                  <div className="flex justify-center mt-4">
-                    <span className="bg-ink/10 text-ink rounded-full px-5 py-1.5 text-base font-body font-extrabold capitalize">
-                      {currentCard.card.category.replace('_', ' ')}
-                    </span>
-                  </div>
-                </div>
-              </div>
+        {view === 'cards' && currentCard && (
+          <div className="flex flex-col items-center gap-3 animate-card-pop max-w-xl w-full">
+            <div className="h-[52vh] max-h-[440px] aspect-[2/3] rounded-3xl overflow-hidden shadow-2xl border-2 border-white/15 bg-paper-50">
+              <img
+                src={resolveCardImage(currentCard.card.image)}
+                alt={currentCard.card.text ?? currentCard.category}
+                className="w-full h-full object-cover"
+              />
+            </div>
+
+            {currentCard.card.promptHint && (
+              <p className="text-center font-body text-lg text-paper-200 max-w-lg">
+                💡 {currentCard.card.promptHint}
+              </p>
             )}
 
-            {/* Navigation */}
-            <div className="flex items-center gap-5">
+            <div className="flex items-center gap-4">
               <button
-                onClick={() => { setCardIndex(i => Math.max(0, i - 1)); setImgError(false) }}
+                type="button"
+                onClick={() => setCardIndex(i => Math.max(0, i - 1))}
                 disabled={cardIndex === 0}
-                className="w-14 h-14 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors disabled:opacity-25 text-3xl"
+                className="w-12 h-12 rounded-full bg-white/10 border border-white/20 text-2xl disabled:opacity-25 hover:bg-white/20"
               >
                 ‹
               </button>
-              <div className="flex gap-2.5">
-                {cards.map((_, i) => (
-                  <button
-                    key={i}
-                    onClick={() => { setCardIndex(i); setImgError(false) }}
-                    className={`rounded-full transition-all ${
-                      i === cardIndex ? 'bg-machine-amber w-5 h-5 scale-125' : 'bg-white/30 hover:bg-white/50 w-3.5 h-3.5'
-                    }`}
-                  />
-                ))}
-              </div>
+              <span className="font-body font-extrabold text-sm text-paper-200">
+                {DECK_THEMES[currentCard.category].emoji} {DECK_THEMES[currentCard.category].label}{' '}
+                · Card {cardIndex + 1} / {cards.length}
+              </span>
               <button
-                onClick={() => { setCardIndex(i => Math.min(cards.length - 1, i + 1)); setImgError(false) }}
+                type="button"
+                onClick={() => setCardIndex(i => Math.min(cards.length - 1, i + 1))}
                 disabled={cardIndex === cards.length - 1}
-                className="w-14 h-14 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors disabled:opacity-25 text-3xl"
+                className="w-12 h-12 rounded-full bg-white/10 border border-white/20 text-2xl disabled:opacity-25 hover:bg-white/20"
               >
                 ›
               </button>
             </div>
-            <p className="text-paper-200 text-base font-body">Card {cardIndex + 1} of {cards.length} · ← → to navigate</p>
           </div>
         )}
 
-        {/* RULES VIEW */}
         {view === 'rules' && (
-          <div className="w-full max-w-2xl flex flex-col gap-5 animate-card-pop">
-            <h2 className="font-display text-5xl text-machine-amber text-center">Story Rules</h2>
-            <div className="flex flex-col gap-3">
-              {session.constraints.map((constraint, i) => (
-                <div key={i} className="flex items-start gap-5 bg-white/5 border border-white/10 rounded-2xl p-5">
-                  <span className="text-machine-amber text-3xl flex-shrink-0 font-display leading-none mt-1">{i + 1}.</span>
-                  <p className="font-body text-white text-xl leading-snug">{constraint}</p>
-                </div>
-              ))}
-            </div>
+          <div className="w-full max-w-2xl flex flex-col gap-4 animate-card-pop">
+            <h2 className="font-display text-4xl text-deck-object text-center">Story Rules</h2>
+            {currentSession.constraints.map((c, i) => (
+              <div
+                key={i}
+                className="flex items-start gap-4 bg-white/5 border border-white/15 rounded-2xl p-4"
+              >
+                <span className="font-display text-2xl text-deck-object">{i + 1}.</span>
+                <p className="font-body text-lg text-white leading-snug">{c}</p>
+              </div>
+            ))}
           </div>
         )}
 
-        {/* INSTRUCTIONS VIEW */}
         {view === 'instructions' && (
-          <div className="w-full max-w-2xl flex flex-col gap-5 animate-card-pop">
-            <h2 className="font-display text-5xl text-machine-amber text-center">
-              {modeEmojis[session.modeId]} How to Play
+          <div className="w-full max-w-2xl flex flex-col gap-4 animate-card-pop">
+            <h2 className="font-display text-4xl text-deck-object text-center">
+              {mode?.name ?? 'How to Play'}
             </h2>
-            <div className="flex flex-col gap-3">
-              {getModeInstructions(session.modeId).map((inst, i) => (
-                <div key={i} className="flex items-start gap-5 bg-white/5 border border-white/10 rounded-2xl p-6">
-                  <span className="w-12 h-12 rounded-full bg-machine-orange flex items-center justify-center font-display text-2xl flex-shrink-0">
-                    {i + 1}
-                  </span>
-                  <p className="font-body text-white text-2xl leading-snug mt-1.5">{inst}</p>
-                </div>
-              ))}
-            </div>
+            {(mode?.instructions ?? []).map((inst, i) => (
+              <div
+                key={i}
+                className="flex items-start gap-4 bg-white/5 border border-white/15 rounded-2xl p-4"
+              >
+                <span className="w-10 h-10 rounded-full bg-deck-starter flex items-center justify-center font-display text-xl flex-shrink-0">
+                  {i + 1}
+                </span>
+                <p className="font-body text-xl text-white leading-snug pt-1">{inst}</p>
+              </div>
+            ))}
           </div>
         )}
       </div>
 
-      {/* Bottom card strip */}
-      {view !== 'title' && (
-        <div className="flex items-center justify-center gap-2 px-6 py-3 bg-black/40 border-t border-white/10 overflow-x-auto flex-shrink-0">
-          {cards.map(({ card }, i) => (
-            <button
-              key={card.id}
-              onClick={() => { setCardIndex(i); setImgError(false); setView('cards') }}
-              className={`w-14 h-14 rounded-xl overflow-hidden border-2 flex-shrink-0 transition-all ${
-                i === cardIndex && view === 'cards'
-                  ? 'border-machine-amber scale-110 shadow-warm'
-                  : 'border-white/20 hover:border-white/50'
-              }`}
-            >
-              <img
-                src={resolveCardImage(card.image)}
-                alt=""
-                className="w-full h-full object-contain bg-white/10"
-                onError={(e) => { (e.target as HTMLImageElement).style.display = 'none' }}
-              />
-            </button>
-          ))}
-        </div>
-      )}
-
-      {/* Keyboard hint bar */}
-      <div className="text-center py-1.5 bg-black/60 text-paper-300/40 text-xs font-body">
-        ← → navigate · 1-4 switch view · F fullscreen · Esc exit
+      {/* Bottom Thumbnail Strip */}
+      <div className="flex items-center justify-center gap-2 px-4 py-2.5 bg-black/35 border-t border-white/10 overflow-x-auto">
+        {cards.map(({ card }, i) => (
+          <button
+            key={card.id}
+            type="button"
+            onClick={() => {
+              setCardIndex(i)
+              setView('cards')
+            }}
+            className={`w-10 h-14 rounded-lg overflow-hidden border-2 flex-shrink-0 transition-all ${
+              i === cardIndex && view === 'cards'
+                ? 'border-deck-object scale-110'
+                : 'border-white/20 opacity-70 hover:opacity-100'
+            }`}
+          >
+            <img src={resolveCardImage(card.image)} alt="" className="w-full h-full object-cover" />
+          </button>
+        ))}
       </div>
+
+      {/* Permanent Mandatory Signature Footer */}
+      <footer className="w-full text-center py-2 px-4 bg-black/55 text-paper-300/60 text-xs font-body flex items-center justify-center gap-4 flex-wrap">
+        <span>← → navigate · 1–4 views · F fullscreen · Esc exit</span>
+        <span>·</span>
+        <a
+          href="https://mecidan-design.github.io/"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{ color: 'inherit', textDecoration: 'none', borderBottom: '1px dotted currentColor' }}
+        >
+          Created by Prof. Dan Mecikovsky
+        </a>
+      </footer>
     </div>
   )
-}
-
-function getCategoryEmoji(category: string): string {
-  const map: Record<string, string> = {
-    characters: '🐾', objects: '📦', phrases: '💬',
-    plot_twists: '⚡', states: '✨', starters: '🌟',
-  }
-  return map[category] ?? '🃏'
-}
-
-function getModeInstructions(modeId: string): string[] {
-  const map: Record<string, string[]> = {
-    solo:           ['Give your story a title.', 'Use the starter as the opening idea.', 'Make the object important.', 'Show or explain the state.'],
-    pass_along:     ['The first student starts the story.', 'Each student adds one sentence.', 'The phrase must be used exactly.', 'Give the story a title together.'],
-    echo:           ['One student says a simple sentence.', 'The next student repeats the idea and adds a detail.', 'Keep the language A2-friendly.'],
-    reverse_ending: ['Start by imagining the ending.', 'Work backward to explain what happened.', 'Avoid simple or lazy endings.'],
-    free:           ['Choose a title.', 'Use at least two cards.', 'Tell, write, draw, or act the story.'],
-    drawing:        ['Draw one important scene.', 'Give the drawing a title.', 'Explain how each card appears in the picture.'],
-    acting:         ['Give the scene a title.', 'Use the phrase card exactly.', 'Show the state with voice, face, or movement.', 'Make the object important.'],
-  }
-  return map[modeId] ?? ['Give your story a title.', 'Use your cards to create a story.']
 }

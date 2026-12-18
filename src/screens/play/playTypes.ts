@@ -1,19 +1,33 @@
-import type { Card, CardCategory, GameMode, SelectedCard, StorySession } from '../../types'
+import type {
+  Card,
+  CardCategory,
+  CardUsageCheck,
+  CefrLevel,
+  DiceFaceId,
+  GameMode,
+  SelectedCard,
+  StoryGenreId,
+  StorySession,
+} from '../../types'
 
 export interface PlayModeProps {
   session: StorySession
-  mode?: GameMode
-  title: string
-  setTitle: (title: string) => void
-  studentName: string
-  setStudentName: (studentName: string) => void
+  mode: GameMode | undefined
+  cefrLevel: CefrLevel
   notes: string
   setNotes: (notes: string) => void
-  sortedSelectedCards: SelectedCard[]
-  selectedCardsByCategory: Record<CardCategory, SelectedCard[]>
-  drawCard: (category: CardCategory) => void
+  cardChecks: CardUsageCheck[]
+  wordCount: number
+  newWordsSinceLastCard: number
+  drawCard: (category: CardCategory) => SelectedCard | null
   removeCard: (cardId: string) => void
+  swapCard: (cardId: string) => void
+  holdCard: (selected: SelectedCard) => void
+  releaseHeldCard: () => void
+  recordDiceRoll: (faceId: DiceFaceId) => void
+  toggleGenre: (genreId: StoryGenreId) => void
+  setDrawingDataUrl: (dataUrl: string) => void
   focusCard: (card: Card) => void
   reshuffle: () => Promise<void>
-  openDice: () => void
+  onFinishStory: () => void
 }

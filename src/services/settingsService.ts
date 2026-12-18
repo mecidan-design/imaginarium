@@ -2,46 +2,53 @@ import type { TeacherSettings, TeacherSettingsRepository } from "../types";
 
 export const TEACHER_SETTINGS_STORAGE_KEY = "imaginarium.teacherSettings";
 
+const DEFAULT_AI_WORKER_URL =
+  (import.meta as ImportMeta & { env?: Record<string, string | undefined> }).env
+    ?.VITE_AI_WORKER_URL?.trim() ?? "";
+
+const DEFAULT_GOOGLE_CLIENT_ID =
+  (import.meta as ImportMeta & { env?: Record<string, string | undefined> }).env
+    ?.VITE_GOOGLE_CLIENT_ID?.trim() ?? "";
+
 export function createDefaultTeacherSettings(): TeacherSettings {
   return {
     teacherEmail: "",
     saveStoryEmailEnabled: true,
+    googleClientId: DEFAULT_GOOGLE_CLIENT_ID,
+    aiWorkerUrl: DEFAULT_AI_WORKER_URL,
+    defaultCefrLevel: "A2",
+    soundEnabled: true,
     updatedAt: new Date().toISOString(),
   };
 }
 
-type BrowserStorage = Pick<Storage, "getItem" | "setItem">;
-
-export class BrowserLocalStorageTeacherSettingsRepository implements TeacherSettingsRepository {
-  constructor(
-    private readonly storage: BrowserStorage = window.localStorage,
-    private readonly storageKey = TEACHER_SETTINGS_STORAGE_KEY
-  ) {}
-
+export class BrowserLocalStorageTeacherSettingsRepository
+  implements TeacherSettingsRepository
+{
   async get(): Promise<TeacherSettings> {
-    const raw = this.storage.getItem(this.storageKey);
-
-    if (!raw) {
-      return createDefaultTeacherSettings();
-    }
-
+    const defaults = createDefaultTeacherSettings();
     try {
+      const raw = localStorage.getItem(TEACHER_SETTINGS_STORAGE_KEY);
+      if (!raw) return defaults;
+      const parsed = JSON.parse(raw) as Partial<TeacherSettings>;
       return {
-        ...createDefaultTeacherSettings(),
-        ...JSON.parse(raw),
+        ...defaults,
+        ...parsed,
+        googleClientId: parsed.googleClientId || defaults.googleClientId,
+        aiWorkerUrl: parsed.aiWorkerUrl || defaults.aiWorkerUrl,
       };
     } catch {
-      return createDefaultTeacherSettings();
+      return defaults;
     }
   }
 
   async save(settings: TeacherSettings): Promise<void> {
-    const updated: TeacherSettings = {
-      ...settings,
-      teacherEmail: settings.teacherEmail.trim(),
-      updatedAt: new Date().toISOString(),
-    };
-
-    this.storage.setItem(this.storageKey, JSON.stringify(updated, null, 2));
+    localStorage.setItem(
+      TEACHER_SETTINGS_STORAGE_KEY,
+      JSON.stringify({
+        ...settings,
+        updatedAt: new Date().toISOString(),
+      })
+    );
   }
 }

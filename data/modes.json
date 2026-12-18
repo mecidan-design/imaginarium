@@ -2,116 +2,120 @@
   {
     "id": "solo",
     "name": "Solo Mode",
-    "shortDescription": "One student creates a complete story from the selected cards.",
-    "classroomUse": "Good for quiet writing, speaking practice, or homework.",
-    "requiredCategories": ["starters", "characters", "objects", "states"],
-    "optionalCategories": ["phrases", "plot_twists"],
+    "shortDescription": "Start with a Starter & Character, roll the Story Die turn by turn, and weave your own complete tale.",
+    "classroomUse": "Ideal for independent creative writing, homework, or guided storytelling.",
+    "requiredCategories": ["starters", "characters"],
+    "optionalCategories": ["objects", "states", "phrases", "plot_twists"],
     "minimumPlayers": 1,
     "supportsGroups": false,
-    "defaultRoundMinutes": 8,
+    "defaultRoundMinutes": 10,
     "instructions": [
-      "Give the story a title.",
-      "Use the starter as the opening idea.",
-      "Make the object important.",
-      "Show or explain the state."
+      "Begin with 1 Starter card and 1 Character card.",
+      "Roll the Story Die to draw your next card and write at least 5 new words each time.",
+      "Stuck on a card? Save it in your 1× Hold Pocket for later.",
+      "Finish when the die shows The End (or after 10 cards), then give your story a title!"
     ]
   },
   {
     "id": "pass_along",
     "name": "Pass-Along Mode",
-    "shortDescription": "Students add to the same story one turn at a time.",
-    "classroomUse": "Good for pairs, small groups, and collaborative speaking.",
-    "requiredCategories": ["starters", "characters", "objects", "phrases"],
-    "optionalCategories": ["states", "plot_twists"],
+    "shortDescription": "Build one shared story together—each writer rolls the die, adds a card, and passes the pen.",
+    "classroomUse": "Great for pairs, small groups, and collaborative classroom writing.",
+    "requiredCategories": ["starters", "characters"],
+    "optionalCategories": ["objects", "states", "phrases", "plot_twists"],
     "minimumPlayers": 2,
     "supportsGroups": true,
-    "defaultRoundMinutes": 10,
+    "defaultRoundMinutes": 12,
     "instructions": [
-      "The first student starts the story.",
-      "Each next student adds one sentence or short part.",
-      "The phrase card must be used exactly.",
-      "The group gives the story a title."
+      "Start with 1 Starter and 1 Character. Add your group's writers.",
+      "On your turn, roll the die, draw a card, and add at least 5 new words.",
+      "Can't use a card? You may swap 1 card per story. 'The End' acts as a Wild Card!",
+      "Play at least 4 rounds, then write the big ending and choose a title together."
     ]
   },
   {
     "id": "echo",
     "name": "Echo Mode",
-    "shortDescription": "Students repeat and extend a story pattern.",
-    "classroomUse": "Good for confidence, rhythm, pronunciation, and A2 sentence practice.",
-    "requiredCategories": ["characters", "objects", "phrases"],
-    "optionalCategories": ["states", "starters"],
-    "minimumPlayers": 1,
+    "shortDescription": "An oral memory chain: repeat everything said before and add a new card with at least 3 new words.",
+    "classroomUse": "Builds speaking confidence, active listening, rhythm, and pronunciation.",
+    "requiredCategories": ["starters", "characters"],
+    "optionalCategories": ["objects", "states", "phrases", "plot_twists"],
+    "minimumPlayers": 2,
     "supportsGroups": true,
-    "defaultRoundMinutes": 6,
+    "defaultRoundMinutes": 8,
     "instructions": [
-      "One student says a simple sentence.",
-      "The next student repeats the idea and adds a detail.",
-      "Keep the language clear and A2-friendly."
+      "Start with 1 Starter and 1 Character. Player 1 opens with at least 3 new words.",
+      "Each next player repeats everything said before, rolls the die, and adds a new consistent beat.",
+      "'The End' is a Wild Card—pick any deck! Mistakes eliminate a player for the round.",
+      "The last player standing wins 1 point and invents the story's ending!"
     ]
   },
   {
     "id": "reverse_ending",
     "name": "Reverse Ending Mode",
-    "shortDescription": "Students invent the ending first, then explain how the story got there.",
-    "classroomUse": "Good for creative reasoning and cause-and-effect language.",
-    "requiredCategories": ["plot_twists", "characters", "objects", "states"],
-    "optionalCategories": ["phrases", "starters"],
+    "shortDescription": "Invent the ending first from a Character & Plot Twist, then rewind backwards card by card.",
+    "classroomUse": "Sparks cause-and-effect thinking, past tenses, and clever plot design.",
+    "requiredCategories": ["characters", "plot_twists"],
+    "optionalCategories": ["objects", "states", "phrases", "starters"],
     "minimumPlayers": 1,
     "supportsGroups": true,
-    "defaultRoundMinutes": 8,
+    "defaultRoundMinutes": 10,
     "instructions": [
-      "Start by imagining the ending.",
-      "Work backward to explain what happened.",
-      "Avoid simple endings where the main character dies."
+      "Use 1 Character and 1 Plot Twist to invent the final scene first.",
+      "No dice! Pick random cards from other decks to rewind what happened 'Before that...'.",
+      "Connect each backwards step logically until you uncover how it all began.",
+      "Avoid lazy endings where the hero simply dies—give your story a memorable title!"
     ]
   },
   {
     "id": "free",
     "name": "Free Mode",
-    "shortDescription": "Students choose how to use the cards.",
-    "classroomUse": "Good when the teacher wants flexible creative play.",
-    "requiredCategories": ["characters", "objects"],
-    "optionalCategories": ["phrases", "plot_twists", "states", "starters"],
+    "shortDescription": "No fixed rules—mix genres, draw from any deck, and invent without limits.",
+    "classroomUse": "Perfect for open-ended workshops, genre blending, and creative warm-ups.",
+    "requiredCategories": ["starters", "characters", "objects"],
+    "optionalCategories": ["states", "phrases", "plot_twists"],
     "minimumPlayers": 1,
     "supportsGroups": true,
     "defaultRoundMinutes": 10,
     "instructions": [
-      "Choose a title.",
-      "Use at least two cards.",
-      "Tell, write, draw, or act the story."
+      "Mix any story genres you like (Scary + Funny? Sci-Fi + Mystery!).",
+      "Draw as many or as few cards as you want from any deck.",
+      "Every card you keep should spark at least one fresh detail in your story.",
+      "Write, sketch, speak, or combine ideas freely—then name your creation!"
     ]
   },
   {
     "id": "drawing",
     "name": "Drawing Mode",
-    "shortDescription": "Students draw a scene inspired by the cards, then explain it.",
-    "classroomUse": "Good for visual learners and lower-pressure speaking.",
-    "requiredCategories": ["characters", "objects", "states"],
-    "optionalCategories": ["starters", "plot_twists", "phrases"],
+    "shortDescription": "Draw 1 card from every deck, illustrate the scene on the canvas (or paper), and write the story beneath.",
+    "classroomUse": "Wonderful for visual thinkers, descriptive language, and book-cover creation.",
+    "requiredCategories": ["starters", "characters", "objects", "states", "phrases", "plot_twists"],
+    "optionalCategories": [],
     "minimumPlayers": 1,
     "supportsGroups": true,
     "defaultRoundMinutes": 12,
     "instructions": [
-      "Draw one important scene.",
-      "Give the drawing a title.",
-      "Explain how each card appears in the picture."
+      "Start with 1 card from all 6 decks (Starter, Character, Object, State, Phrase, Twist).",
+      "Illustrate one vivid scene—or a story book cover—using the built-in sketch pad or paper.",
+      "Make sure every card appears and connects visually in your picture.",
+      "Underneath the drawing, write a clear description of what is happening and title it!"
     ]
   },
   {
     "id": "acting",
     "name": "Acting Mode",
-    "shortDescription": "Students act out a short scene using the cards.",
-    "classroomUse": "Good for movement, speaking, and playful classroom energy.",
-    "requiredCategories": ["characters", "objects", "phrases", "states"],
-    "optionalCategories": ["starters", "plot_twists"],
+    "shortDescription": "Live improv stage! Each actor plays a Character, State & Phrase—say your line, roll the die, survive the 30s finale!",
+    "classroomUse": "High-energy speaking, expressive intonation, movement, and group improv.",
+    "requiredCategories": ["starters", "characters", "states", "phrases"],
+    "optionalCategories": ["objects", "plot_twists"],
     "minimumPlayers": 2,
     "supportsGroups": true,
     "defaultRoundMinutes": 8,
     "instructions": [
-      "Give the scene a title.",
-      "Use the phrase exactly.",
-      "Show the state with voice, face, or movement.",
-      "Make the object important in the action."
+      "The Starter sets the scene. Every actor gets 1 Character, 1 State, and 1 exact Phrase.",
+      "Act in character, show your feeling with voice and body, and slip in your exact Phrase.",
+      "Every time an actor uses their Phrase, roll the die for a live stage event!",
+      "If the die lands on The End, the 30-second finale countdown begins!"
     ]
   }
 ]

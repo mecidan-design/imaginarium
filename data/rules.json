@@ -1,7 +1,7 @@
 {
   "projectName": "Mr TeacherDan's Imaginarium Machine",
   "learnerLevel": "A2",
-  "ageRange": "9-12",
+  "ageRange": "9-18",
   "everyStoryNeedsTitle": true,
   "starterVoiceMustBeKept": true,
   "phrasesMustBeExact": true,
@@ -12,8 +12,9 @@
   "blankCardsAreWildcards": true,
   "avoidSimplisticDeathEndings": true,
   "teacherNotes": [
-    "Keep the language friendly for children aged 9 to 12.",
-    "Prefer clear A2 English over complicated vocabulary.",
-    "Encourage imaginative endings, but avoid lazy shock endings."
+    "The sillier, the better! Humour and nonsense are welcome—respect every storyteller.",
+    "Adapt vocabulary and grammar expectations with the A1–B2 level selector.",
+    "Encourage imaginative twists instead of lazy 'everyone dies' shortcuts.",
+    "Let students invent their title at the end once the story has come alive."
   ]
 }

@@ -1,5 +1,13 @@
 import { createStorySession, listAvailableModes } from "../engine/gameEngine";
-import type { Card, CreateSessionInput, GameMode, GameModeId, StorySession, StorySessionRepository } from "../types";
+import type {
+  Card,
+  CefrLevel,
+  CreateSessionInput,
+  GameMode,
+  GameModeId,
+  StorySession,
+  StorySessionRepository,
+} from "../types";
 
 export class GameService {
   constructor(
@@ -15,14 +23,21 @@ export class GameService {
     return this.cards;
   }
 
-  async startSession(modeId: GameModeId, title?: string, studentName?: string, seed?: number): Promise<StorySession> {
+  async startSession(
+    modeId: GameModeId,
+    title?: string,
+    studentName?: string,
+    seed?: number,
+    cefrLevel: CefrLevel = "A2"
+  ): Promise<StorySession> {
     const input: CreateSessionInput = {
       modeId,
       cards: this.cards,
       title,
       studentName,
+      cefrLevel,
       seed,
-      includeOptionalCategories: true,
+      includeOptionalCategories: false,
     };
 
     const session = createStorySession(input);

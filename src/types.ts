@@ -8,6 +8,8 @@ export type CardCategory =
 
 export type CardVoice = "first_person" | "second_person" | "third_person" | null;
 
+export type CefrLevel = "A1" | "A2" | "B1" | "B2";
+
 export type GameModeId =
   | "solo"
   | "pass_along"
@@ -16,6 +18,25 @@ export type GameModeId =
   | "free"
   | "drawing"
   | "acting";
+
+export type DiceFaceId =
+  | "characters"
+  | "objects"
+  | "phrases"
+  | "plot_twists"
+  | "states"
+  | "the_end";
+
+export type StoryGenreId =
+  | "scary"
+  | "funny"
+  | "adventure"
+  | "sci_fi"
+  | "fantasy"
+  | "mystery"
+  | "friendship"
+  | "animals"
+  | "everyday";
 
 export interface Card {
   id: string;
@@ -27,6 +48,7 @@ export interface Card {
   voice: CardVoice;
   wildcard: boolean;
   notes: string;
+  promptHint?: string;
 }
 
 export interface GameMode {
@@ -44,8 +66,8 @@ export interface GameMode {
 
 export interface GameRules {
   projectName: string;
-  learnerLevel: "A2";
-  ageRange: "9-12";
+  learnerLevel: CefrLevel;
+  ageRange: string;
   everyStoryNeedsTitle: boolean;
   starterVoiceMustBeKept: boolean;
   phrasesMustBeExact: boolean;
@@ -61,6 +83,72 @@ export interface GameRules {
 export interface SelectedCard {
   category: CardCategory;
   card: Card;
+  addedAt?: string;
+  wordCountAtDraw?: number;
+  customWildText?: string;
+}
+
+export interface StoryBeat {
+  id: string;
+  author?: string;
+  cardId?: string;
+  label?: string;
+  text: string;
+  createdAt: string;
+}
+
+export type EvaluationCategoryId =
+  | "card_mastery"
+  | "story_sense"
+  | "grammar_accuracy"
+  | "vocabulary_spark"
+  | "imagination_twists"
+  | "show_dont_tell"
+  | "voice_style";
+
+export interface CategoryEvaluation {
+  id: EvaluationCategoryId;
+  label: string;
+  medalName: string;
+  medalEmoji: string;
+  stars: 1 | 2 | 3 | 4 | 5;
+  earnedMedal: boolean;
+  summary: string;
+  tip: string;
+}
+
+export interface CardUsageCheck {
+  cardId: string;
+  category: CardCategory;
+  label: string;
+  detected: boolean;
+  exactMatch?: boolean;
+  note: string;
+}
+
+export interface GrammarIssue {
+  excerpt: string;
+  suggestion: string;
+  explanation: string;
+  kind: "grammar" | "mechanics" | "style" | "sense";
+}
+
+export interface StoryEvaluation {
+  level: CefrLevel;
+  overallStars: number;
+  totalMedals: number;
+  categories: CategoryEvaluation[];
+  cardChecks: CardUsageCheck[];
+  grammarIssues: GrammarIssue[];
+  wordCount: number;
+  sentenceCount: number;
+  uniqueWordRatio: number;
+  newWordsSinceLastCard: number;
+  senseSummary: string;
+  encouragement: string;
+  nextSparks: string[];
+  source: "local" | "ai";
+  evaluatedAt: string;
 }
 
 export interface StorySession {
@@ -68,13 +156,23 @@ export interface StorySession {
   modeId: GameModeId;
   title: string;
   studentName: string;
+  cefrLevel?: CefrLevel;
   selectedCards: SelectedCard[];
+  heldCard?: SelectedCard | null;
+  usedHold?: boolean;
+  usedSwap?: boolean;
+  diceHistory?: DiceFaceId[];
+  genres?: StoryGenreId[];
+  beats?: StoryBeat[];
+  drawingDataUrl?: string;
   rules: GameRules;
   constraints: string[];
   createdAt: string;
   updatedAt: string;
+  completedAt?: string;
   notes: string;
   storyText?: string;
+  evaluation?: StoryEvaluation;
 }
 
 export interface CreateSessionInput {
@@ -82,6 +180,7 @@ export interface CreateSessionInput {
   cards: Card[];
   title?: string;
   studentName?: string;
+  cefrLevel?: CefrLevel;
   seed?: number;
   includeOptionalCategories?: boolean;
 }
@@ -96,6 +195,10 @@ export interface StorySessionRepository {
 export interface TeacherSettings {
   teacherEmail: string;
   saveStoryEmailEnabled: boolean;
+  googleClientId?: string;
+  aiWorkerUrl?: string;
+  defaultCefrLevel?: CefrLevel;
+  soundEnabled?: boolean;
   updatedAt: string;
 }
 

@@ -1,111 +1,290 @@
-import React from 'react'
+import React, { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Layout } from '../components/Layout'
-import {
-  ImaginariumMachine, PillBug, WobblyStar, Sparkle, Cog,
-  WingedPillBug, TinyDragon, WobblyOwl, FlyingFish,
-} from '../components/Decorations'
+import { CardDisplay, CardFull } from '../components/CardDisplay'
+import { CEFR_LEVELS, CEFR_LEVEL_ORDER, DECK_THEMES } from '../config/theme'
+import { useGame } from '../context/GameContext'
+import { cards as allCards } from '../hooks/useGameService'
+import { soundService } from '../services/soundService'
+import type { Card, CardCategory } from '../types'
+
+const HERO_CATEGORIES: CardCategory[] = ['starters', 'characters', 'objects', 'phrases', 'states', 'plot_twists']
+
+function pickHeroShowcase(seedOffset: number): Card[] {
+  const picks: Card[] = []
+  for (let i = 0; i < HERO_CATEGORIES.length; i++) {
+    const cat = HERO_CATEGORIES[i]
+    const pool = allCards.filter(c => c.category === cat && c.text)
+    if (pool.length === 0) continue
+    const idx = (seedOffset * 7 + i * 13) % pool.length
+    picks.push(pool[idx])
+  }
+  return picks
+}
 
 export function HomeScreen() {
   const navigate = useNavigate()
+  const { startSession, cefrLevel, setCefrLevel } = useGame()
+  const [shuffleSeed, setShuffleSeed] = useState(() => Math.floor(Math.random() * 40))
+  const [focusedCard, setFocusedCard] = useState<Card | null>(null)
+  const [starting, setStarting] = useState(false)
+
+  const showcaseCards = useMemo(() => pickHeroShowcase(shuffleSeed), [shuffleSeed])
+
+  function handleShufflePreview() {
+    soundService.playCardFlip()
+    setShuffleSeed(prev => prev + 1)
+  }
+
+  async function handleQuickPlay() {
+    setStarting(true)
+    try {
+      await startSession('solo', '', '', cefrLevel)
+      navigate('/play')
+    } finally {
+      setStarting(false)
+    }
+  }
 
   return (
-    <Layout hideNav={false}>
-      <div className="relative flex flex-col items-center min-h-full overflow-hidden px-4 pt-6 pb-2 select-none">
+    <Layout wide>
+      <div className="px-4 sm:px-6 pt-6 sm:pt-10 pb-8 flex flex-col gap-10">
+        {/* Hero Tabletop Showcase */}
+        <section className="storybook-surface rounded-5xl p-6 sm:p-10 relative overflow-hidden">
+          {/* Decorative soft color glows matching the real card decks */}
+          <div className="pointer-events-none absolute -top-20 -left-20 w-72 h-72 rounded-full bg-deck-starter/15 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-24 -right-16 w-80 h-80 rounded-full bg-deck-phrase/15 blur-3xl" />
+          <div className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 rounded-full bg-deck-object/10 blur-3xl" />
 
-        {/* ── Atmospheric blobs ── */}
-        <div className="absolute top-0 left-0 w-56 h-56 rounded-full bg-amber-100 opacity-40 -translate-x-1/2 -translate-y-1/3 pointer-events-none" />
-        <div className="absolute top-8 right-0 w-44 h-44 rounded-full bg-teal-100 opacity-25 translate-x-1/3 pointer-events-none" />
-        <div className="absolute bottom-28 left-2 w-36 h-36 rounded-full bg-violet-100 opacity-25 pointer-events-none" />
-        <div className="absolute bottom-36 right-2 w-40 h-40 rounded-full bg-emerald-100 opacity-25 pointer-events-none" />
+          <div className="relative z-10 grid gap-8 lg:grid-cols-[1.15fr_0.95fr] items-center">
+            {/* Left Copy & Zero-Friction CTAs */}
+            <div className="flex flex-col items-start gap-5">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-paper-100 border border-deck-starter/40 text-xs font-body font-extrabold uppercase tracking-widest text-deck-starter">
+                <span>✦</span>
+                <span>Mr TeacherDan&apos;s Storybook Studio</span>
+                <span>✦</span>
+              </div>
 
-        {/* ── Prominent hero creatures ── */}
-        <div className="animate-bob absolute top-10 left-0 pointer-events-none" style={{ opacity: 0.28, animationDelay: '0s' }}>
-          <TinyDragon size={82} />
-        </div>
-        <div className="animate-float absolute top-6 right-0 pointer-events-none" style={{ opacity: 0.26, animationDelay: '0.5s' }}>
-          <WobblyOwl size={70} style={{ transform: 'scaleX(-1)' }} />
-        </div>
-        <div className="animate-drift absolute top-52 left-0 pointer-events-none" style={{ opacity: 0.22, animationDelay: '1s' }}>
-          <FlyingFish size={72} />
-        </div>
-        <div className="animate-float absolute bottom-52 right-0 pointer-events-none" style={{ opacity: 0.25, animationDelay: '0.8s' }}>
-          <WingedPillBug size={78} style={{ transform: 'scaleX(-1)' }} />
-        </div>
+              <div>
+                <h1
+                  className="font-display text-ink leading-[1.02]"
+                  style={{ fontSize: 'clamp(2.5rem, 6vw, 4.1rem)' }}
+                >
+                  Imaginarium{' '}
+                  <span className="text-deck-starter">Machine</span>
+                </h1>
+                <p className="font-body text-base sm:text-lg text-ink-light mt-3 max-w-xl leading-relaxed">
+                  Roll the Story Die, flip illustrated cards from <strong>6 enchanted decks</strong>,
+                  weave your tale in English, summon <strong>✦✦✦ Creative Sparks</strong>, and unlock{' '}
+                  <strong>5/5 Storytelling Medals</strong>.
+                </p>
+              </div>
 
-        {/* ── Small decorations ── */}
-        <WobblyStar className="absolute top-20 left-8 animate-spin-slow opacity-45" color="#F59E0B" />
-        <Sparkle   className="absolute top-28 right-10 animate-float opacity-55" color="#E8640A" />
-        <Cog       className="absolute top-4 right-20 animate-spin-slow opacity-25" size={34} />
-        <WobblyStar className="absolute bottom-44 right-4 animate-bounce-slow opacity-35" color="#7C3AED" />
-        <Sparkle   className="absolute bottom-48 left-8 animate-float opacity-45" color="#5C9E5F" />
-        <WobblyStar className="absolute top-44 right-6 opacity-25" color="#E8640A" />
+              {/* Level Picker Pills */}
+              <div className="flex flex-col gap-1.5 w-full">
+                <span className="text-[0.7rem] font-body font-extrabold uppercase tracking-wider text-ink-muted">
+                  Choose your English level (calibrates feedback &amp; medals)
+                </span>
+                <div className="flex flex-wrap gap-2">
+                  {CEFR_LEVEL_ORDER.map(lvl => {
+                    const info = CEFR_LEVELS[lvl]
+                    const active = cefrLevel === lvl
+                    return (
+                      <button
+                        key={lvl}
+                        type="button"
+                        onClick={() => setCefrLevel(lvl)}
+                        className={`px-3.5 py-1.5 rounded-full text-xs font-body font-extrabold border-2 transition-all ${
+                          active
+                            ? 'bg-ink text-paper-50 border-ink shadow-sm scale-[1.03]'
+                            : 'bg-paper-50 text-ink-light border-paper-200 hover:border-paper-300'
+                        }`}
+                      >
+                        {info.label}
+                      </button>
+                    )
+                  })}
+                </div>
+              </div>
 
-        {/* ── Main content ── */}
-        <div className="relative z-10 flex flex-col items-center w-full max-w-sm gap-0">
+              {/* Main Action Buttons — NO name/title barrier! */}
+              <div className="flex flex-wrap items-center gap-3 pt-1 w-full sm:w-auto">
+                <button
+                  type="button"
+                  onClick={handleQuickPlay}
+                  disabled={starting}
+                  className="btn-primary text-base sm:text-lg px-7 py-3.5 flex-1 sm:flex-initial"
+                >
+                  {starting ? '🃏 Dealing cards...' : '🎲 Quick Play Solo'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => navigate('/modes')}
+                  className="btn-secondary text-base px-6 py-3.5 flex-1 sm:flex-initial"
+                >
+                  🎭 All 7 Modes
+                </button>
+              </div>
 
-          {/* Machine illustration */}
-          <div className="animate-float drop-shadow-lg">
-            <ImaginariumMachine />
-          </div>
-
-          {/* Title block */}
-          <div className="text-center -mt-1">
-            {/* Decorative label */}
-            <div className="inline-flex items-center gap-2 bg-machine-orange/10 border border-machine-orange/25 rounded-full px-4 py-1 mb-2">
-              <span className="text-machine-orange text-xs font-body font-extrabold uppercase tracking-widest">
-                ✦ Mr TeacherDan's ✦
-              </span>
+              <div className="flex flex-wrap items-center gap-4 text-xs font-body font-extrabold text-ink-muted pt-1">
+                <span>🃏 299 illustrated cards</span>
+                <span>·</span>
+                <span>🏆 7 pillars &amp; 5/5 medals</span>
+                <span>·</span>
+                <span>📄 Word &amp; Gmail draft export</span>
+              </div>
             </div>
 
-            <h1 className="font-display leading-none text-ink" style={{ fontSize: 'clamp(2.8rem, 11vw, 3.8rem)' }}>
-              Imaginarium
-            </h1>
-            <h1 className="font-display leading-none -mt-1" style={{ fontSize: 'clamp(2.8rem, 11vw, 3.8rem)', color: '#E8640A' }}>
-              Machine
-            </h1>
+            {/* Right Interactive Fanned Card Showcase */}
+            <div className="flex flex-col items-center gap-4">
+              <div className="relative w-full max-w-md h-[320px] sm:h-[360px] flex items-center justify-center">
+                {showcaseCards.slice(0, 5).map((card, i) => {
+                  const offsets = [
+                    { x: -118, y: 24, rot: -16, z: 10 },
+                    { x: -62, y: 6, rot: -8, z: 20 },
+                    { x: 0, y: -6, rot: 0, z: 30 },
+                    { x: 62, y: 8, rot: 8, z: 20 },
+                    { x: 118, y: 26, rot: 16, z: 10 },
+                  ][i]
+                  return (
+                    <div
+                      key={`${shuffleSeed}-${card.id}`}
+                      style={{
+                        transform: `translate(${offsets.x}px, ${offsets.y}px) rotate(${offsets.rot}deg)`,
+                        zIndex: offsets.z,
+                      }}
+                      className="absolute transition-all duration-300 hover:!z-40 hover:scale-105"
+                    >
+                      <CardDisplay
+                        card={card}
+                        size="sm"
+                        revealOnMount
+                        onClick={() => {
+                          soundService.playCardFlip()
+                          setFocusedCard(card)
+                        }}
+                      />
+                    </div>
+                  )
+                })}
+              </div>
 
-            <p className="font-body text-ink-muted text-sm mt-2 leading-snug">
-              A creative storytelling game<br />
-              for all English learners
-            </p>
-          </div>
-
-          {/* CTA buttons */}
-          <div className="flex flex-col w-full gap-3 mt-6">
-            <button
-              onClick={() => navigate('/modes')}
-              className="btn-primary w-full text-xl py-4 shadow-warm-lg"
-            >
-              🎲 Start Playing!
-            </button>
-
-            <div className="grid grid-cols-2 gap-3">
-              <button onClick={() => navigate('/library')} className="btn-secondary py-3 text-base">
-                📚 Cards
-              </button>
-              <button onClick={() => navigate('/rules')} className="btn-secondary py-3 text-base">
-                📜 Rules
-              </button>
+              <div className="flex items-center gap-3 flex-wrap justify-center">
+                <button
+                  type="button"
+                  onClick={handleShufflePreview}
+                  className="btn-secondary text-xs py-2 px-4"
+                >
+                  🔀 Deal Fresh Preview
+                </button>
+                <span className="text-xs font-body text-ink-muted">
+                  Tap any card to inspect its rule &amp; prompt
+                </span>
+              </div>
             </div>
+          </div>
+        </section>
 
+        {/* The 6 Enchanted Decks Strip */}
+        <section className="flex flex-col gap-4">
+          <div className="flex items-end justify-between gap-3 flex-wrap">
+            <div>
+              <h2 className="font-display text-2xl text-ink">Inside the Machine: 6 Card Decks</h2>
+              <p className="font-body text-sm text-ink-muted">
+                Every deck plays a unique role in shaping your English story.
+              </p>
+            </div>
             <button
-              onClick={() => navigate('/sessions')}
-              className="btn-secondary w-full py-3 text-sm text-ink-muted"
+              type="button"
+              onClick={() => navigate('/library')}
+              className="text-xs font-body font-extrabold text-deck-starter hover:underline"
             >
-              📂 Saved Stories
+              Browse all 299 cards →
             </button>
           </div>
 
-          {/* Pill bug parade */}
-          <div className="flex items-end gap-2 mt-5" style={{ opacity: 0.55 }}>
-            <PillBug size={48} className="animate-bounce-slow" style={{ animationDelay: '0ms' }} />
-            <PillBug size={40} className="animate-bounce-slow" style={{ animationDelay: '180ms' }} />
-            <PillBug size={44} className="animate-bounce-slow" style={{ animationDelay: '360ms' }} />
+          <div className="grid gap-3 grid-cols-2 sm:grid-cols-3 lg:grid-cols-6">
+            {HERO_CATEGORIES.map(cat => {
+              const t = DECK_THEMES[cat]
+              const count = allCards.filter(c => c.category === cat).length
+              return (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => navigate(`/library?category=${cat}`)}
+                  className="rounded-3xl p-4 border-2 text-left flex flex-col gap-2 hover:-translate-y-1 transition-all shadow-sm hover:shadow-card"
+                  style={{
+                    backgroundColor: t.surface,
+                    borderColor: t.badgeBorder,
+                    color: t.ink,
+                  }}
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-2xl">{t.emoji}</span>
+                    <span
+                      className="text-[0.65rem] font-display px-2 py-0.5 rounded-full text-paper-50"
+                      style={{ backgroundColor: t.frame }}
+                    >
+                      {count}
+                    </span>
+                  </div>
+                  <p className="font-display text-base leading-tight">{t.pluralLabel}</p>
+                  <p className="text-[0.72rem] font-body opacity-85 leading-snug line-clamp-3">
+                    {t.ruleSummary}
+                  </p>
+                </button>
+              )
+            })}
           </div>
+        </section>
 
-        </div>
+        {/* Quick Navigation Feature Cards */}
+        <section className="grid gap-4 sm:grid-cols-3">
+          <button
+            type="button"
+            onClick={() => navigate('/sessions')}
+            className="storybook-surface rounded-3xl p-5 text-left hover:-translate-y-1 transition-all flex items-start gap-3.5"
+          >
+            <span className="text-3xl">📖</span>
+            <div>
+              <h3 className="font-display text-lg text-ink">Saved Stories</h3>
+              <p className="text-xs font-body text-ink-muted mt-1 leading-snug">
+                Reopen past drafts, check earned medals, download Word docs, or send to your teacher.
+              </p>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => navigate('/rules')}
+            className="storybook-surface rounded-3xl p-5 text-left hover:-translate-y-1 transition-all flex items-start gap-3.5"
+          >
+            <span className="text-3xl">📜</span>
+            <div>
+              <h3 className="font-display text-lg text-ink">Illustrated Rulebook</h3>
+              <p className="text-xs font-body text-ink-muted mt-1 leading-snug">
+                Learn the Story Die faces, the 9 mixable genres, and how all 7 classroom modes work.
+              </p>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => navigate('/teacher')}
+            className="storybook-surface rounded-3xl p-5 text-left hover:-translate-y-1 transition-all flex items-start gap-3.5"
+          >
+            <span className="text-3xl">🍎</span>
+            <div>
+              <h3 className="font-display text-lg text-ink">Teacher Workshop</h3>
+              <p className="text-xs font-body text-ink-muted mt-1 leading-snug">
+                Configure ✦✦✦ AI Spark Worker, Google Draft OAuth, Projector Mode, and deck analytics.
+              </p>
+            </div>
+          </button>
+        </section>
       </div>
+
+      {focusedCard && <CardFull card={focusedCard} onClose={() => setFocusedCard(null)} />}
     </Layout>
   )
 }

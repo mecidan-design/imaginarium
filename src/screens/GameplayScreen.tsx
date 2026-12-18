@@ -1,52 +1,105 @@
-import React, { useState, useEffect } from 'react'
+import React, { useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { Layout, PageHeader } from '../components/Layout'
+import { Layout } from '../components/Layout'
 import { CardFull } from '../components/CardDisplay'
-import { DiceRoller } from '../components/DiceRoller'
+import { EvaluationPlaque } from '../components/EvaluationPlaque'
+import { SendStoryModal } from '../components/SendStoryModal'
 import { GAME_MODES } from '../config/gameModes'
 import { useGame } from '../context/GameContext'
-import { cards as allCards, saveStoryService, teacherSettingsRepository } from '../hooks/useGameService'
-import { downloadStoryDocx, buildMailtoLink } from '../utils/docxExport'
-import type { Card, CardCategory } from '../types'
+import { buildStoryConstraints } from '../engine/constraints'
+import {
+  checkCardUsage,
+  countNewWordsSinceLastCard,
+  countWords,
+  evaluateStoryLocally,
+} from '../engine/evaluator'
+import { drawRandomCardFromDeck } from '../engine/gameEngine'
+import { cards as allCards, saveStoryService } from '../hooks/useGameService'
+import { requestEnhancedEvaluation } from '../services/aiSparkService'
+import { soundService } from '../services/soundService'
+import { downloadStoryDocx } from '../utils/docxExport'
+import type { Card, CardCategory, DiceFaceId, SelectedCard, StoryEvaluation, StoryGenreId } from '../types'
 import { ModeSpecificPlayArea } from './play/modeLayouts'
-import { ConstraintList, MODE_MARK, StoryIdentityFields, groupSelectedCards, sortSelectedCards } from './play/playShared'
 
 export function GameplayScreen() {
   const navigate = useNavigate()
-  const { currentSession, reshuffleSession, setCurrentSession } = useGame()
+  const {
+    currentSession,
+    setCurrentSession,
+    updateCurrentSession,
+    reshuffleSession,
+    cefrLevel,
+    aiWorkerUrl,
+  } = useGame()
 
   const [focusedCard, setFocusedCard] = useState<Card | null>(null)
   const [notes, setNotes] = useState(currentSession?.notes ?? '')
   const [title, setTitle] = useState(currentSession?.title ?? '')
   const [studentName, setStudentName] = useState(currentSession?.studentName ?? '')
-  const [isSaving, setIsSaving] = useState(false)
-  const [saveStatus, setSaveStatus] = useState<'idle' | 'saved' | 'error'>('idle')
-  const [saveMessage, setSaveMessage] = useState('')
-  const [showDice, setShowDice] = useState(false)
-  const [teacherEmail, setTeacherEmail] = useState('')
+  const [showPlaque, setShowPlaque] = useState(false)
+  const [showSendModal, setShowSendModal] = useState(false)
+  const [evaluation, setEvaluation] = useState<StoryEvaluation | null>(
+    currentSession?.evaluation ?? null
+  )
+  const [evaluatingAi, setEvaluatingAi] = useState(false)
+  const [savedToast, setSavedToast] = useState(false)
 
-  useEffect(() => {
-    teacherSettingsRepository.get()
-      .then(settings => setTeacherEmail(settings.teacherEmail))
-      .catch(() => {})
-  }, [])
-
+  // Sync local editor state when switching sessions
   useEffect(() => {
     if (!currentSession) return
     setNotes(currentSession.notes ?? '')
     setTitle(currentSession.title ?? '')
     setStudentName(currentSession.studentName ?? '')
+    setEvaluation(currentSession.evaluation ?? null)
   }, [currentSession?.id])
+
+  // Debounced auto-save so students NEVER lose a single word
+  useEffect(() => {
+    if (!currentSession) return
+    const timer = window.setTimeout(() => {
+      updateCurrentSession(prev => ({
+        ...prev,
+        title,
+        studentName,
+        notes,
+        storyText: notes,
+        cefrLevel,
+      }))
+    }, 500)
+    return () => window.clearTimeout(timer)
+  }, [notes, title, studentName, cefrLevel])
+
+  const wordCount = useMemo(() => countWords(notes), [notes])
+  const cardChecks = useMemo(
+    () =>
+      currentSession
+        ? checkCardUsage(notes, currentSession.selectedCards)
+        : [],
+    [notes, currentSession?.selectedCards]
+  )
+  const newWordsSinceLastCard = useMemo(
+    () =>
+      currentSession
+        ? countNewWordsSinceLastCard(notes, currentSession.selectedCards)
+        : 0,
+    [notes, currentSession?.selectedCards]
+  )
 
   if (!currentSession) {
     return (
       <Layout>
-        <div className="flex flex-col items-center justify-center flex-1 gap-4 px-6 text-center">
-          <span className="text-6xl">🎲</span>
-          <h2 className="font-display text-2xl text-ink">No active game</h2>
-          <p className="text-ink-muted text-sm">Go pick a mode to start a new story!</p>
-          <button onClick={() => navigate('/modes')} className="btn-primary">
-            Pick a Mode
+        <div className="flex flex-col items-center justify-center flex-1 gap-4 px-6 py-20 text-center">
+          <span className="text-6xl">🃏</span>
+          <h2 className="font-display text-3xl text-ink">No cards on the table yet</h2>
+          <p className="font-body text-ink-muted text-sm max-w-sm">
+            Pick any of the 7 Imaginarium modes and your starting cards will deal immediately!
+          </p>
+          <button
+            type="button"
+            onClick={() => navigate('/modes')}
+            className="btn-primary text-base py-3 px-7"
+          >
+            🎲 Choose a Mode
           </button>
         </div>
       </Layout>
@@ -54,271 +107,349 @@ export function GameplayScreen() {
   }
 
   const session = currentSession
-  const currentMode = GAME_MODES.find(mode => mode.id === session.modeId)
-  const sortedSelectedCards = sortSelectedCards(session.selectedCards)
-  const selectedCardsByCategory = groupSelectedCards(sortedSelectedCards)
-  const hasStoryIdentity = title.trim().length > 0 && studentName.trim().length > 0
+  const currentMode = GAME_MODES.find(m => m.id === session.modeId)
 
-  async function handleSave() {
-    setIsSaving(true)
-    try {
-      const result = await saveStoryService.saveStory(
-        { ...session, title: title.trim(), studentName: studentName.trim(), notes },
-        notes
-      )
-      setCurrentSession(result.session)
-      setSaveStatus('saved')
-      setSaveMessage(result.message)
-      setTimeout(() => setSaveStatus('idle'), 3000)
-    } catch {
-      setSaveStatus('error')
-      setSaveMessage('Could not save. Please try again.')
-      setTimeout(() => setSaveStatus('idle'), 3000)
-    } finally {
-      setIsSaving(false)
-    }
-  }
-
-  async function handleReshuffle() {
-    const newTitle = title.trim() || undefined
-    const newStudentName = studentName.trim() || undefined
-    await reshuffleSession(session.modeId, newTitle, newStudentName)
-    setNotes('')
-  }
-
-  function drawCard(category: CardCategory) {
-    const pool = allCards.filter(card => card.category === category)
-    if (pool.length === 0) return
-
-    const usedIds = new Set(session.selectedCards.map(selected => selected.card.id))
-    const available = pool.filter(card => !usedIds.has(card.id))
-    const source = available.length > 0 ? available : pool
-    const picked = source[Math.floor(Math.random() * source.length)]
-
-    setCurrentSession({
-      ...session,
-      // Prepend so the newest card lands at index [0] — CardSlot and firstCard
-      // both read [0], so the new draw is the one that's visible up-front.
-      selectedCards: [{ category, card: picked }, ...session.selectedCards],
-      updatedAt: new Date().toISOString(),
+  function drawCard(category: CardCategory): SelectedCard | null {
+    const picked = drawRandomCardFromDeck(allCards, category, session.selectedCards, wordCount)
+    if (!picked) return null
+    soundService.playCardFlip()
+    updateCurrentSession(prev => {
+      const nextCards = [...prev.selectedCards, picked]
+      return {
+        ...prev,
+        selectedCards: nextCards,
+        constraints: buildStoryConstraints(nextCards),
+      }
     })
+    return picked
   }
 
   function removeCard(cardId: string) {
-    setCurrentSession({
-      ...session,
-      selectedCards: session.selectedCards.filter(({ card }) => card.id !== cardId),
-      updatedAt: new Date().toISOString(),
+    updateCurrentSession(prev => {
+      const nextCards = prev.selectedCards.filter(sc => sc.card.id !== cardId)
+      return {
+        ...prev,
+        selectedCards: nextCards,
+        constraints: buildStoryConstraints(nextCards),
+      }
     })
   }
 
-  function handleDownloadDocx() {
-    downloadStoryDocx({
-      title: title.trim() || session.title,
+  function swapCard(cardId: string) {
+    const target = session.selectedCards.find(sc => sc.card.id === cardId)
+    if (!target) return
+    const replacement = drawRandomCardFromDeck(
+      allCards,
+      target.category,
+      session.selectedCards,
+      wordCount
+    )
+    if (!replacement) return
+    soundService.playCardFlip()
+    updateCurrentSession(prev => {
+      const nextCards = prev.selectedCards.map(sc =>
+        sc.card.id === cardId ? replacement : sc
+      )
+      return {
+        ...prev,
+        selectedCards: nextCards,
+        usedSwap: true,
+        constraints: buildStoryConstraints(nextCards),
+      }
+    })
+  }
+
+  function holdCard(selected: SelectedCard) {
+    if (session.usedHold || session.heldCard) return
+    soundService.playCardFlip()
+    updateCurrentSession(prev => ({
+      ...prev,
+      selectedCards: prev.selectedCards.filter(sc => sc.card.id !== selected.card.id),
+      heldCard: selected,
+      usedHold: true,
+    }))
+  }
+
+  function releaseHeldCard() {
+    if (!session.heldCard) return
+    const released: SelectedCard = {
+      ...session.heldCard,
+      wordCountAtDraw: wordCount,
+    }
+    soundService.playCardFlip()
+    updateCurrentSession(prev => {
+      const nextCards = [...prev.selectedCards, released]
+      return {
+        ...prev,
+        selectedCards: nextCards,
+        heldCard: null,
+        constraints: buildStoryConstraints(nextCards),
+      }
+    })
+  }
+
+  function recordDiceRoll(faceId: DiceFaceId) {
+    updateCurrentSession(prev => ({
+      ...prev,
+      diceHistory: [...(prev.diceHistory ?? []), faceId],
+    }))
+  }
+
+  function toggleGenre(genreId: StoryGenreId) {
+    updateCurrentSession(prev => {
+      const current = prev.genres ?? []
+      const exists = current.includes(genreId)
+      return {
+        ...prev,
+        genres: exists ? current.filter(g => g !== genreId) : [...current, genreId],
+      }
+    })
+  }
+
+  function setDrawingDataUrl(dataUrl: string) {
+    updateCurrentSession(prev => ({ ...prev, drawingDataUrl: dataUrl }))
+  }
+
+  async function handleSaveNow() {
+    const res = await saveStoryService.saveStory(
+      {
+        ...session,
+        title: title.trim(),
+        studentName: studentName.trim(),
+        notes,
+        storyText: notes,
+        cefrLevel,
+        evaluation: evaluation ?? session.evaluation,
+      },
+      notes
+    )
+    setCurrentSession(res.session)
+    setSavedToast(true)
+    setTimeout(() => setSavedToast(false), 2200)
+  }
+
+  async function handleReshuffle() {
+    await reshuffleSession(session.modeId, '', studentName.trim() || undefined, cefrLevel)
+    setNotes('')
+    setTitle('')
+    setEvaluation(null)
+  }
+
+  async function handleFinishStory() {
+    // Compute instant local 7-category evaluation immediately so plaque pops open with zero lag
+    const localEval = evaluateStoryLocally({
+      storyText: notes,
+      title,
+      selectedCards: session.selectedCards,
       modeId: session.modeId,
-      studentName: studentName.trim(),
-      date: new Date().toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' }),
+      level: cefrLevel,
+      genres: session.genres,
+    })
+    setEvaluation(localEval)
+    setShowPlaque(true)
+
+    updateCurrentSession(prev => ({
+      ...prev,
+      title,
+      studentName,
+      notes,
+      storyText: notes,
+      cefrLevel,
+      evaluation: localEval,
+      completedAt: new Date().toISOString(),
+    }))
+
+    // If AI Worker is configured, seamlessly enhance evaluation in background
+    if (aiWorkerUrl) {
+      runAiReeval()
+    }
+  }
+
+  async function runAiReeval() {
+    if (!aiWorkerUrl) return
+    setEvaluatingAi(true)
+    try {
+      const aiEval = await requestEnhancedEvaluation({
+        workerUrl: aiWorkerUrl,
+        storyText: notes,
+        title,
+        selectedCards: session.selectedCards,
+        modeId: session.modeId,
+        level: cefrLevel,
+        genres: session.genres,
+      })
+      setEvaluation(aiEval)
+      updateCurrentSession(prev => ({
+        ...prev,
+        evaluation: aiEval,
+      }))
+    } finally {
+      setEvaluatingAi(false)
+    }
+  }
+
+  function handleQuickDownloadWord() {
+    downloadStoryDocx({
+      title: title.trim() || 'Untitled Imaginarium Story',
+      studentName: studentName.trim() || undefined,
+      modeId: session.modeId,
+      cefrLevel,
+      genres: session.genres,
+      date: new Date().toLocaleDateString(undefined, {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+      }),
       storyText: notes,
       selectedCards: session.selectedCards,
+      evaluation: evaluation ?? session.evaluation,
     })
-  }
-
-  function handleEmailStory() {
-    const link = buildMailtoLink({
-      teacherEmail,
-      title: title.trim() || session.title,
-      studentName: studentName.trim(),
-      modeId: session.modeId,
-      storyText: notes,
-    })
-    window.open(link, '_blank')
   }
 
   return (
-    <Layout>
-      <PageHeader
-        title={title || session.title}
-        subtitle={`${MODE_MARK[session.modeId] ?? 'Mode'} - ${currentMode?.shortDescription ?? 'Use your cards to create a story.'}`}
-        subtitleClassName="text-base sm:text-lg text-ink font-body font-extrabold mt-1 leading-snug"
-        onBack={() => navigate('/modes')}
-      />
+    <Layout wide>
+      {/* Reactive Tabletop Top Bar — ZERO upfront form wall! */}
+      <div className="px-4 sm:px-6 pt-4 pb-2 flex flex-col gap-3">
+        <div className="flex items-center justify-between gap-3 flex-wrap">
+          <div className="flex items-center gap-2.5 min-w-0 flex-1">
+            <button
+              type="button"
+              onClick={() => navigate('/modes')}
+              className="w-9 h-9 rounded-full bg-paper-50 border-2 border-paper-200 flex items-center justify-center text-ink hover:bg-paper-100 flex-shrink-0"
+              aria-label="Back to modes"
+              title="Switch mode"
+            >
+              ←
+            </button>
 
-      <div className="flex-1 flex flex-col px-4 pb-4 gap-4 scroll-area overflow-y-auto">
-        <StoryIdentityFields
-          title={title}
-          setTitle={setTitle}
-          titlePlaceholder={session.title}
-          studentName={studentName}
-          setStudentName={setStudentName}
-        />
-
-        {!hasStoryIdentity && (
-          <div className="paper-panel border-machine-orange flex flex-col gap-2">
-            <h2 className="font-display text-xl text-ink">Almost ready!</h2>
-            <p className="font-body text-sm text-ink leading-snug">
-              Please add both the story title and the student's name before you keep playing.
-            </p>
+            {/* Optional inline Story Title (editable anytime, never blocks playing!) */}
+            <div className="min-w-0 flex-1 max-w-md">
+              <div className="flex items-center gap-1.5 text-[0.68rem] font-body font-extrabold uppercase tracking-wider text-deck-starter">
+                <span>{currentMode?.name ?? session.modeId}</span>
+                <span>·</span>
+                <span>Level {cefrLevel}</span>
+                {savedToast && <span className="text-emerald-700 ml-1">✓ Saved!</span>}
+              </div>
+              <input
+                type="text"
+                value={title}
+                onChange={e => setTitle(e.target.value)}
+                placeholder="Story title (add now or invent at the end...)"
+                maxLength={90}
+                className="w-full bg-transparent font-display text-xl sm:text-2xl text-ink placeholder-ink-muted/55 focus:outline-none border-b border-transparent focus:border-deck-starter transition-colors truncate"
+              />
+            </div>
           </div>
-        )}
 
-        {hasStoryIdentity && (
-          <>
-            <ModeSpecificPlayArea
-              session={session}
-              mode={currentMode}
-              title={title}
-              setTitle={setTitle}
-              studentName={studentName}
-              setStudentName={setStudentName}
-              notes={notes}
-              setNotes={setNotes}
-              sortedSelectedCards={sortedSelectedCards}
-              selectedCardsByCategory={selectedCardsByCategory}
-              drawCard={drawCard}
-              removeCard={removeCard}
-              focusCard={setFocusedCard}
-              reshuffle={handleReshuffle}
-              openDice={() => setShowDice(true)}
-            />
-
-            <SaveExportPanel
-              isSaving={isSaving}
-              saveStatus={saveStatus}
-              saveMessage={saveMessage}
-              teacherEmail={teacherEmail}
-              onSave={handleSave}
-              onDownloadDocx={handleDownloadDocx}
-              onEmailStory={handleEmailStory}
-              onOpenTeacherMode={() => navigate('/teacher')}
-            />
-
-            <ConstraintList constraints={session.constraints} />
-          </>
-        )}
-
-        <div className="h-2" />
-      </div>
-
-      {focusedCard && (
-        <CardFull card={focusedCard} onClose={() => setFocusedCard(null)} />
-      )}
-
-      {showDice && (
-        <DiceRoller onClose={() => setShowDice(false)} />
-      )}
-    </Layout>
-  )
-}
-
-interface SaveExportPanelProps {
-  isSaving: boolean
-  saveStatus: 'idle' | 'saved' | 'error'
-  saveMessage: string
-  teacherEmail: string
-  onSave: () => void
-  onDownloadDocx: () => void
-  onEmailStory: () => void
-  onOpenTeacherMode: () => void
-}
-
-function SaveExportPanel({
-  isSaving,
-  saveStatus,
-  saveMessage,
-  teacherEmail,
-  onSave,
-  onDownloadDocx,
-  onEmailStory,
-  onOpenTeacherMode,
-}: SaveExportPanelProps) {
-  return (
-    <div className="paper-panel flex flex-col gap-4 mt-1">
-      <div className="flex items-start gap-3">
-        <span className="text-2xl mt-0.5">Save</span>
-        <div>
-          <h3 className="font-display text-lg text-ink leading-tight">Save &amp; Export</h3>
-          <p className="text-xs text-ink-muted font-body mt-0.5 leading-snug">
-            Stories are saved inside this browser on this device.
-            Find them later in <strong>Saved Stories</strong> on the home screen.
-          </p>
+          {/* Tabletop Utility Actions */}
+          <div className="flex items-center gap-2 flex-wrap">
+            <button
+              type="button"
+              onClick={() => navigate('/projector')}
+              className="btn-secondary text-xs py-2 px-3"
+              title="Open Classroom Projector View"
+            >
+              📽 Projector
+            </button>
+            <button
+              type="button"
+              onClick={handleReshuffle}
+              className="btn-secondary text-xs py-2 px-3"
+              title="Deal a fresh set of cards"
+            >
+              🔀 New Deal
+            </button>
+            <button
+              type="button"
+              onClick={() => setShowSendModal(true)}
+              className="btn-secondary text-xs py-2 px-3.5"
+            >
+              📄 Word / Mail
+            </button>
+            <button
+              type="button"
+              onClick={handleFinishStory}
+              disabled={wordCount < 5}
+              className="btn-primary text-xs sm:text-sm py-2 px-4 disabled:opacity-45"
+            >
+              🏆 Rate Story
+            </button>
+          </div>
         </div>
       </div>
 
-      <button
-        onClick={onSave}
-        disabled={isSaving}
-        className={`w-full py-3 rounded-2xl font-body font-extrabold text-base border-2 transition-all disabled:opacity-60 disabled:cursor-not-allowed ${
-          saveStatus === 'saved'
-            ? 'bg-emerald-500 border-emerald-600 text-white'
-            : saveStatus === 'error'
-              ? 'bg-rose-100 border-rose-300 text-rose-800'
-              : 'bg-emerald-100 border-emerald-300 text-emerald-800 hover:bg-emerald-200'
-        }`}
-      >
-        {isSaving
-          ? 'Saving...'
-          : saveStatus === 'saved'
-            ? 'Story Saved!'
-            : saveStatus === 'error'
-              ? 'Error - try again'
-              : 'Save Story'}
-      </button>
+      {/* Mode-Specific Tabletop */}
+      <div className="px-4 sm:px-6 pb-8 pt-1">
+        <ModeSpecificPlayArea
+          session={session}
+          mode={currentMode}
+          cefrLevel={cefrLevel}
+          notes={notes}
+          setNotes={setNotes}
+          cardChecks={cardChecks}
+          wordCount={wordCount}
+          newWordsSinceLastCard={newWordsSinceLastCard}
+          drawCard={drawCard}
+          removeCard={removeCard}
+          swapCard={swapCard}
+          holdCard={holdCard}
+          releaseHeldCard={releaseHeldCard}
+          recordDiceRoll={recordDiceRoll}
+          toggleGenre={toggleGenre}
+          setDrawingDataUrl={setDrawingDataUrl}
+          focusCard={card => {
+            soundService.playCardFlip()
+            setFocusedCard(card)
+          }}
+          reshuffle={handleReshuffle}
+          onFinishStory={handleFinishStory}
+        />
+      </div>
 
-      {saveStatus !== 'idle' && saveMessage && (
-        <p className="text-xs text-ink-muted font-body -mt-2 text-center leading-snug">{saveMessage}</p>
+      {/* Card Full-Screen Preview Modal */}
+      {focusedCard && <CardFull card={focusedCard} onClose={() => setFocusedCard(null)} />}
+
+      {/* 7-Category Evaluation & Medals Plaque */}
+      {showPlaque && evaluation && (
+        <EvaluationPlaque
+          evaluation={evaluation}
+          title={title}
+          setTitle={setTitle}
+          studentName={studentName}
+          setStudentName={setStudentName}
+          onClose={() => setShowPlaque(false)}
+          onDownloadWord={() => {
+            handleSaveNow()
+            handleQuickDownloadWord()
+          }}
+          onOpenSendModal={() => {
+            handleSaveNow()
+            setShowPlaque(false)
+            setShowSendModal(true)
+          }}
+          onRequestAiReeval={runAiReeval}
+          aiLoading={evaluatingAi}
+          aiAvailable={Boolean(aiWorkerUrl)}
+          onKeepWritingWithSpark={spark => {
+            setNotes(prev => (prev.trim() ? `${prev.trim()}\n\n[Next spark: ${spark}]\n` : `[Next spark: ${spark}]\n`))
+            setShowPlaque(false)
+          }}
+        />
       )}
 
-      <div className="border-t border-paper-200" />
-
-      <div className="flex flex-col gap-1.5">
-        <p className="text-xs font-body font-extrabold text-ink-muted uppercase tracking-wide">Download</p>
-        <button
-          onClick={onDownloadDocx}
-          className="w-full py-2.5 rounded-2xl border-2 border-sky-200 bg-sky-50 text-sky-800 font-body font-extrabold text-sm hover:bg-sky-100 transition-colors active:scale-95"
-        >
-          Download Story as Word (.docx)
-        </button>
-        <p className="text-xs text-ink-muted font-body leading-snug">
-          Opens as a Word document on any computer. Save the file to keep a permanent copy outside of this app.
-        </p>
-      </div>
-
-      <div className="border-t border-paper-200" />
-
-      <div className="flex flex-col gap-1.5">
-        <p className="text-xs font-body font-extrabold text-ink-muted uppercase tracking-wide">Share via Email</p>
-        {teacherEmail ? (
-          <>
-            <button
-              onClick={onEmailStory}
-              className="w-full py-2.5 rounded-2xl border-2 border-violet-200 bg-violet-50 text-violet-800 font-body font-extrabold text-sm hover:bg-violet-100 transition-colors active:scale-95"
-            >
-              Email Story to Teacher
-            </button>
-            <p className="text-xs text-ink-muted font-body leading-snug">
-              Opens your email app with the story ready to send to <strong>{teacherEmail}</strong>. Just press Send.
-            </p>
-          </>
-        ) : (
-          <>
-            <button
-              disabled
-              className="w-full py-2.5 rounded-2xl border-2 border-paper-200 bg-paper-100 text-ink-muted font-body font-extrabold text-sm opacity-60 cursor-not-allowed"
-            >
-              Email Story
-            </button>
-            <p className="text-xs text-ink-muted font-body leading-snug">
-              No teacher email set up yet.{' '}
-              <button
-                onClick={onOpenTeacherMode}
-                className="underline text-machine-orange font-extrabold"
-              >
-                Set it in Teacher Mode
-              </button>
-            </p>
-          </>
-        )}
-      </div>
-    </div>
+      {/* Word & Mail Attachment Modal */}
+      {showSendModal && (
+        <SendStoryModal
+          session={{ ...session, evaluation: evaluation ?? session.evaluation }}
+          title={title}
+          setTitle={setTitle}
+          studentName={studentName}
+          setStudentName={setStudentName}
+          storyText={notes}
+          onClose={() => setShowSendModal(false)}
+          onSaveBeforeSend={handleSaveNow}
+        />
+      )}
+    </Layout>
   )
 }

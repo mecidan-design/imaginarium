@@ -1,96 +1,143 @@
 import React from 'react'
-import type { GameMode } from '../types'
+import { DECK_THEMES } from '../config/theme'
+import type { GameMode, GameModeId } from '../types'
 
-const MODE_EMOJIS: Record<string, string> = {
-  solo:           '✏️',
-  pass_along:     '🔄',
-  echo:           '🔁',
-  reverse_ending: '⏪',
-  free:           '🎨',
-  drawing:        '🖍️',
-  acting:         '🎭',
-}
-
-const MODE_COLORS: Record<string, { bg: string; border: string; accent: string; icon: string }> = {
-  solo:           { bg: 'bg-amber-50',   border: 'border-amber-200',   accent: 'text-amber-700',   icon: 'bg-amber-100'   },
-  pass_along:     { bg: 'bg-sky-50',     border: 'border-sky-200',     accent: 'text-sky-700',     icon: 'bg-sky-100'     },
-  echo:           { bg: 'bg-violet-50',  border: 'border-violet-200',  accent: 'text-violet-700',  icon: 'bg-violet-100'  },
-  reverse_ending: { bg: 'bg-rose-50',    border: 'border-rose-200',    accent: 'text-rose-700',    icon: 'bg-rose-100'    },
-  free:           { bg: 'bg-emerald-50', border: 'border-emerald-200', accent: 'text-emerald-700', icon: 'bg-emerald-100' },
-  drawing:        { bg: 'bg-orange-50',  border: 'border-orange-200',  accent: 'text-orange-700',  icon: 'bg-orange-100'  },
-  acting:         { bg: 'bg-pink-50',    border: 'border-pink-200',    accent: 'text-pink-700',    icon: 'bg-pink-100'    },
-}
-
-const MODE_CATEGORIES: Record<string, { label: string; emoji: string }[]> = {
-  solo:           [{ label: 'Starter', emoji: '🌟' }, { label: 'Object', emoji: '📦' }, { label: 'State', emoji: '✨' }],
-  pass_along:     [{ label: 'Phrase', emoji: '💬' }, { label: 'Character', emoji: '🐾' }],
-  echo:           [{ label: 'Starter', emoji: '🌟' }, { label: 'Character', emoji: '🐾' }],
-  reverse_ending: [{ label: 'Plot Twist', emoji: '⚡' }, { label: 'State', emoji: '✨' }],
-  free:           [{ label: 'Any cards', emoji: '🃏' }],
-  drawing:        [{ label: 'Object', emoji: '📦' }, { label: 'Character', emoji: '🐾' }],
-  acting:         [{ label: 'Phrase', emoji: '💬' }, { label: 'State', emoji: '✨' }, { label: 'Object', emoji: '📦' }],
+const MODE_VISUALS: Record<
+  GameModeId,
+  { emoji: string; accent: string; surface: string; border: string; tag: string }
+> = {
+  solo: {
+    emoji: '✍️',
+    accent: '#D9814C',
+    surface: '#FDE9D5',
+    border: '#E4A374',
+    tag: 'Turn-by-Turn Dice',
+  },
+  pass_along: {
+    emoji: '🔄',
+    accent: '#8FA373',
+    surface: '#EEF3E4',
+    border: '#B1C494',
+    tag: 'Group Relay',
+  },
+  echo: {
+    emoji: '🗣️',
+    accent: '#9279B4',
+    surface: '#EFEAF6',
+    border: '#B8A4D4',
+    tag: 'Oral Memory Chain',
+  },
+  reverse_ending: {
+    emoji: '⏪',
+    accent: '#667A8E',
+    surface: '#EBF0F4',
+    border: '#9BB0C2',
+    tag: 'Backwards Mystery',
+  },
+  free: {
+    emoji: '✨',
+    accent: '#E0AE42',
+    surface: '#FDF4DC',
+    border: '#E8C56E',
+    tag: '9-Genre Sandbox',
+  },
+  drawing: {
+    emoji: '🎨',
+    accent: '#C78A32',
+    surface: '#FBF0D9',
+    border: '#DFB165',
+    tag: 'Sketch + Story',
+  },
+  acting: {
+    emoji: '🎭',
+    accent: '#B05D72',
+    surface: '#F8EAEE',
+    border: '#D9A3B0',
+    tag: 'Live Stage + 30s Finale',
+  },
 }
 
 interface ModeCardProps {
   mode: GameMode
-  onSelect: (mode: GameMode) => void
-  selected?: boolean
+  onPlay: (mode: GameMode) => void
+  loading?: boolean
 }
 
-export function ModeCard({ mode, onSelect, selected = false }: ModeCardProps) {
-  const emoji = MODE_EMOJIS[mode.id] ?? '🎲'
-  const colors = MODE_COLORS[mode.id] ?? { bg: 'bg-paper-100', border: 'border-paper-200', accent: 'text-ink', icon: 'bg-paper-200' }
-  const categories = MODE_CATEGORIES[mode.id] ?? []
+export function ModeCard({ mode, onPlay, loading = false }: ModeCardProps) {
+  const vis = MODE_VISUALS[mode.id]
 
   return (
     <button
-      onClick={() => onSelect(mode)}
-      className={`
-        w-full text-left p-4 rounded-3xl border-2 transition-all duration-150
-        ${colors.bg} ${colors.border}
-        ${selected ? 'ring-4 ring-machine-orange ring-offset-2 shadow-warm' : 'hover:shadow-card'}
-        active:scale-95
-      `}
+      type="button"
+      onClick={() => onPlay(mode)}
+      disabled={loading}
+      className="group w-full text-left storybook-surface rounded-3xl p-5 flex flex-col justify-between gap-4 hover:-translate-y-1 hover:shadow-card-hover transition-all duration-200 active:scale-[0.98] disabled:opacity-60 relative overflow-hidden"
     >
-      <div className="flex items-start gap-3">
-        <div className={`w-12 h-12 rounded-2xl ${colors.icon} flex items-center justify-center text-2xl flex-shrink-0 border ${colors.border}`}>
-          {emoji}
+      {/* Subtle top ribbon */}
+      <div
+        className="absolute top-0 inset-x-0 h-1.5"
+        style={{ backgroundColor: vis.accent }}
+      />
+
+      <div className="flex flex-col gap-3">
+        <div className="flex items-start justify-between gap-3">
+          <div
+            className="w-12 h-12 rounded-2xl flex items-center justify-center text-2xl border-2 flex-shrink-0 group-hover:scale-110 group-hover:rotate-3 transition-transform"
+            style={{ backgroundColor: vis.surface, borderColor: vis.border }}
+          >
+            {vis.emoji}
+          </div>
+          <span
+            className="text-[0.68rem] font-body font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full border"
+            style={{ backgroundColor: vis.surface, borderColor: vis.border, color: '#2B1C12' }}
+          >
+            {vis.tag}
+          </span>
         </div>
 
-        <div className="flex-1 min-w-0">
-          <div className="flex items-center gap-2 flex-wrap">
-            <h3 className="font-display text-lg text-ink leading-tight">{mode.name}</h3>
-            {selected && (
-              <span className="text-xs bg-machine-orange text-white px-2 py-0.5 rounded-full font-body font-extrabold">
-                Selected!
-              </span>
-            )}
-          </div>
-          <p className="text-sm text-ink-muted mt-1 leading-snug">{mode.shortDescription}</p>
+        <div>
+          <h3 className="font-display text-xl text-ink group-hover:text-machine-orange transition-colors">
+            {mode.name}
+          </h3>
+          <p className="font-body text-sm text-ink-light mt-1 leading-snug">
+            {mode.shortDescription}
+          </p>
+        </div>
 
-          <div className={`flex items-center gap-3 mt-2 text-xs font-body font-extrabold ${colors.accent}`}>
-            <span>⏱ {mode.defaultRoundMinutes} min</span>
-            <span>👥 {mode.minimumPlayers === 1 ? 'Solo or group' : `${mode.minimumPlayers}+ players`}</span>
-          </div>
+        {/* Starting decks preview */}
+        <div className="flex flex-wrap gap-1.5">
+          {mode.requiredCategories.map(cat => {
+            const t = DECK_THEMES[cat]
+            return (
+              <span
+                key={cat}
+                className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[0.7rem] font-body font-extrabold border"
+                style={{
+                  backgroundColor: t.badgeBg,
+                  borderColor: t.badgeBorder,
+                  color: t.badgeText,
+                }}
+              >
+                {t.emoji} {t.label}
+              </span>
+            )
+          })}
         </div>
       </div>
 
-      {categories.length > 0 && (
-        <div className="flex flex-wrap gap-1.5 mt-3 pl-1">
-          {categories.map(cat => (
-            <span
-              key={cat.label}
-              className="inline-flex items-center gap-1 px-2 py-0.5 bg-white/70 rounded-full text-xs font-body font-extrabold text-ink-muted border border-paper-200"
-            >
-              {cat.emoji} {cat.label}
-            </span>
-          ))}
+      {/* Footer row */}
+      <div className="pt-3 border-t border-paper-200 flex items-center justify-between gap-2 text-xs font-body font-extrabold">
+        <div className="flex items-center gap-3 text-ink-muted">
+          <span>⏱ {mode.defaultRoundMinutes}m</span>
+          <span>👥 {mode.minimumPlayers === 1 ? '1+ players' : `${mode.minimumPlayers}+ players`}</span>
         </div>
-      )}
-
-      <p className="text-xs text-ink-muted mt-2.5 italic leading-snug pl-1">
-        💡 {mode.classroomUse}
-      </p>
+        <span
+          className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-white transition-transform group-hover:translate-x-0.5"
+          style={{ backgroundColor: vis.accent }}
+        >
+          {loading ? 'Dealing…' : 'Deal Cards →'}
+        </span>
+      </div>
     </button>
   )
 }

@@ -2,3290 +2,5575 @@
   {
     "id": "character-001",
     "category": "characters",
-    "text": null,
+    "text": "A blue dog",
     "image": "/assets/cards/characters/character-001.png",
-    "tags": [],
+    "tags": [
+      "blue",
+      "dog",
+      "puppy",
+      "pet",
+      "hound",
+      "bark"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Why is this dog blue, and does it have a secret superpower?"
   },
   {
     "id": "character-002",
     "category": "characters",
-    "text": null,
+    "text": "A carpenter",
     "image": "/assets/cards/characters/character-002.png",
-    "tags": [],
+    "tags": [
+      "carpenter",
+      "woodworker",
+      "builder",
+      "saw",
+      "wood",
+      "hammer"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What strange wooden invention is the carpenter secretly building tonight?"
   },
   {
     "id": "character-003",
     "category": "characters",
-    "text": null,
+    "text": "A chameleon",
     "image": "/assets/cards/characters/character-003.png",
-    "tags": [],
+    "tags": [
+      "chameleon",
+      "lizard",
+      "reptile",
+      "camouflage",
+      "color",
+      "colour"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What is this chameleon hiding from by changing its colors?"
   },
   {
     "id": "character-004",
     "category": "characters",
-    "text": null,
+    "text": "A chef",
     "image": "/assets/cards/characters/character-004.png",
-    "tags": [],
+    "tags": [
+      "chef",
+      "cook",
+      "baker",
+      "kitchen",
+      "restaurant",
+      "cooking"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What magical or disastrous dish is the chef cooking right now?"
   },
   {
     "id": "character-005",
     "category": "characters",
-    "text": null,
+    "text": "A dancing elephant",
     "image": "/assets/cards/characters/character-005.png",
-    "tags": [],
+    "tags": [
+      "dancing",
+      "dance",
+      "elephant",
+      "trunk",
+      "music",
+      "dancer"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What music makes this elephant start dancing, and who joins in?"
   },
   {
     "id": "character-006",
     "category": "characters",
-    "text": null,
+    "text": "A doctor",
     "image": "/assets/cards/characters/character-006.png",
-    "tags": [],
+    "tags": [
+      "doctor",
+      "physician",
+      "medic",
+      "hospital",
+      "clinic",
+      "nurse"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What unusual patient just walked into the doctor's office?"
   },
   {
     "id": "character-007",
     "category": "characters",
-    "text": null,
+    "text": "A dragon",
     "image": "/assets/cards/characters/character-007.png",
-    "tags": [],
+    "tags": [
+      "dragon",
+      "drake",
+      "wyvern",
+      "fire",
+      "wings",
+      "scales"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Is this dragon fierce or friendly, and what treasure does it guard?"
   },
   {
     "id": "character-008",
     "category": "characters",
-    "text": null,
+    "text": "A fairy",
     "image": "/assets/cards/characters/character-008.png",
-    "tags": [],
+    "tags": [
+      "fairy",
+      "pixie",
+      "sprite",
+      "wand",
+      "magic",
+      "fae"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What mischievous wish or tiny spell is this fairy about to cast?"
   },
   {
     "id": "character-009",
     "category": "characters",
-    "text": null,
+    "text": "A fancy penguin",
     "image": "/assets/cards/characters/character-009.png",
-    "tags": [],
+    "tags": [
+      "fancy",
+      "penguin",
+      "tuxedo",
+      "posh",
+      "bird",
+      "bowtie"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Where is this fancy penguin going in its bow tie and top hat?"
   },
   {
     "id": "character-010",
     "category": "characters",
-    "text": null,
+    "text": "A firefighter",
     "image": "/assets/cards/characters/character-010.png",
-    "tags": [],
+    "tags": [
+      "firefighter",
+      "fireman",
+      "rescue",
+      "flame",
+      "fire",
+      "hero"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What surprising emergency just called this brave firefighter into action?"
   },
   {
     "id": "character-011",
     "category": "characters",
-    "text": null,
+    "text": "A firefly",
     "image": "/assets/cards/characters/character-011.png",
-    "tags": [],
+    "tags": [
+      "firefly",
+      "lightning bug",
+      "glowbug",
+      "insect",
+      "bug",
+      "glow"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Where is this glowing firefly leading you in the dark?"
   },
   {
     "id": "character-012",
     "category": "characters",
-    "text": null,
+    "text": "A fluffy cat",
     "image": "/assets/cards/characters/character-012.png",
-    "tags": [],
+    "tags": [
+      "fluffy",
+      "cat",
+      "kitten",
+      "kitty",
+      "feline",
+      "fur"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What secret is this fluffy cat hiding under all that fur?"
   },
   {
     "id": "character-013",
     "category": "characters",
-    "text": null,
+    "text": "A genie",
     "image": "/assets/cards/characters/character-013.png",
-    "tags": [],
+    "tags": [
+      "genie",
+      "djinn",
+      "jinn",
+      "lamp",
+      "wish",
+      "magic"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What happens when the genie grants a wish with a funny twist?"
   },
   {
     "id": "character-014",
     "category": "characters",
-    "text": null,
+    "text": "A ghost",
     "image": "/assets/cards/characters/character-014.png",
-    "tags": [],
+    "tags": [
+      "ghost",
+      "spirit",
+      "phantom",
+      "spooky",
+      "haunt",
+      "specter"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Is this friendly ghost looking for something it lost long ago?"
   },
   {
     "id": "character-015",
     "category": "characters",
-    "text": null,
+    "text": "A giant",
     "image": "/assets/cards/characters/character-015.png",
-    "tags": [],
+    "tags": [
+      "giant",
+      "titan",
+      "cyclops",
+      "colossus",
+      "huge",
+      "enormous"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Why is this giant feeling lonely, or what tiny thing scares it?"
   },
   {
     "id": "character-016",
     "category": "characters",
-    "text": null,
+    "text": "A grandmother",
     "image": "/assets/cards/characters/character-016.png",
-    "tags": [],
+    "tags": [
+      "grandmother",
+      "grandma",
+      "granny",
+      "nana",
+      "elder",
+      "tea"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What surprising adventure from her youth is this grandmother about to share?"
   },
   {
     "id": "character-017",
     "category": "characters",
-    "text": null,
+    "text": "A grumpy frog",
     "image": "/assets/cards/characters/character-017.png",
-    "tags": [],
+    "tags": [
+      "grumpy",
+      "frog",
+      "toad",
+      "angry",
+      "amphibian",
+      "croak"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What happened today to make this frog so grumpy?"
   },
   {
     "id": "character-018",
     "category": "characters",
-    "text": null,
+    "text": "A horse wearing a wig",
     "image": "/assets/cards/characters/character-018.png",
-    "tags": [],
+    "tags": [
+      "horse",
+      "wig",
+      "pony",
+      "stallion",
+      "hair",
+      "mare"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Why is this horse wearing a colorful wig, and who is it fooling?"
   },
   {
     "id": "character-019",
     "category": "characters",
-    "text": null,
+    "text": "A huge fish",
     "image": "/assets/cards/characters/character-019.png",
-    "tags": [],
+    "tags": [
+      "huge",
+      "fish",
+      "giant",
+      "big",
+      "swim",
+      "sea"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What did this huge fish accidentally swallow at the bottom of the sea?"
   },
   {
     "id": "character-020",
     "category": "characters",
-    "text": null,
+    "text": "A king",
     "image": "/assets/cards/characters/character-020.png",
-    "tags": [],
+    "tags": [
+      "king",
+      "monarch",
+      "ruler",
+      "crown",
+      "royal",
+      "majesty"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What ridiculous new law did this king just announce to his kingdom?"
   },
   {
     "id": "character-021",
     "category": "characters",
-    "text": null,
+    "text": "A knight",
     "image": "/assets/cards/characters/character-021.png",
-    "tags": [],
+    "tags": [
+      "knight",
+      "armor",
+      "armour",
+      "warrior",
+      "helmet",
+      "paladin"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What impossible quest did this brave knight just accept?"
   },
   {
     "id": "character-022",
     "category": "characters",
-    "text": null,
+    "text": "A mermaid",
     "image": "/assets/cards/characters/character-022.png",
-    "tags": [],
+    "tags": [
+      "mermaid",
+      "merman",
+      "siren",
+      "tail",
+      "ocean",
+      "sea"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What shiny object from the human world did this mermaid just find?"
   },
   {
     "id": "character-023",
     "category": "characters",
-    "text": null,
+    "text": "A mouse",
     "image": "/assets/cards/characters/character-023.png",
-    "tags": [],
+    "tags": [
+      "mouse",
+      "mice",
+      "rodent",
+      "rat",
+      "squeak",
+      "tiny"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How will this tiny mouse outsmart someone ten times its size?"
   },
   {
     "id": "character-024",
     "category": "characters",
-    "text": null,
+    "text": "A pilot",
     "image": "/assets/cards/characters/character-024.png",
-    "tags": [],
+    "tags": [
+      "pilot",
+      "aviator",
+      "captain",
+      "plane",
+      "fly",
+      "airplane"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Where is this pilot flying, and what goes wrong above the clouds?"
   },
   {
     "id": "character-025",
     "category": "characters",
-    "text": null,
+    "text": "A pirate",
     "image": "/assets/cards/characters/character-025.png",
-    "tags": [],
+    "tags": [
+      "pirate",
+      "buccaneer",
+      "captain",
+      "eyepatch",
+      "treasure",
+      "ship"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What unusual treasure is marked on this pirate's secret map?"
   },
   {
     "id": "character-026",
     "category": "characters",
-    "text": null,
+    "text": "A police officer",
     "image": "/assets/cards/characters/character-026.png",
-    "tags": [],
+    "tags": [
+      "police",
+      "officer",
+      "cop",
+      "policeman",
+      "detective",
+      "siren"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What bizarre mystery is this police officer trying to solve today?"
   },
   {
     "id": "character-027",
     "category": "characters",
-    "text": null,
+    "text": "A queen",
     "image": "/assets/cards/characters/character-027.png",
-    "tags": [],
+    "tags": [
+      "queen",
+      "monarch",
+      "ruler",
+      "crown",
+      "royal",
+      "majesty"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What royal secret is this queen keeping from the entire kingdom?"
   },
   {
     "id": "character-028",
     "category": "characters",
-    "text": null,
+    "text": "A reading shark",
     "image": "/assets/cards/characters/character-028.png",
-    "tags": [],
+    "tags": [
+      "reading",
+      "read",
+      "shark",
+      "book",
+      "smart",
+      "glasses"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What book has this shark hooked, and why does it wear glasses?"
   },
   {
     "id": "character-029",
     "category": "characters",
-    "text": null,
+    "text": "A robot",
     "image": "/assets/cards/characters/character-029.png",
-    "tags": [],
+    "tags": [
+      "robot",
+      "android",
+      "cyborg",
+      "bot",
+      "machine",
+      "mechanical"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What weird glitch just made this robot develop a mind of its own?"
   },
   {
     "id": "character-030",
     "category": "characters",
-    "text": null,
+    "text": "A singer",
     "image": "/assets/cards/characters/character-030.png",
-    "tags": [],
+    "tags": [
+      "singer",
+      "vocalist",
+      "musician",
+      "sing",
+      "microphone",
+      "song"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What happens when this singer hits a note that changes the world?"
   },
   {
     "id": "character-031",
     "category": "characters",
-    "text": null,
+    "text": "A singing bird",
     "image": "/assets/cards/characters/character-031.png",
-    "tags": [],
+    "tags": [
+      "singing",
+      "bird",
+      "songbird",
+      "sing",
+      "chirp",
+      "wings"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What secret message is hidden inside this bird's sweet song?"
   },
   {
     "id": "character-032",
     "category": "characters",
-    "text": null,
+    "text": "A snake",
     "image": "/assets/cards/characters/character-032.png",
-    "tags": [],
+    "tags": [
+      "snake",
+      "serpent",
+      "viper",
+      "cobra",
+      "slither",
+      "reptile"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Where is this sneaky snake slithering, and is it friend or foe?"
   },
   {
     "id": "character-033",
     "category": "characters",
-    "text": null,
+    "text": "A sporty bear",
     "image": "/assets/cards/characters/character-033.png",
-    "tags": [],
+    "tags": [
+      "sporty",
+      "bear",
+      "athlete",
+      "sport",
+      "ball",
+      "cub"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What big championship is this sporty bear training to win?"
   },
   {
     "id": "character-034",
     "category": "characters",
-    "text": null,
+    "text": "A spy",
     "image": "/assets/cards/characters/character-034.png",
-    "tags": [],
+    "tags": [
+      "spy",
+      "agent",
+      "detective",
+      "secret",
+      "undercover",
+      "investigator"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What top-secret clue did this spy just spot through the magnifying glass?"
   },
   {
     "id": "character-035",
     "category": "characters",
-    "text": null,
+    "text": "A starfish",
     "image": "/assets/cards/characters/character-035.png",
-    "tags": [],
+    "tags": [
+      "starfish",
+      "sea star",
+      "ocean",
+      "star",
+      "marine",
+      "beach"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What wish did this starfish make while looking up at the night sky?"
   },
   {
     "id": "character-036",
     "category": "characters",
-    "text": null,
+    "text": "A teacher",
     "image": "/assets/cards/characters/character-036.png",
-    "tags": [],
+    "tags": [
+      "teacher",
+      "professor",
+      "educator",
+      "tutor",
+      "school",
+      "class"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What unforgettable lesson or wild surprise does this teacher have planned today?"
   },
   {
     "id": "character-037",
     "category": "characters",
-    "text": null,
+    "text": "A traveller",
     "image": "/assets/cards/characters/character-037.png",
-    "tags": [],
+    "tags": [
+      "traveller",
+      "traveler",
+      "wanderer",
+      "tourist",
+      "suitcase",
+      "journey"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What mysterious souvenirs are packed inside this traveller's heavy suitcases?"
   },
   {
     "id": "character-038",
     "category": "characters",
-    "text": null,
+    "text": "A unicorn",
     "image": "/assets/cards/characters/character-038.png",
-    "tags": [],
+    "tags": [
+      "unicorn",
+      "horn",
+      "magic",
+      "horse",
+      "mythical",
+      "sparkle"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What magical power does this unicorn's sparkling horn unlock?"
   },
   {
     "id": "character-039",
     "category": "characters",
-    "text": null,
+    "text": "A vampire",
     "image": "/assets/cards/characters/character-039.png",
-    "tags": [],
+    "tags": [
+      "vampire",
+      "dracula",
+      "fangs",
+      "bat",
+      "blood",
+      "undead"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Why does this vampire secretly hate garlic and love midnight snacks?"
   },
   {
     "id": "character-040",
     "category": "characters",
-    "text": null,
+    "text": "A werewolf",
     "image": "/assets/cards/characters/character-040.png",
-    "tags": [],
+    "tags": [
+      "werewolf",
+      "wolfman",
+      "wolf",
+      "lycan",
+      "howl",
+      "monster"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What happens when the full moon rises and this werewolf wakes up?"
   },
   {
     "id": "character-041",
     "category": "characters",
-    "text": null,
+    "text": "A wise turtle",
     "image": "/assets/cards/characters/character-041.png",
-    "tags": [],
+    "tags": [
+      "wise",
+      "turtle",
+      "tortoise",
+      "sage",
+      "elder",
+      "shell"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What ancient riddle or advice will this wise turtle offer you?"
   },
   {
     "id": "character-042",
     "category": "characters",
-    "text": null,
+    "text": "A witch",
     "image": "/assets/cards/characters/character-042.png",
-    "tags": [],
+    "tags": [
+      "witch",
+      "sorceress",
+      "wizard",
+      "magic",
+      "spell",
+      "broom"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What bubbly potion just went hilariously wrong in this witch's cauldron?"
   },
   {
     "id": "character-043",
     "category": "characters",
-    "text": null,
+    "text": "An actor",
     "image": "/assets/cards/characters/character-043.png",
-    "tags": [],
+    "tags": [
+      "actor",
+      "actress",
+      "performer",
+      "theater",
+      "theatre",
+      "stage"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What dramatic role is this actor playing, and what goes wrong onstage?"
   },
   {
     "id": "character-044",
     "category": "characters",
-    "text": null,
+    "text": "An artist octopus",
     "image": "/assets/cards/characters/character-044.png",
-    "tags": [],
+    "tags": [
+      "artist",
+      "octopus",
+      "painter",
+      "paint",
+      "tentacle",
+      "art"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How does this octopus paint eight masterpieces at the exact same time?"
   },
   {
     "id": "character-045",
     "category": "characters",
-    "text": null,
+    "text": "An astronaut",
     "image": "/assets/cards/characters/character-045.png",
-    "tags": [],
+    "tags": [
+      "astronaut",
+      "spaceman",
+      "cosmonaut",
+      "space",
+      "rocket",
+      "helmet"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What strange discovery did this astronaut just make out in deep space?"
   },
   {
     "id": "character-046",
     "category": "characters",
-    "text": null,
+    "text": "An elf",
     "image": "/assets/cards/characters/character-046.png",
-    "tags": [],
+    "tags": [
+      "elf",
+      "elves",
+      "pixie",
+      "goblin",
+      "pointy",
+      "magic"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What magical trick or workshop gadget is this clever elf crafting?"
   },
   {
     "id": "character-047",
     "category": "characters",
-    "text": null,
+    "text": "An explorer",
     "image": "/assets/cards/characters/character-047.png",
-    "tags": [],
+    "tags": [
+      "explorer",
+      "adventurer",
+      "scout",
+      "compass",
+      "map",
+      "expedition"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What forgotten place is marked with a red X on this explorer's map?"
   },
   {
     "id": "character-048",
     "category": "characters",
-    "text": null,
+    "text": "An imaginary friend",
     "image": "/assets/cards/characters/character-048.png",
-    "tags": [],
+    "tags": [
+      "imaginary",
+      "friend",
+      "invisible",
+      "pretend",
+      "companion",
+      "buddy"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What wild adventures do you and your imaginary friend go on together?"
   },
   {
     "id": "character-049",
     "category": "characters",
-    "text": null,
+    "text": "An ogre",
     "image": "/assets/cards/characters/character-049.png",
-    "tags": [],
+    "tags": [
+      "ogre",
+      "troll",
+      "monster",
+      "beast",
+      "goblin",
+      "giant"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Does this grumpy ogre just want a friend, or a giant snack?"
   },
   {
     "id": "character-050",
     "category": "characters",
-    "text": null,
+    "text": "The moon",
     "image": "/assets/cards/characters/character-050.png",
-    "tags": [],
+    "tags": [
+      "moon",
+      "lunar",
+      "crescent",
+      "night",
+      "sky",
+      "glow"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What happens on Earth if the moon decides to come down and visit?"
   },
   {
     "id": "character-051",
     "category": "characters",
-    "text": null,
+    "text": "You",
     "image": "/assets/cards/characters/character-051.png",
-    "tags": [],
+    "tags": [
+      "you",
+      "yourself",
+      "i",
+      "me",
+      "my",
+      "myself"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "If you suddenly stepped into this story, what would you do first?"
   },
   {
     "id": "object-001",
     "category": "objects",
-    "text": null,
+    "text": "A carpet",
     "image": "/assets/cards/objects/object-001.png",
-    "tags": [],
+    "tags": [
+      "carpet",
+      "rug",
+      "mat",
+      "flying",
+      "fabric"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Could this carpet suddenly fly your hero over danger or hide a secret trapdoor?"
   },
   {
     "id": "object-002",
     "category": "objects",
-    "text": null,
+    "text": "A coat",
     "image": "/assets/cards/objects/object-002.png",
-    "tags": [],
+    "tags": [
+      "coat",
+      "jacket",
+      "pockets",
+      "cloak",
+      "wear"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What surprising treasure or rescue tool is hidden inside this coat's deep pockets?"
   },
   {
     "id": "object-003",
     "category": "objects",
-    "text": null,
+    "text": "A dice",
     "image": "/assets/cards/objects/object-003.png",
-    "tags": [],
+    "tags": [
+      "dice",
+      "die",
+      "roll",
+      "luck",
+      "cube",
+      "chance"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What magical twist happens the moment your character rolls this lucky dice?"
   },
   {
     "id": "object-004",
     "category": "objects",
-    "text": null,
+    "text": "A drone",
     "image": "/assets/cards/objects/object-004.png",
-    "tags": [],
+    "tags": [
+      "drone",
+      "flying",
+      "camera",
+      "robot",
+      "scout"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How could this buzzing drone spy on trouble or airlift your hero to safety?"
   },
   {
     "id": "object-005",
     "category": "objects",
-    "text": null,
+    "text": "A footprint",
     "image": "/assets/cards/objects/object-005.png",
-    "tags": [],
+    "tags": [
+      "footprint",
+      "footprints",
+      "tracks",
+      "clue",
+      "pawprint",
+      "trail"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Whose mysterious footprint is this, and how does following it save the day?"
   },
   {
     "id": "object-006",
     "category": "objects",
-    "text": null,
+    "text": "A fortune cookie",
     "image": "/assets/cards/objects/object-006.png",
-    "tags": [],
+    "tags": [
+      "fortune",
+      "cookie",
+      "message",
+      "prediction",
+      "paper",
+      "snack"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What impossible prediction inside this fortune cookie suddenly comes true just in time?"
   },
   {
     "id": "object-007",
     "category": "objects",
-    "text": null,
+    "text": "A fridge",
     "image": "/assets/cards/objects/object-007.png",
-    "tags": [],
+    "tags": [
+      "fridge",
+      "refrigerator",
+      "freezer",
+      "cold",
+      "ice",
+      "door"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Could opening this fridge reveal a frozen portal or cool down a fiery crisis?"
   },
   {
     "id": "object-008",
     "category": "objects",
-    "text": null,
+    "text": "A glowing cable",
     "image": "/assets/cards/objects/object-008.png",
-    "tags": [],
+    "tags": [
+      "cable",
+      "wire",
+      "cord",
+      "plug",
+      "glowing",
+      "electric"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What strange machine wakes up if you plug in this glowing cable?"
   },
   {
     "id": "object-009",
     "category": "objects",
-    "text": null,
+    "text": "A jar of light",
     "image": "/assets/cards/objects/object-009.png",
-    "tags": [],
+    "tags": [
+      "jar",
+      "light",
+      "glow",
+      "lantern",
+      "bright",
+      "glass"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What happens when your character unscrews this jar of light in total darkness?"
   },
   {
     "id": "object-010",
     "category": "objects",
-    "text": null,
+    "text": "A ladder",
     "image": "/assets/cards/objects/object-010.png",
-    "tags": [],
+    "tags": [
+      "ladder",
+      "climb",
+      "steps",
+      "rungs",
+      "wooden",
+      "escape"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What if this ladder keeps stretching upward until it reaches the clouds?"
   },
   {
     "id": "object-011",
     "category": "objects",
-    "text": null,
+    "text": "A notebook",
     "image": "/assets/cards/objects/object-011.png",
-    "tags": [],
+    "tags": [
+      "notebook",
+      "notepad",
+      "journal",
+      "notes",
+      "pages",
+      "write"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What if everything your hero scribbles in this notebook leaps off the page?"
   },
   {
     "id": "object-012",
     "category": "objects",
-    "text": null,
+    "text": "A red balloon",
     "image": "/assets/cards/objects/object-012.png",
-    "tags": [],
+    "tags": [
+      "balloon",
+      "red",
+      "float",
+      "string",
+      "fly",
+      "air"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Could holding this red balloon lift your character right out of danger?"
   },
   {
     "id": "object-013",
     "category": "objects",
-    "text": null,
+    "text": "A rope",
     "image": "/assets/cards/objects/object-013.png",
-    "tags": [],
+    "tags": [
+      "rope",
+      "cord",
+      "knot",
+      "tie",
+      "lasso",
+      "climb"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How could this trusty rope swing your hero across trouble or trap a villain?"
   },
   {
     "id": "object-014",
     "category": "objects",
-    "text": null,
+    "text": "A rubber",
     "image": "/assets/cards/objects/object-014.png",
-    "tags": [],
+    "tags": [
+      "rubber",
+      "eraser",
+      "erase",
+      "rub",
+      "vanish",
+      "mistake"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What if this rubber can erase real walls, monsters, or big mistakes?"
   },
   {
     "id": "object-015",
     "category": "objects",
-    "text": null,
+    "text": "A sealed letter",
     "image": "/assets/cards/objects/object-015.png",
-    "tags": [],
+    "tags": [
+      "letter",
+      "envelope",
+      "sealed",
+      "mail",
+      "message",
+      "secret"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What urgent secret inside this sealed letter changes everyone's plan?"
   },
   {
     "id": "object-016",
     "category": "objects",
-    "text": null,
+    "text": "A seed",
     "image": "/assets/cards/objects/object-016.png",
-    "tags": [],
+    "tags": [
+      "seed",
+      "plant",
+      "grow",
+      "sprout",
+      "bean",
+      "giant"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What giant wonder sprouts in seconds when you drop this seed on the ground?"
   },
   {
     "id": "object-017",
     "category": "objects",
-    "text": null,
+    "text": "A shiny stone",
     "image": "/assets/cards/objects/object-017.png",
-    "tags": [],
+    "tags": [
+      "stone",
+      "rock",
+      "gem",
+      "shiny",
+      "crystal",
+      "pebble"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What hidden power wakes up when this shiny stone catches the light?"
   },
   {
     "id": "object-018",
     "category": "objects",
-    "text": null,
+    "text": "A spaceship",
     "image": "/assets/cards/objects/object-018.png",
-    "tags": [],
+    "tags": [
+      "spaceship",
+      "rocket",
+      "ship",
+      "space",
+      "blast",
+      "fly"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Where could this spaceship blast your character off to in a split second?"
   },
   {
     "id": "object-019",
     "category": "objects",
-    "text": null,
+    "text": "A spoon",
     "image": "/assets/cards/objects/object-019.png",
-    "tags": [],
+    "tags": [
+      "spoon",
+      "utensil",
+      "dig",
+      "scoop",
+      "catapult",
+      "silver"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How could an ordinary spoon become a tiny shovel, mirror, or heroic catapult?"
   },
   {
     "id": "object-020",
     "category": "objects",
-    "text": null,
+    "text": "A water bottle",
     "image": "/assets/cards/objects/object-020.png",
-    "tags": [],
+    "tags": [
+      "water",
+      "bottle",
+      "drink",
+      "splash",
+      "liquid",
+      "flask"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Could one splash from this water bottle revive something magical or stop disaster?"
   },
   {
     "id": "object-021",
     "category": "objects",
-    "text": null,
+    "text": "A whistle",
     "image": "/assets/cards/objects/object-021.png",
-    "tags": [],
+    "tags": [
+      "whistle",
+      "blow",
+      "sound",
+      "signal",
+      "alarm",
+      "summon"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who or what races to the rescue when your hero blows this whistle?"
   },
   {
     "id": "object-022",
     "category": "objects",
-    "text": null,
+    "text": "An egg",
     "image": "/assets/cards/objects/object-022.png",
-    "tags": [],
+    "tags": [
+      "egg",
+      "shell",
+      "hatch",
+      "crack",
+      "creature",
+      "nest"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What unexpected creature hatches from this egg right when help is needed most?"
   },
   {
     "id": "object-023",
     "category": "objects",
-    "text": null,
+    "text": "An old radio",
     "image": "/assets/cards/objects/object-023.png",
-    "tags": [],
+    "tags": [
+      "radio",
+      "old",
+      "broadcast",
+      "signal",
+      "music",
+      "tune"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What secret broadcast from the past or future plays on this old radio?"
   },
   {
     "id": "object-024",
     "category": "objects",
-    "text": null,
+    "text": "An umbrella",
     "image": "/assets/cards/objects/object-024.png",
-    "tags": [],
+    "tags": [
+      "umbrella",
+      "parasol",
+      "rain",
+      "shield",
+      "parachute",
+      "fly"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Could this umbrella turn into a parachute, a boat, or a magical shield?"
   },
   {
     "id": "object-025",
     "category": "objects",
-    "text": null,
+    "text": "A teddy bear",
     "image": "/assets/cards/objects/object-025.png",
-    "tags": [],
+    "tags": [
+      "teddy",
+      "bear",
+      "plush",
+      "toy",
+      "stuffed",
+      "cuddly"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What happens if this teddy bear suddenly comes alive to protect your hero?"
   },
   {
     "id": "object-026",
     "category": "objects",
-    "text": null,
+    "text": "An invisibility cloak",
     "image": "/assets/cards/objects/object-026.png",
-    "tags": [],
+    "tags": [
+      "invisibility",
+      "cloak",
+      "invisible",
+      "cape",
+      "hide",
+      "vanish"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How could sneaking past trouble under this invisibility cloak save the mission?"
   },
   {
     "id": "object-027",
     "category": "objects",
-    "text": null,
+    "text": "A blanket",
     "image": "/assets/cards/objects/object-027.png",
-    "tags": [],
+    "tags": [
+      "blanket",
+      "quilt",
+      "cover",
+      "sheet",
+      "warm",
+      "fort"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Could this blanket become a superhero cape, a cozy fortress, or a glider?"
   },
   {
     "id": "object-028",
     "category": "objects",
-    "text": null,
+    "text": "A tent",
     "image": "/assets/cards/objects/object-028.png",
-    "tags": [],
+    "tags": [
+      "tent",
+      "camp",
+      "shelter",
+      "canopy",
+      "hideout"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What if this tiny tent hides a huge secret headquarters inside?"
   },
   {
     "id": "object-029",
     "category": "objects",
-    "text": null,
+    "text": "A broom",
     "image": "/assets/cards/objects/object-029.png",
-    "tags": [],
+    "tags": [
+      "broom",
+      "broomstick",
+      "sweep",
+      "fly",
+      "witch",
+      "clean"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Could this broom sweep away a storm or carry your character into the sky?"
   },
   {
     "id": "object-030",
     "category": "objects",
-    "text": null,
+    "text": "A chair",
     "image": "/assets/cards/objects/object-030.png",
-    "tags": [],
+    "tags": [
+      "chair",
+      "seat",
+      "wooden",
+      "stool",
+      "throne"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What happens if sitting in this chair teleports you or launches you skyward?"
   },
   {
     "id": "object-031",
     "category": "objects",
-    "text": null,
+    "text": "A button",
     "image": "/assets/cards/objects/object-031.png",
-    "tags": [],
+    "tags": [
+      "button",
+      "press",
+      "push",
+      "switch",
+      "fastener"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What wild chain reaction starts the moment someone presses this mysterious button?"
   },
   {
     "id": "object-032",
     "category": "objects",
-    "text": null,
+    "text": "A suitcase",
     "image": "/assets/cards/objects/object-032.png",
-    "tags": [],
+    "tags": [
+      "suitcase",
+      "luggage",
+      "bag",
+      "pack",
+      "travel",
+      "trunk"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What impossible room, creature, or escape kit is packed inside this suitcase?"
   },
   {
     "id": "object-033",
     "category": "objects",
-    "text": null,
+    "text": "A magic paintbrush",
     "image": "/assets/cards/objects/object-033.png",
-    "tags": [],
+    "tags": [
+      "paintbrush",
+      "brush",
+      "paint",
+      "magic",
+      "draw",
+      "create"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What rescue door or helper will your character paint into reality right now?"
   },
   {
     "id": "object-034",
     "category": "objects",
-    "text": null,
+    "text": "A weird watch",
     "image": "/assets/cards/objects/object-034.png",
-    "tags": [],
+    "tags": [
+      "watch",
+      "clock",
+      "time",
+      "weird",
+      "hands",
+      "rewind"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Can this weird watch freeze time, rewind a mistake, or jump to tomorrow?"
   },
   {
     "id": "object-035",
     "category": "objects",
-    "text": null,
+    "text": "A toothbrush",
     "image": "/assets/cards/objects/object-035.png",
-    "tags": [],
+    "tags": [
+      "toothbrush",
+      "brush",
+      "teeth",
+      "scrub",
+      "clean",
+      "foam"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How could a humble toothbrush scrub away a curse or distract a giant?"
   },
   {
     "id": "object-036",
     "category": "objects",
-    "text": null,
+    "text": "A golden key",
     "image": "/assets/cards/objects/object-036.png",
-    "tags": [],
+    "tags": [
+      "key",
+      "golden",
+      "gold",
+      "unlock",
+      "lock",
+      "door"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What hidden door, chest, or frozen heart will this golden key unlock?"
   },
   {
     "id": "object-037",
     "category": "objects",
-    "text": null,
+    "text": "A closed box",
     "image": "/assets/cards/objects/object-037.png",
-    "tags": [],
+    "tags": [
+      "box",
+      "closed",
+      "cardboard",
+      "package",
+      "parcel",
+      "crate"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What surprising ally or gadget pops out when you open this closed box?"
   },
   {
     "id": "object-038",
     "category": "objects",
-    "text": null,
+    "text": "A crystal ball",
     "image": "/assets/cards/objects/object-038.png",
-    "tags": [],
+    "tags": [
+      "crystal",
+      "ball",
+      "orb",
+      "fortune",
+      "vision",
+      "magic"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What clue about the future glows inside this crystal ball just in time?"
   },
   {
     "id": "object-039",
     "category": "objects",
-    "text": null,
+    "text": "A colourful flower",
     "image": "/assets/cards/objects/object-039.png",
-    "tags": [],
+    "tags": [
+      "flower",
+      "colourful",
+      "colorful",
+      "petals",
+      "bloom",
+      "rainbow"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What magical power does each rainbow petal of this colourful flower hold?"
   },
   {
     "id": "object-040",
     "category": "objects",
-    "text": null,
+    "text": "A book",
     "image": "/assets/cards/objects/object-040.png",
-    "tags": [],
+    "tags": [
+      "book",
+      "pages",
+      "story",
+      "read",
+      "spellbook",
+      "novel"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Could opening this book pull your hero inside another world or reveal a spell?"
   },
   {
     "id": "object-041",
     "category": "objects",
-    "text": null,
+    "text": "A torch",
     "image": "/assets/cards/objects/object-041.png",
-    "tags": [],
+    "tags": [
+      "torch",
+      "flashlight",
+      "light",
+      "beam",
+      "shine",
+      "lamp"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What invisible clue or secret path appears when this torch shines on it?"
   },
   {
     "id": "object-042",
     "category": "objects",
-    "text": null,
+    "text": "A birthday card",
     "image": "/assets/cards/objects/object-042.png",
-    "tags": [],
+    "tags": [
+      "birthday",
+      "card",
+      "wish",
+      "party",
+      "celebration",
+      "greeting"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What if opening this birthday card grants one wild wish to save everyone?"
   },
   {
     "id": "object-043",
     "category": "objects",
-    "text": null,
+    "text": "Poison",
     "image": "/assets/cards/objects/object-043.png",
-    "tags": [],
+    "tags": [
+      "poison",
+      "potion",
+      "bottle",
+      "toxic",
+      "elixir",
+      "skull"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Could this bottle of poison actually be a shrinking potion or clever decoy?"
   },
   {
     "id": "object-044",
     "category": "objects",
-    "text": null,
+    "text": "A hat",
     "image": "/assets/cards/objects/object-044.png",
-    "tags": [],
+    "tags": [
+      "hat",
+      "cap",
+      "fedora",
+      "wear",
+      "disguise",
+      "magic"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What happens when your character puts on this hat or pulls something from it?"
   },
   {
     "id": "object-045",
     "category": "objects",
-    "text": null,
+    "text": "A bridge",
     "image": "/assets/cards/objects/object-045.png",
-    "tags": [],
+    "tags": [
+      "bridge",
+      "arch",
+      "cross",
+      "river",
+      "path",
+      "crossing"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Where does this bridge lead if it suddenly appears right across the obstacle?"
   },
   {
     "id": "object-046",
     "category": "objects",
-    "text": null,
+    "text": "A bucket",
     "image": "/assets/cards/objects/object-046.png",
-    "tags": [],
+    "tags": [
+      "bucket",
+      "pail",
+      "carry",
+      "water",
+      "helmet",
+      "scoop"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How could this bucket douse a disaster, catch a falling star, or hide someone?"
   },
   {
     "id": "object-047",
     "category": "objects",
-    "text": null,
+    "text": "A bicycle",
     "image": "/assets/cards/objects/object-047.png",
-    "tags": [],
+    "tags": [
+      "bicycle",
+      "bike",
+      "cycle",
+      "ride",
+      "wheels",
+      "pedal"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What happens if pedaling this bicycle fast enough lets you outrun time?"
   },
   {
     "id": "object-048",
     "category": "objects",
-    "text": null,
+    "text": "A camera",
     "image": "/assets/cards/objects/object-048.png",
-    "tags": [],
+    "tags": [
+      "camera",
+      "photo",
+      "picture",
+      "flash",
+      "snapshot",
+      "lens"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What if snapping a photo with this camera freezes a monster in place?"
   },
   {
     "id": "object-049",
     "category": "objects",
-    "text": null,
+    "text": "A guitar",
     "image": "/assets/cards/objects/object-049.png",
-    "tags": [],
+    "tags": [
+      "guitar",
+      "music",
+      "strings",
+      "play",
+      "song",
+      "instrument"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Could playing one magic chord on this guitar calm a beast or open doors?"
   },
   {
     "id": "object-050",
     "category": "objects",
-    "text": null,
+    "text": "A cloud in a box",
     "image": "/assets/cards/objects/object-050.png",
-    "tags": [],
+    "tags": [
+      "cloud",
+      "box",
+      "weather",
+      "rain",
+      "float",
+      "sky"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What happens when you release this cloud in a box to float or summon rain?"
   },
   {
     "id": "object-051",
     "category": "objects",
-    "text": null,
+    "text": "A pair of scissors",
     "image": "/assets/cards/objects/object-051.png",
-    "tags": [],
+    "tags": [
+      "scissors",
+      "cut",
+      "snip",
+      "blades",
+      "shear",
+      "trim"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What if these scissors can snip open a doorway right through thin air?"
   },
   {
     "id": "phrase-001",
     "category": "phrases",
-    "text": null,
+    "text": "I swear it wasn't me",
     "image": "/assets/cards/phrases/phrase-001.png",
-    "tags": [],
+    "tags": [
+      "guilty",
+      "denial",
+      "mischief",
+      "trouble"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Blurt this out while hiding something messy or broken behind your back."
   },
   {
     "id": "phrase-002",
     "category": "phrases",
-    "text": null,
+    "text": "Should I go or not?",
     "image": "/assets/cards/phrases/phrase-002.png",
-    "tags": [],
+    "tags": [
+      "hesitation",
+      "choice",
+      "nervous",
+      "suspense"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Whisper this to yourself while standing in front of a mysterious glowing door."
   },
   {
     "id": "phrase-003",
     "category": "phrases",
-    "text": null,
+    "text": "I am really scared",
     "image": "/assets/cards/phrases/phrase-003.png",
-    "tags": [],
+    "tags": [
+      "fear",
+      "spooky",
+      "nervous",
+      "danger"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Have a brave-looking hero whisper this when the lights suddenly flicker out."
   },
   {
     "id": "phrase-004",
     "category": "phrases",
-    "text": null,
+    "text": "This is not what I expected",
     "image": "/assets/cards/phrases/phrase-004.png",
-    "tags": [],
+    "tags": [
+      "surprise",
+      "twist",
+      "confused",
+      "unexpected"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Say this slowly upon opening a treasure chest full of giggling socks."
   },
   {
     "id": "phrase-005",
     "category": "phrases",
-    "text": null,
+    "text": "Better not touch that, right?",
     "image": "/assets/cards/phrases/phrase-005.png",
-    "tags": [],
+    "tags": [
+      "caution",
+      "temptation",
+      "danger",
+      "curiosity"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Ask a friend this right before poking a shiny, humming red button."
   },
   {
     "id": "phrase-006",
     "category": "phrases",
-    "text": null,
+    "text": "Look at that!",
     "image": "/assets/cards/phrases/phrase-006.png",
-    "tags": [],
+    "tags": [
+      "wonder",
+      "discovery",
+      "excited",
+      "pointing"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Shout this while grabbing your friend's sleeve to point at something impossible."
   },
   {
     "id": "phrase-007",
     "category": "phrases",
-    "text": null,
+    "text": "You won't believe what I just saw",
     "image": "/assets/cards/phrases/phrase-007.png",
-    "tags": [],
+    "tags": [
+      "amazement",
+      "gossip",
+      "discovery",
+      "secret"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Burst through the door out of breath and tell everyone this dramatic line."
   },
   {
     "id": "phrase-008",
     "category": "phrases",
-    "text": null,
+    "text": "I have no idea what I'm doing",
     "image": "/assets/cards/phrases/phrase-008.png",
-    "tags": [],
+    "tags": [
+      "clueless",
+      "comedy",
+      "chaos",
+      "panic"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Mutter this while steering a runaway flying machine with too many levers."
   },
   {
     "id": "phrase-009",
     "category": "phrases",
-    "text": null,
+    "text": "The food can talk",
     "image": "/assets/cards/phrases/phrase-009.png",
-    "tags": [],
+    "tags": [
+      "absurd",
+      "magic",
+      "food",
+      "funny"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Whisper this in shock after your sandwich politely asks not to be eaten."
   },
   {
     "id": "phrase-010",
     "category": "phrases",
-    "text": null,
+    "text": "What's that smell?",
     "image": "/assets/cards/phrases/phrase-010.png",
-    "tags": [],
+    "tags": [
+      "mystery",
+      "gross",
+      "funny",
+      "curious"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Sniff the air dramatically when a suspicious green cloud drifts into the room."
   },
   {
     "id": "phrase-011",
     "category": "phrases",
-    "text": null,
+    "text": "It's my fault",
     "image": "/assets/cards/phrases/phrase-011.png",
-    "tags": [],
+    "tags": [
+      "apology",
+      "guilt",
+      "honest",
+      "mistake"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Confess this softly when a small mistake turns into a giant comical disaster."
   },
   {
     "id": "phrase-012",
     "category": "phrases",
-    "text": null,
+    "text": "I like helping",
     "image": "/assets/cards/phrases/phrase-012.png",
-    "tags": [],
+    "tags": [
+      "kindness",
+      "friendly",
+      "teamwork",
+      "cheerful"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Have a cheerful sidekick say this, even if their help accidentally causes chaos."
   },
   {
     "id": "phrase-013",
     "category": "phrases",
-    "text": null,
+    "text": "I love you",
     "image": "/assets/cards/phrases/phrase-013.png",
-    "tags": [],
+    "tags": [
+      "affection",
+      "warmth",
+      "heartfelt",
+      "friendship"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Say this warmly to a dear friend, a pet, or a favorite snack."
   },
   {
     "id": "phrase-014",
     "category": "phrases",
-    "text": null,
+    "text": "I can do it!",
     "image": "/assets/cards/phrases/phrase-014.png",
-    "tags": [],
+    "tags": [
+      "confidence",
+      "brave",
+      "determined",
+      "heroic"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Shout this proudly right before attempting a daring leap or impossible trick."
   },
   {
     "id": "phrase-015",
     "category": "phrases",
-    "text": null,
+    "text": "My tummy is rumbling",
     "image": "/assets/cards/phrases/phrase-015.png",
-    "tags": [],
+    "tags": [
+      "hungry",
+      "funny",
+      "food",
+      "relatable"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Have a character admit this during the quietest, tensest moment of the adventure."
   },
   {
     "id": "phrase-016",
     "category": "phrases",
-    "text": null,
+    "text": "I can't find my home",
     "image": "/assets/cards/phrases/phrase-016.png",
-    "tags": [],
+    "tags": [
+      "lost",
+      "sad",
+      "quest",
+      "sympathy"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Have a tiny lost creature whisper this to kick off a rescue mission."
   },
   {
     "id": "phrase-017",
     "category": "phrases",
-    "text": null,
+    "text": "I can't believe it!",
     "image": "/assets/cards/phrases/phrase-017.png",
-    "tags": [],
+    "tags": [
+      "shock",
+      "amazement",
+      "disbelief",
+      "excited"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Gasp this aloud when an ordinary object suddenly transforms into something magical."
   },
   {
     "id": "phrase-018",
     "category": "phrases",
-    "text": null,
+    "text": "That wasn't there before!",
     "image": "/assets/cards/phrases/phrase-018.png",
-    "tags": [],
+    "tags": [
+      "mystery",
+      "spooky",
+      "surprise",
+      "magic"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Point sharply when a secret staircase or glowing portal appears out of nowhere."
   },
   {
     "id": "phrase-019",
     "category": "phrases",
-    "text": null,
+    "text": "I don't want to do it alone",
     "image": "/assets/cards/phrases/phrase-019.png",
-    "tags": [],
+    "tags": [
+      "teamwork",
+      "nervous",
+      "friendship",
+      "courage"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Have someone say this to recruit an unlikely partner for a risky task."
   },
   {
     "id": "phrase-020",
     "category": "phrases",
-    "text": null,
+    "text": "No one's going to believe this",
     "image": "/assets/cards/phrases/phrase-020.png",
-    "tags": [],
+    "tags": [
+      "unbelievable",
+      "weird",
+      "magic",
+      "amazement"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Think this while witnessing a bizarre event with no camera in sight."
   },
   {
     "id": "phrase-021",
     "category": "phrases",
-    "text": null,
+    "text": "I've got an idea!",
     "image": "/assets/cards/phrases/phrase-021.png",
-    "tags": [],
+    "tags": [
+      "clever",
+      "plan",
+      "excited",
+      "solution"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Snap your fingers and shout this right when everyone thinks they are trapped."
   },
   {
     "id": "phrase-022",
     "category": "phrases",
-    "text": null,
+    "text": "Oops, I think I broke something!",
     "image": "/assets/cards/phrases/phrase-022.png",
-    "tags": [],
+    "tags": [
+      "clumsy",
+      "accident",
+      "comedy",
+      "trouble"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Say this sheepishly right after a loud crash echoes through a quiet museum."
   },
   {
     "id": "phrase-023",
     "category": "phrases",
-    "text": null,
+    "text": "What a surprise to see you here",
     "image": "/assets/cards/phrases/phrase-023.png",
-    "tags": [],
+    "tags": [
+      "reunion",
+      "twist",
+      "suspicious",
+      "encounter"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Have a rival or old friend say this in the strangest possible hideout."
   },
   {
     "id": "phrase-024",
     "category": "phrases",
-    "text": null,
+    "text": "Run, they're catching up with us!",
     "image": "/assets/cards/phrases/phrase-024.png",
-    "tags": [],
+    "tags": [
+      "chase",
+      "action",
+      "urgent",
+      "escape"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Yell this over your shoulder while sprinting away from something goofy or fierce."
   },
   {
     "id": "phrase-025",
     "category": "phrases",
-    "text": null,
+    "text": "That's moving!",
     "image": "/assets/cards/phrases/phrase-025.png",
-    "tags": [],
+    "tags": [
+      "startled",
+      "spooky",
+      "alive",
+      "action"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Yelp this when a statue, painting, or pile of laundry suddenly wiggles."
   },
   {
     "id": "phrase-026",
     "category": "phrases",
-    "text": null,
+    "text": "Shhh... did you hear that?",
     "image": "/assets/cards/phrases/phrase-026.png",
-    "tags": [],
+    "tags": [
+      "suspense",
+      "stealth",
+      "quiet",
+      "mystery"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Freeze mid-step and whisper this when strange footsteps echo down the hallway."
   },
   {
     "id": "phrase-027",
     "category": "phrases",
-    "text": null,
+    "text": "Has anyone seen my shoe?",
     "image": "/assets/cards/phrases/phrase-027.png",
-    "tags": [],
+    "tags": [
+      "silly",
+      "missing",
+      "comedy",
+      "chaotic"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Hop around on one foot asking this right after a wild magical chase."
   },
   {
     "id": "phrase-028",
     "category": "phrases",
-    "text": null,
+    "text": "I don't know whether to laugh or cry",
     "image": "/assets/cards/phrases/phrase-028.png",
-    "tags": [],
+    "tags": [
+      "mixed-feelings",
+      "overwhelmed",
+      "irony",
+      "funny"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Sigh this line when a silly disaster turns out weirdly wonderful anyway."
   },
   {
     "id": "phrase-029",
     "category": "phrases",
-    "text": null,
+    "text": "Look up at the sky!",
     "image": "/assets/cards/phrases/phrase-029.png",
-    "tags": [],
+    "tags": [
+      "wonder",
+      "sky",
+      "warning",
+      "spectacle"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Shout this when something floating, glowing, or raining pancakes crosses the clouds."
   },
   {
     "id": "phrase-030",
     "category": "phrases",
-    "text": null,
+    "text": "This is fun!",
     "image": "/assets/cards/phrases/phrase-030.png",
-    "tags": [],
+    "tags": [
+      "joy",
+      "playful",
+      "adventure",
+      "excited"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Laugh this out loud while everyone else is panicking on a wild ride."
   },
   {
     "id": "phrase-031",
     "category": "phrases",
-    "text": null,
+    "text": "I need help",
     "image": "/assets/cards/phrases/phrase-031.png",
-    "tags": [],
+    "tags": [
+      "rescue",
+      "urgent",
+      "stuck",
+      "teamwork"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Call this out from a silly pickle, like being tangled in giant spaghetti."
   },
   {
     "id": "phrase-032",
     "category": "phrases",
-    "text": null,
+    "text": "I want to share this joy!",
     "image": "/assets/cards/phrases/phrase-032.png",
-    "tags": [],
+    "tags": [
+      "happiness",
+      "celebration",
+      "generous",
+      "heartfelt"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Cheer this aloud when a character discovers something too wonderful to keep secret."
   },
   {
     "id": "phrase-033",
     "category": "phrases",
-    "text": null,
+    "text": "This is getting stranger and stranger",
     "image": "/assets/cards/phrases/phrase-033.png",
-    "tags": [],
+    "tags": [
+      "weird",
+      "mystery",
+      "escalating",
+      "curious"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Mutter this as the third impossible clue appears in the same room."
   },
   {
     "id": "phrase-034",
     "category": "phrases",
-    "text": null,
+    "text": "That wasn't in the plan",
     "image": "/assets/cards/phrases/phrase-034.png",
-    "tags": [],
+    "tags": [
+      "twist",
+      "plan",
+      "surprise",
+      "chaos"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Have the mastermind grumble this when an unexpected guest ruins the whole scheme."
   },
   {
     "id": "phrase-035",
     "category": "phrases",
-    "text": null,
+    "text": "I'm learning something new",
     "image": "/assets/cards/phrases/phrase-035.png",
-    "tags": [],
+    "tags": [
+      "curious",
+      "growth",
+      "discovery",
+      "optimistic"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Say this brightly while practicing a bizarre skill like dragon-wrangling or cloud-surfing."
   },
   {
     "id": "phrase-036",
     "category": "phrases",
-    "text": null,
+    "text": "I have a secret",
     "image": "/assets/cards/phrases/phrase-036.png",
-    "tags": [],
+    "tags": [
+      "mystery",
+      "whisper",
+      "confession",
+      "intrigue"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Lean in close and whisper this right before revealing a shocking plot twist."
   },
   {
     "id": "phrase-037",
     "category": "phrases",
-    "text": null,
+    "text": "I feel like someone's watching us",
     "image": "/assets/cards/phrases/phrase-037.png",
-    "tags": [],
+    "tags": [
+      "suspense",
+      "creepy",
+      "paranoid",
+      "mystery"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Whisper this nervously while glancing at portraits whose eyes might be moving."
   },
   {
     "id": "phrase-038",
     "category": "phrases",
-    "text": null,
+    "text": "What could go wrong?",
     "image": "/assets/cards/phrases/phrase-038.png",
-    "tags": [],
+    "tags": [
+      "irony",
+      "daring",
+      "comedy",
+      "foreshadowing"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Say this cheerfully one second before everything hilariously goes completely wrong."
   },
   {
     "id": "phrase-039",
     "category": "phrases",
-    "text": null,
+    "text": "Let's jump together",
     "image": "/assets/cards/phrases/phrase-039.png",
-    "tags": [],
+    "tags": [
+      "courage",
+      "teamwork",
+      "action",
+      "leap"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Hold hands at the edge of a glowing portal and count to three."
   },
   {
     "id": "phrase-040",
     "category": "phrases",
-    "text": null,
+    "text": "I'm about to cry",
     "image": "/assets/cards/phrases/phrase-040.png",
-    "tags": [],
+    "tags": [
+      "emotional",
+      "sad",
+      "dramatic",
+      "touching"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Sniffle this line during a deeply touching reunion or after dropping ice cream."
   },
   {
     "id": "phrase-041",
     "category": "phrases",
-    "text": null,
+    "text": "Oops, I almost fell!",
     "image": "/assets/cards/phrases/phrase-041.png",
-    "tags": [],
+    "tags": [
+      "clumsy",
+      "balance",
+      "funny",
+      "action"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Yelp this while wobbling dramatically on a slippery bridge or narrow rooftop."
   },
   {
     "id": "phrase-042",
     "category": "phrases",
-    "text": null,
+    "text": "Better close my eyes",
     "image": "/assets/cards/phrases/phrase-042.png",
-    "tags": [],
+    "tags": [
+      "nervous",
+      "suspense",
+      "scared",
+      "anticipation"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Think this tightly right before opening a box or blasting off into space."
   },
   {
     "id": "phrase-043",
     "category": "phrases",
-    "text": null,
+    "text": "I've got an idea!",
     "image": "/assets/cards/phrases/phrase-043.png",
-    "tags": [],
+    "tags": [
+      "clever",
+      "plan",
+      "excited",
+      "brainstorm"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Blurted out by an inventor whose eyes light up with a wild scheme."
   },
   {
     "id": "phrase-044",
     "category": "phrases",
-    "text": null,
+    "text": "I swear it wasn't me",
     "image": "/assets/cards/phrases/phrase-044.png",
-    "tags": [],
+    "tags": [
+      "guilty",
+      "denial",
+      "funny",
+      "alibi"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Shout this quickly while covered in glitter, flour, or mysterious purple paint."
   },
   {
     "id": "phrase-045",
     "category": "phrases",
-    "text": null,
+    "text": "Should I go or not?",
     "image": "/assets/cards/phrases/phrase-045.png",
-    "tags": [],
+    "tags": [
+      "hesitation",
+      "choice",
+      "curious",
+      "dilemma"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Mutter this at a crossroads where one sign says danger and one says snacks."
   },
   {
     "id": "phrase-046",
     "category": "phrases",
-    "text": null,
+    "text": "I am really scared",
     "image": "/assets/cards/phrases/phrase-046.png",
-    "tags": [],
+    "tags": [
+      "fear",
+      "spooky",
+      "honest",
+      "trembling"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Have a giant monster admit this softly when it spots a tiny spider."
   },
   {
     "id": "phrase-047",
     "category": "phrases",
-    "text": null,
+    "text": "This is not what I expected",
     "image": "/assets/cards/phrases/phrase-047.png",
-    "tags": [],
+    "tags": [
+      "surprise",
+      "twist",
+      "funny",
+      "unexpected"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Whisper this after stepping through a secret doorway into a disco for penguins."
   },
   {
     "id": "phrase-048",
     "category": "phrases",
-    "text": null,
+    "text": "Better not touch that, right?",
     "image": "/assets/cards/phrases/phrase-048.png",
-    "tags": [],
+    "tags": [
+      "caution",
+      "temptation",
+      "curious",
+      "warning"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Ask this nervously while eyeing a bubbling potion with a do-not-touch label."
   },
   {
     "id": "phrase-049",
     "category": "phrases",
-    "text": null,
+    "text": "Look at that!",
     "image": "/assets/cards/phrases/phrase-049.png",
-    "tags": [],
+    "tags": [
+      "wonder",
+      "discovery",
+      "excited",
+      "amazed"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Gasp this aloud when a hidden secret suddenly sparkles right before your eyes."
   },
   {
     "id": "phrase-050",
     "category": "phrases",
-    "text": null,
+    "text": "You won't believe what I just saw",
     "image": "/assets/cards/phrases/phrase-050.png",
-    "tags": [],
+    "tags": [
+      "amazement",
+      "story",
+      "discovery",
+      "excited"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Whisper this excitedly after peeking through a keyhole into an impossible room."
   },
   {
     "id": "twist-001",
     "category": "plot_twists",
-    "text": null,
+    "text": "Someone goes to the future",
     "image": "/assets/cards/plot_twists/twist-001.png",
-    "tags": [],
+    "tags": [
+      "future",
+      "time",
+      "tomorrow",
+      "portal",
+      "travel",
+      "forward"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What wild gadget or surprise greets them the moment they land in the future?"
   },
   {
     "id": "twist-002",
     "category": "plot_twists",
-    "text": null,
+    "text": "There is a lift that goes to a secret floor",
     "image": "/assets/cards/plot_twists/twist-002.png",
-    "tags": [],
+    "tags": [
+      "lift",
+      "elevator",
+      "secret",
+      "floor",
+      "hidden",
+      "button"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What strange world waits behind the doors of that secret floor?"
   },
   {
     "id": "twist-003",
     "category": "plot_twists",
-    "text": null,
+    "text": "A spaceship lands",
     "image": "/assets/cards/plot_twists/twist-003.png",
-    "tags": [],
+    "tags": [
+      "spaceship",
+      "aliens",
+      "ufo",
+      "rocket",
+      "lands",
+      "space"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who steps out of the smoking spaceship, and what do they want?"
   },
   {
     "id": "twist-004",
     "category": "plot_twists",
-    "text": null,
+    "text": "It starts to get really hot",
     "image": "/assets/cards/plot_twists/twist-004.png",
-    "tags": [],
+    "tags": [
+      "hot",
+      "heat",
+      "sweat",
+      "melting",
+      "burning",
+      "temperature"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What starts melting first as the heat suddenly cranks up?"
   },
   {
     "id": "twist-005",
     "category": "plot_twists",
-    "text": null,
+    "text": "Instead of talking, the characters begin to sing",
     "image": "/assets/cards/plot_twists/twist-005.png",
-    "tags": [],
+    "tags": [
+      "sing",
+      "singing",
+      "song",
+      "musical",
+      "melody",
+      "lyrics"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How do they explain an emergency when every word comes out as a song?"
   },
   {
     "id": "twist-006",
     "category": "plot_twists",
-    "text": null,
+    "text": "The characters change bodies with each other",
     "image": "/assets/cards/plot_twists/twist-006.png",
-    "tags": [],
+    "tags": [
+      "swap",
+      "bodies",
+      "switch",
+      "change",
+      "mirror",
+      "freaky"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What hilarious chaos happens the second they realize they swapped bodies?"
   },
   {
     "id": "twist-007",
     "category": "plot_twists",
-    "text": null,
+    "text": "Someone asks for help",
     "image": "/assets/cards/plot_twists/twist-007.png",
-    "tags": [],
+    "tags": [
+      "help",
+      "rescue",
+      "save",
+      "trouble",
+      "plead",
+      "assist"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who begs for help out of nowhere, and what danger are they in?"
   },
   {
     "id": "twist-008",
     "category": "plot_twists",
-    "text": null,
+    "text": "The electricity goes off",
     "image": "/assets/cards/plot_twists/twist-008.png",
-    "tags": [],
+    "tags": [
+      "electricity",
+      "blackout",
+      "dark",
+      "power",
+      "lights",
+      "flashlight"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What spooky sound echoes through the room when all the lights go out?"
   },
   {
     "id": "twist-009",
     "category": "plot_twists",
-    "text": null,
+    "text": "Someone gets sick",
     "image": "/assets/cards/plot_twists/twist-009.png",
-    "tags": [],
+    "tags": [
+      "sick",
+      "ill",
+      "fever",
+      "cough",
+      "sneeze",
+      "doctor"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What strange symptoms appear, and who has to step up to save the day?"
   },
   {
     "id": "twist-010",
     "category": "plot_twists",
-    "text": null,
+    "text": "Someone falls in love",
     "image": "/assets/cards/plot_twists/twist-010.png",
-    "tags": [],
+    "tags": [
+      "love",
+      "crush",
+      "romance",
+      "heart",
+      "kiss",
+      "adore"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who gets instant butterflies, and how does this surprise crush derail the plan?"
   },
   {
     "id": "twist-011",
     "category": "plot_twists",
-    "text": null,
+    "text": "They find an animal that came from another planet",
     "image": "/assets/cards/plot_twists/twist-011.png",
-    "tags": [],
+    "tags": [
+      "alien",
+      "animal",
+      "planet",
+      "creature",
+      "space",
+      "pet"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What bizarre superpower does this outer-space creature reveal right away?"
   },
   {
     "id": "twist-012",
     "category": "plot_twists",
-    "text": null,
+    "text": "No one can say no",
     "image": "/assets/cards/plot_twists/twist-012.png",
-    "tags": [],
+    "tags": [
+      "yes",
+      "agree",
+      "refuse",
+      "obey",
+      "spell",
+      "promise"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What outrageous favor does someone ask once nobody can say no?"
   },
   {
     "id": "twist-013",
     "category": "plot_twists",
-    "text": null,
+    "text": "A character forgets everything",
     "image": "/assets/cards/plot_twists/twist-013.png",
-    "tags": [],
+    "tags": [
+      "forgets",
+      "amnesia",
+      "memory",
+      "blank",
+      "remember",
+      "confused"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How do the others prove who they are when their friend forgets everything?"
   },
   {
     "id": "twist-014",
     "category": "plot_twists",
-    "text": null,
+    "text": "The sky turns into an ocean",
     "image": "/assets/cards/plot_twists/twist-014.png",
-    "tags": [],
+    "tags": [
+      "sky",
+      "ocean",
+      "sea",
+      "waves",
+      "swim",
+      "water"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What sea creatures swim overhead when the clouds turn into glowing waves?"
   },
   {
     "id": "twist-015",
     "category": "plot_twists",
-    "text": null,
+    "text": "The main character goes away forever",
     "image": "/assets/cards/plot_twists/twist-015.png",
-    "tags": [],
+    "tags": [
+      "leaves",
+      "vanish",
+      "forever",
+      "goodbye",
+      "gone",
+      "depart"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Why did the hero vanish for good, and who takes over the mission?"
   },
   {
     "id": "twist-016",
     "category": "plot_twists",
-    "text": null,
+    "text": "Someone steals something",
     "image": "/assets/cards/plot_twists/twist-016.png",
-    "tags": [],
+    "tags": [
+      "steals",
+      "thief",
+      "stolen",
+      "rob",
+      "missing",
+      "snatch"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What prized treasure vanishes, and who is the sneaky suspect?"
   },
   {
     "id": "twist-017",
     "category": "plot_twists",
-    "text": null,
+    "text": "It's someone's birthday",
     "image": "/assets/cards/plot_twists/twist-017.png",
-    "tags": [],
+    "tags": [
+      "birthday",
+      "party",
+      "cake",
+      "candles",
+      "gift",
+      "celebrate"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How does a surprise birthday party interrupt the middle of all the action?"
   },
   {
     "id": "twist-018",
     "category": "plot_twists",
-    "text": null,
+    "text": "The sky turns purple",
     "image": "/assets/cards/plot_twists/twist-018.png",
-    "tags": [],
+    "tags": [
+      "sky",
+      "purple",
+      "violet",
+      "clouds",
+      "glow",
+      "weird"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What strange magic is about to strike now that the whole sky turned purple?"
   },
   {
     "id": "twist-019",
     "category": "plot_twists",
-    "text": null,
+    "text": "All the animals can talk",
     "image": "/assets/cards/plot_twists/twist-019.png",
-    "tags": [],
+    "tags": [
+      "animals",
+      "talk",
+      "speak",
+      "chat",
+      "pets",
+      "voice"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What hilarious secret does a nearby animal blurt out the moment it can talk?"
   },
   {
     "id": "twist-020",
     "category": "plot_twists",
-    "text": null,
+    "text": "Someone goes to the future",
     "image": "/assets/cards/plot_twists/twist-020.png",
-    "tags": [],
+    "tags": [
+      "future",
+      "time",
+      "tomorrow",
+      "portal",
+      "travel",
+      "forward"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What wild gadget or surprise greets them the moment they land in the future?"
   },
   {
     "id": "twist-021",
     "category": "plot_twists",
-    "text": null,
+    "text": "There is a lift that goes to a secret floor",
     "image": "/assets/cards/plot_twists/twist-021.png",
-    "tags": [],
+    "tags": [
+      "lift",
+      "elevator",
+      "secret",
+      "floor",
+      "hidden",
+      "button"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What strange world waits behind the doors of that secret floor?"
   },
   {
     "id": "twist-022",
     "category": "plot_twists",
-    "text": null,
+    "text": "A spaceship lands",
     "image": "/assets/cards/plot_twists/twist-022.png",
-    "tags": [],
+    "tags": [
+      "spaceship",
+      "aliens",
+      "ufo",
+      "rocket",
+      "lands",
+      "space"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who steps out of the smoking spaceship, and what do they want?"
   },
   {
     "id": "twist-023",
     "category": "plot_twists",
-    "text": null,
+    "text": "It starts to get really hot",
     "image": "/assets/cards/plot_twists/twist-023.png",
-    "tags": [],
+    "tags": [
+      "hot",
+      "heat",
+      "sweat",
+      "melting",
+      "burning",
+      "temperature"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What starts melting first as the heat suddenly cranks up?"
   },
   {
     "id": "twist-024",
     "category": "plot_twists",
-    "text": null,
+    "text": "Instead of talking, the characters begin to sing",
     "image": "/assets/cards/plot_twists/twist-024.png",
-    "tags": [],
+    "tags": [
+      "sing",
+      "singing",
+      "song",
+      "musical",
+      "melody",
+      "lyrics"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How do they explain an emergency when every word comes out as a song?"
   },
   {
     "id": "twist-025",
     "category": "plot_twists",
-    "text": null,
+    "text": "The characters change bodies with each other",
     "image": "/assets/cards/plot_twists/twist-025.png",
-    "tags": [],
+    "tags": [
+      "swap",
+      "bodies",
+      "switch",
+      "change",
+      "mirror",
+      "freaky"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What hilarious chaos happens the second they realize they swapped bodies?"
   },
   {
     "id": "twist-026",
     "category": "plot_twists",
-    "text": null,
+    "text": "Someone asks for help",
     "image": "/assets/cards/plot_twists/twist-026.png",
-    "tags": [],
+    "tags": [
+      "help",
+      "rescue",
+      "save",
+      "trouble",
+      "plead",
+      "assist"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who begs for help out of nowhere, and what danger are they in?"
   },
   {
     "id": "twist-027",
     "category": "plot_twists",
-    "text": null,
+    "text": "All the parents in the world disappear",
     "image": "/assets/cards/plot_twists/twist-027.png",
-    "tags": [],
+    "tags": [
+      "parents",
+      "disappear",
+      "vanish",
+      "adults",
+      "kids",
+      "gone"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "With every parent vanished in a blink, what wild rule do the kids make first?"
   },
   {
     "id": "twist-028",
     "category": "plot_twists",
-    "text": null,
+    "text": "Everyone speaks in rhymes",
     "image": "/assets/cards/plot_twists/twist-028.png",
-    "tags": [],
+    "tags": [
+      "rhymes",
+      "poem",
+      "poetry",
+      "verse",
+      "rhyme",
+      "speak"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What happens when a serious argument turns into a goofy rhyming battle?"
   },
   {
     "id": "twist-029",
     "category": "plot_twists",
-    "text": null,
+    "text": "Someone finds out they have a magic power",
     "image": "/assets/cards/plot_twists/twist-029.png",
-    "tags": [],
+    "tags": [
+      "magic",
+      "power",
+      "superpower",
+      "spell",
+      "ability",
+      "discover"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What accidental spark reveals their new magic power at the worst moment?"
   },
   {
     "id": "twist-030",
     "category": "plot_twists",
-    "text": null,
+    "text": "The main character turns invisible",
     "image": "/assets/cards/plot_twists/twist-030.png",
-    "tags": [],
+    "tags": [
+      "invisible",
+      "vanish",
+      "disappear",
+      "unseen",
+      "transparent",
+      "ghost"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What sneaky trick or panic starts the second nobody can see them?"
   },
   {
     "id": "twist-031",
     "category": "plot_twists",
-    "text": null,
+    "text": "Sweets start falling from the sky",
     "image": "/assets/cards/plot_twists/twist-031.png",
-    "tags": [],
+    "tags": [
+      "sweets",
+      "candy",
+      "rain",
+      "sky",
+      "sugar",
+      "chocolate"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What sticky chaos erupts when rain turns into a storm of falling sweets?"
   },
   {
     "id": "twist-032",
     "category": "plot_twists",
-    "text": null,
+    "text": "Someone discovers a secret",
     "image": "/assets/cards/plot_twists/twist-032.png",
-    "tags": [],
+    "tags": [
+      "secret",
+      "discover",
+      "clue",
+      "hidden",
+      "truth",
+      "reveal"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What shocking secret do they uncover, and who tried to keep it hidden?"
   },
   {
     "id": "twist-033",
     "category": "plot_twists",
-    "text": null,
+    "text": "Music starts to play",
     "image": "/assets/cards/plot_twists/twist-033.png",
-    "tags": [],
+    "tags": [
+      "music",
+      "melody",
+      "play",
+      "tune",
+      "sound",
+      "rhythm"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Where is the mysterious music coming from, and does it make everyone dance?"
   },
   {
     "id": "twist-034",
     "category": "plot_twists",
-    "text": null,
+    "text": "A character falls asleep",
     "image": "/assets/cards/plot_twists/twist-034.png",
-    "tags": [],
+    "tags": [
+      "asleep",
+      "sleep",
+      "nap",
+      "snore",
+      "drowsy",
+      "dream"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Why did they suddenly conk out, and how will the others wake them up?"
   },
   {
     "id": "twist-035",
     "category": "plot_twists",
-    "text": null,
+    "text": "They see a weird coin on the ground",
     "image": "/assets/cards/plot_twists/twist-035.png",
-    "tags": [],
+    "tags": [
+      "coin",
+      "weird",
+      "ground",
+      "shiny",
+      "magic",
+      "treasure"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What strange magic triggers the instant someone picks up that weird coin?"
   },
   {
     "id": "twist-036",
     "category": "plot_twists",
-    "text": null,
+    "text": "Suddenly, they heard a loud noise",
     "image": "/assets/cards/plot_twists/twist-036.png",
-    "tags": [],
+    "tags": [
+      "noise",
+      "loud",
+      "bang",
+      "crash",
+      "boom",
+      "sound"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What caused that earth-shaking boom, and who dares to investigate first?"
   },
   {
     "id": "twist-037",
     "category": "plot_twists",
-    "text": null,
+    "text": "The food can talk",
     "image": "/assets/cards/plot_twists/twist-037.png",
-    "tags": [],
+    "tags": [
+      "food",
+      "talk",
+      "eat",
+      "speak",
+      "snack",
+      "plate"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What does their lunch yell right before anyone takes a bite?"
   },
   {
     "id": "twist-038",
     "category": "plot_twists",
-    "text": null,
+    "text": "Everyone can fly",
     "image": "/assets/cards/plot_twists/twist-038.png",
-    "tags": [],
+    "tags": [
+      "fly",
+      "flying",
+      "float",
+      "wings",
+      "sky",
+      "soar"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Where does everyone zoom off to the second gravity stops holding them down?"
   },
   {
     "id": "twist-039",
     "category": "plot_twists",
-    "text": null,
+    "text": "The clothes change colour",
     "image": "/assets/cards/plot_twists/twist-039.png",
-    "tags": [],
+    "tags": [
+      "clothes",
+      "colour",
+      "color",
+      "outfit",
+      "shift",
+      "glow"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Do their colour-changing clothes reveal their secret moods or spark a magic clue?"
   },
   {
     "id": "twist-040",
     "category": "plot_twists",
-    "text": null,
+    "text": "Someone goes to the future",
     "image": "/assets/cards/plot_twists/twist-040.png",
-    "tags": [],
+    "tags": [
+      "future",
+      "time",
+      "tomorrow",
+      "portal",
+      "travel",
+      "forward"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What wild gadget or surprise greets them the moment they land in the future?"
   },
   {
     "id": "twist-041",
     "category": "plot_twists",
-    "text": null,
+    "text": "There is a lift that goes to a secret floor",
     "image": "/assets/cards/plot_twists/twist-041.png",
-    "tags": [],
+    "tags": [
+      "lift",
+      "elevator",
+      "secret",
+      "floor",
+      "hidden",
+      "button"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What strange world waits behind the doors of that secret floor?"
   },
   {
     "id": "twist-042",
     "category": "plot_twists",
-    "text": null,
+    "text": "A spaceship lands",
     "image": "/assets/cards/plot_twists/twist-042.png",
-    "tags": [],
+    "tags": [
+      "spaceship",
+      "aliens",
+      "ufo",
+      "rocket",
+      "lands",
+      "space"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who steps out of the smoking spaceship, and what do they want?"
   },
   {
     "id": "twist-043",
     "category": "plot_twists",
-    "text": null,
+    "text": "It starts to get really hot",
     "image": "/assets/cards/plot_twists/twist-043.png",
-    "tags": [],
+    "tags": [
+      "hot",
+      "heat",
+      "sweat",
+      "melting",
+      "burning",
+      "temperature"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What starts melting first as the heat suddenly cranks up?"
   },
   {
     "id": "twist-044",
     "category": "plot_twists",
-    "text": null,
+    "text": "Instead of talking, the characters begin to sing",
     "image": "/assets/cards/plot_twists/twist-044.png",
-    "tags": [],
+    "tags": [
+      "sing",
+      "singing",
+      "song",
+      "musical",
+      "melody",
+      "lyrics"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How do they explain an emergency when every word comes out as a song?"
   },
   {
     "id": "twist-045",
     "category": "plot_twists",
-    "text": null,
+    "text": "The characters change bodies with each other",
     "image": "/assets/cards/plot_twists/twist-045.png",
-    "tags": [],
+    "tags": [
+      "swap",
+      "bodies",
+      "switch",
+      "change",
+      "mirror",
+      "freaky"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What hilarious chaos happens the second they realize they swapped bodies?"
   },
   {
     "id": "twist-046",
     "category": "plot_twists",
-    "text": null,
+    "text": "Someone asks for help",
     "image": "/assets/cards/plot_twists/twist-046.png",
-    "tags": [],
+    "tags": [
+      "help",
+      "rescue",
+      "save",
+      "trouble",
+      "plead",
+      "assist"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who begs for help out of nowhere, and what danger are they in?"
   },
   {
     "id": "state-001",
     "category": "states",
-    "text": null,
+    "text": "Bored",
     "image": "/assets/cards/states/state-001.png",
-    "tags": [],
+    "tags": [
+      "bored",
+      "boring",
+      "yawn",
+      "yawned",
+      "sighed",
+      "nothing to do",
+      "dull"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show boredom with heavy yawns, tapped pencils, or eyes wandering up to the clock."
   },
   {
     "id": "state-002",
     "category": "states",
-    "text": null,
+    "text": "Brave",
     "image": "/assets/cards/states/state-002.png",
-    "tags": [],
+    "tags": [
+      "brave",
+      "courage",
+      "bold",
+      "fearless",
+      "stepped forward",
+      "stood tall",
+      "heroic"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show courage by having them take a deep breath and step forward despite shaking knees."
   },
   {
     "id": "state-003",
     "category": "states",
-    "text": null,
+    "text": "Uncomfortable",
     "image": "/assets/cards/states/state-003.png",
-    "tags": [],
+    "tags": [
+      "uncomfortable",
+      "awkward",
+      "uneasy",
+      "squirmed",
+      "shifted",
+      "fidgeted",
+      "tugged collar"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show discomfort with shifting feet, tugged collars, or awkward glances toward the nearest exit."
   },
   {
     "id": "state-004",
     "category": "states",
-    "text": null,
+    "text": "Weak",
     "image": "/assets/cards/states/state-004.png",
-    "tags": [],
+    "tags": [
+      "weak",
+      "fragile",
+      "wobbly",
+      "trembled",
+      "collapsed",
+      "drained",
+      "shaky"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show weakness with wobbly knees, trembling hands, or a bag that suddenly feels like bricks."
   },
   {
     "id": "state-005",
     "category": "states",
-    "text": null,
+    "text": "Worried",
     "image": "/assets/cards/states/state-005.png",
-    "tags": [],
+    "tags": [
+      "worried",
+      "concerned",
+      "fret",
+      "chewed nails",
+      "furrowed brow",
+      "troubled",
+      "uneasy"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show worry with chewed nails, furrowed brows, and checking the door over and over."
   },
   {
     "id": "state-006",
     "category": "states",
-    "text": null,
+    "text": "Happy",
     "image": "/assets/cards/states/state-006.png",
-    "tags": [],
+    "tags": [
+      "happy",
+      "joyful",
+      "glad",
+      "grinned",
+      "smiled",
+      "beamed",
+      "cheerful"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show joy with bright eyes, bouncy steps, and a grin that won't fade away."
   },
   {
     "id": "state-007",
     "category": "states",
-    "text": null,
+    "text": "Confused",
     "image": "/assets/cards/states/state-007.png",
-    "tags": [],
+    "tags": [
+      "confused",
+      "puzzled",
+      "baffled",
+      "tilted head",
+      "blinked",
+      "scratched head",
+      "bewildered"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show confusion with tilted heads, wrinkled foreheads, and blinking twice at what just happened."
   },
   {
     "id": "state-008",
     "category": "states",
-    "text": null,
+    "text": "Anxious",
     "image": "/assets/cards/states/state-008.png",
-    "tags": [],
+    "tags": [
+      "anxious",
+      "nervous",
+      "jittery",
+      "sweaty palms",
+      "pounding heart",
+      "paced",
+      "panicked"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show anxiety through a pounding heart, sweaty palms, and pacing back and forth."
   },
   {
     "id": "state-009",
     "category": "states",
-    "text": null,
+    "text": "Sad",
     "image": "/assets/cards/states/state-009.png",
-    "tags": [],
+    "tags": [
+      "sad",
+      "unhappy",
+      "gloomy",
+      "tears",
+      "sniffled",
+      "drooped",
+      "heartbroken"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show sadness with drooping shoulders, watery eyes, and staring quietly down at their shoes."
   },
   {
     "id": "state-010",
     "category": "states",
-    "text": null,
+    "text": "Lonely",
     "image": "/assets/cards/states/state-010.png",
-    "tags": [],
+    "tags": [
+      "lonely",
+      "alone",
+      "isolated",
+      "empty room",
+      "silent",
+      "left out",
+      "solitary"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show loneliness with an empty chair beside them, echoing footsteps, and checking a silent phone."
   },
   {
     "id": "state-011",
     "category": "states",
-    "text": null,
+    "text": "Impressed",
     "image": "/assets/cards/states/state-011.png",
-    "tags": [],
+    "tags": [
+      "impressed",
+      "amazed",
+      "awestruck",
+      "wide eyes",
+      "dropped jaw",
+      "gasped",
+      "admired"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show amazement with wide eyes, a dropped jaw, and an accidental 'Whoa!' slipping out."
   },
   {
     "id": "state-012",
     "category": "states",
-    "text": null,
+    "text": "Jealous",
     "image": "/assets/cards/states/state-012.png",
-    "tags": [],
+    "tags": [
+      "jealous",
+      "envious",
+      "glared",
+      "narrowed eyes",
+      "crossed arms",
+      "resentful",
+      "green-eyed"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show jealousy with narrowed eyes, crossed arms, and glaring at someone else's shiny prize."
   },
   {
     "id": "state-013",
     "category": "states",
-    "text": null,
+    "text": "Comfortable",
     "image": "/assets/cards/states/state-013.png",
-    "tags": [],
+    "tags": [
+      "comfortable",
+      "cozy",
+      "snug",
+      "relaxed",
+      "curled up",
+      "at ease",
+      "warm sigh"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show comfort by sinking deep into a soft cushion and letting out a warm sigh."
   },
   {
     "id": "state-014",
     "category": "states",
-    "text": null,
+    "text": "Calm",
     "image": "/assets/cards/states/state-014.png",
-    "tags": [],
+    "tags": [
+      "calm",
+      "peaceful",
+      "serene",
+      "steady breath",
+      "relaxed",
+      "quiet",
+      "gentle"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show calm through slow, steady breaths, unclenched hands, and a soft, unhurried voice."
   },
   {
     "id": "state-015",
     "category": "states",
-    "text": null,
+    "text": "Disgusted",
     "image": "/assets/cards/states/state-015.png",
-    "tags": [],
+    "tags": [
+      "disgusted",
+      "grossed out",
+      "wrinkled nose",
+      "gagged",
+      "scrunched face",
+      "repulsed",
+      "yuck"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show disgust with a wrinkled nose, stuck-out tongue, and pushing the plate far away."
   },
   {
     "id": "state-016",
     "category": "states",
-    "text": null,
+    "text": "Embarrassed",
     "image": "/assets/cards/states/state-016.png",
-    "tags": [],
+    "tags": [
+      "embarrassed",
+      "ashamed",
+      "blushed",
+      "red cheeks",
+      "hid face",
+      "stammered",
+      "awkward"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show embarrassment with hot red cheeks, hiding behind hands, and wishing the floor would open."
   },
   {
     "id": "state-017",
     "category": "states",
-    "text": null,
+    "text": "Guilty",
     "image": "/assets/cards/states/state-017.png",
-    "tags": [],
+    "tags": [
+      "guilty",
+      "regretful",
+      "avoided gaze",
+      "gulped",
+      "sweated",
+      "hid hands",
+      "sorry"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show guilt with dodging eyes, sweating palms, and hiding something quickly behind their back."
   },
   {
     "id": "state-018",
     "category": "states",
-    "text": null,
+    "text": "Happy",
     "image": "/assets/cards/states/state-018.png",
-    "tags": [],
+    "tags": [
+      "happy",
+      "delighted",
+      "laughed",
+      "hummed",
+      "giggled",
+      "spun around",
+      "overjoyed"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show happiness through bubbly laughter, humming a tune, or spinning around the room."
   },
   {
     "id": "state-019",
     "category": "states",
-    "text": null,
+    "text": "Hungry",
     "image": "/assets/cards/states/state-019.png",
-    "tags": [],
+    "tags": [
+      "hungry",
+      "starving",
+      "growling stomach",
+      "rumbled",
+      "mouth watered",
+      "craved",
+      "famished"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show hunger with a loudly growling stomach and eyes glued to the cookie jar."
   },
   {
     "id": "state-020",
     "category": "states",
-    "text": null,
+    "text": "Satisfied",
     "image": "/assets/cards/states/state-020.png",
-    "tags": [],
+    "tags": [
+      "satisfied",
+      "content",
+      "pleased",
+      "nodded",
+      "leaned back",
+      "warm smile",
+      "fulfilled"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show satisfaction with a proud nod, happy sigh, and leaning back to admire their work."
   },
   {
     "id": "state-021",
     "category": "states",
-    "text": null,
+    "text": "Suspicious",
     "image": "/assets/cards/states/state-021.png",
-    "tags": [],
+    "tags": [
+      "suspicious",
+      "doubtful",
+      "squinted",
+      "raised eyebrow",
+      "peeked",
+      "wary",
+      "distrustful"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show suspicion with squinting eyes, raised eyebrows, and peeking cautiously around the corner."
   },
   {
     "id": "state-022",
     "category": "states",
-    "text": null,
+    "text": "Tired",
     "image": "/assets/cards/states/state-022.png",
-    "tags": [],
+    "tags": [
+      "tired",
+      "sleepy",
+      "exhausted",
+      "yawned",
+      "drooping eyelids",
+      "dragged feet",
+      "weary"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show tiredness with drooping eyelids, dragging feet, and stifling a giant yawn."
   },
   {
     "id": "state-023",
     "category": "states",
-    "text": null,
+    "text": "Proud",
     "image": "/assets/cards/states/state-023.png",
-    "tags": [],
+    "tags": [
+      "proud",
+      "accomplished",
+      "beamed",
+      "stood tall",
+      "puffed chest",
+      "triumphant",
+      "glowed"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show pride by standing tall, puffing out their chest, and beaming at their trophy."
   },
   {
     "id": "state-024",
     "category": "states",
-    "text": null,
+    "text": "Restless",
     "image": "/assets/cards/states/state-024.png",
-    "tags": [],
+    "tags": [
+      "restless",
+      "fidgety",
+      "antsy",
+      "tapped foot",
+      "paced",
+      "twitched",
+      "impatient"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show restlessness with tapping feet, pacing the floor, and twisting around in their chair."
   },
   {
     "id": "state-025",
     "category": "states",
-    "text": null,
+    "text": "In pain",
     "image": "/assets/cards/states/state-025.png",
-    "tags": [],
+    "tags": [
+      "in pain",
+      "hurt",
+      "ached",
+      "winced",
+      "groaned",
+      "clutched",
+      "sore"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show pain through a sharp wince, tightly shut eyes, and clutching the sore spot."
   },
   {
     "id": "state-026",
     "category": "states",
-    "text": null,
+    "text": "Scared",
     "image": "/assets/cards/states/state-026.png",
-    "tags": [],
+    "tags": [
+      "scared",
+      "afraid",
+      "frightened",
+      "shivered",
+      "trembled",
+      "gasped",
+      "terrified"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show fear with shivering knees, wide eyes, and pulling the blanket up to their nose."
   },
   {
     "id": "state-027",
     "category": "states",
-    "text": null,
+    "text": "Tense",
     "image": "/assets/cards/states/state-027.png",
-    "tags": [],
+    "tags": [
+      "tense",
+      "stiff",
+      "tight",
+      "clenched fists",
+      "held breath",
+      "rigid",
+      "on edge"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show tension with stiff shoulders, clenched fists, and holding their breath like a coiled spring."
   },
   {
     "id": "state-028",
     "category": "states",
-    "text": null,
+    "text": "Curious",
     "image": "/assets/cards/states/state-028.png",
-    "tags": [],
+    "tags": [
+      "curious",
+      "inquisitive",
+      "wondered",
+      "leaned in",
+      "peeked",
+      "explored",
+      "questioned"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show curiosity by leaning in close, peeking inside the box, and asking endless questions."
   },
   {
     "id": "state-029",
     "category": "states",
-    "text": null,
+    "text": "Bored",
     "image": "/assets/cards/states/state-029.png",
-    "tags": [],
+    "tags": [
+      "bored",
+      "boring",
+      "sighed",
+      "drummed fingers",
+      "slumped",
+      "uninterested",
+      "yawned"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Don't say 'bored'—show a long sigh, slumped chin, and fingers drumming the desk."
   },
   {
     "id": "state-030",
     "category": "states",
-    "text": null,
+    "text": "Brave",
     "image": "/assets/cards/states/state-030.png",
-    "tags": [],
+    "tags": [
+      "brave",
+      "courageous",
+      "bold",
+      "squared shoulders",
+      "steady eyes",
+      "daring",
+      "fearless"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show bravery through steady eyes, squared shoulders, and a bold step into the unknown."
   },
   {
     "id": "state-031",
     "category": "states",
-    "text": null,
+    "text": "Uncomfortable",
     "image": "/assets/cards/states/state-031.png",
-    "tags": [],
+    "tags": [
+      "uncomfortable",
+      "uneasy",
+      "awkward",
+      "squirmed",
+      "fiddled",
+      "shifted",
+      "ill at ease"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Don't say 'uncomfortable'—let them squirm in their seat and nervously fiddle with their sleeves."
   },
   {
     "id": "state-032",
     "category": "states",
-    "text": null,
+    "text": "Weak",
     "image": "/assets/cards/states/state-032.png",
-    "tags": [],
+    "tags": [
+      "weak",
+      "feeble",
+      "shaky",
+      "heavy arms",
+      "leaned",
+      "exhausted",
+      "faint"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show drained strength through heavy arms, shaky steps, and leaning against the nearest wall."
   },
   {
     "id": "state-033",
     "category": "states",
-    "text": null,
+    "text": "Worried",
     "image": "/assets/cards/states/state-033.png",
-    "tags": [],
+    "tags": [
+      "worried",
+      "anxious",
+      "fidgeted",
+      "knots in stomach",
+      "fretted",
+      "nervous",
+      "concerned"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Skip 'worried'—show racing thoughts, fidgeting hands, and a stomach full of nervous knots."
   },
   {
     "id": "state-034",
     "category": "states",
-    "text": null,
+    "text": "Happy",
     "image": "/assets/cards/states/state-034.png",
-    "tags": [],
+    "tags": [
+      "happy",
+      "cheerful",
+      "beamed",
+      "giggled",
+      "springy steps",
+      "joyful",
+      "bright"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Don't just say 'happy'—show beaming cheeks, cheerful giggles, and springy footsteps."
   },
   {
     "id": "state-035",
     "category": "states",
-    "text": null,
+    "text": "Confused",
     "image": "/assets/cards/states/state-035.png",
-    "tags": [],
+    "tags": [
+      "confused",
+      "puzzled",
+      "squinted",
+      "scratched head",
+      "muttered",
+      "perplexed",
+      "lost"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Skip 'confused'—have them scratch their head, squint hard, and mutter a puzzled 'Wait, what?'"
   },
   {
     "id": "state-036",
     "category": "states",
-    "text": null,
+    "text": "Anxious",
     "image": "/assets/cards/states/state-036.png",
-    "tags": [],
+    "tags": [
+      "anxious",
+      "nervous",
+      "bouncing knee",
+      "shallow breath",
+      "darting eyes",
+      "uneasy",
+      "on edge"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show nerves with bouncing knees, shallow breaths, and eyes darting to every tiny noise."
   },
   {
     "id": "state-037",
     "category": "states",
-    "text": null,
+    "text": "Sad",
     "image": "/assets/cards/states/state-037.png",
-    "tags": [],
+    "tags": [
+      "sad",
+      "sorrowful",
+      "wobbling lip",
+      "sniffled",
+      "heavy sigh",
+      "downcast",
+      "blue"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Don't say 'sad'—show a wobbling lip, quiet sniffles, and a heavy, silent sigh."
   },
   {
     "id": "state-038",
     "category": "states",
-    "text": null,
+    "text": "Lonely",
     "image": "/assets/cards/states/state-038.png",
-    "tags": [],
+    "tags": [
+      "lonely",
+      "alone",
+      "hugged knees",
+      "watched from afar",
+      "isolated",
+      "lonesome",
+      "abandoned"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show being alone by hugging their knees and watching others laugh from afar."
   },
   {
     "id": "state-039",
     "category": "states",
-    "text": null,
+    "text": "Impressed",
     "image": "/assets/cards/states/state-039.png",
-    "tags": [],
+    "tags": [
+      "impressed",
+      "amazed",
+      "raised eyebrows",
+      "clapped",
+      "leaned closer",
+      "wowed",
+      "stunned"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show awe through raised eyebrows, slow clapping, and leaning closer to see how it worked."
   },
   {
     "id": "state-040",
     "category": "states",
-    "text": null,
+    "text": "Jealous",
     "image": "/assets/cards/states/state-040.png",
-    "tags": [],
+    "tags": [
+      "jealous",
+      "envious",
+      "clenched jaw",
+      "fake smile",
+      "muttered",
+      "bitter",
+      "coveted"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Skip 'jealous'—show clenched jaws, a tight fake smile, and green-eyed muttering under their breath."
   },
   {
     "id": "state-041",
     "category": "states",
-    "text": null,
+    "text": "Comfortable",
     "image": "/assets/cards/states/state-041.png",
-    "tags": [],
+    "tags": [
+      "comfortable",
+      "cozy",
+      "relaxed",
+      "curled toes",
+      "easy smile",
+      "snug",
+      "settled"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show coziness with relaxed shoulders, curled-up toes, and a peaceful, easy smile."
   },
   {
     "id": "state-042",
     "category": "states",
-    "text": null,
+    "text": "Calm",
     "image": "/assets/cards/states/state-042.png",
-    "tags": [],
+    "tags": [
+      "calm",
+      "tranquil",
+      "still",
+      "quiet breathing",
+      "peaceful",
+      "unhurried",
+      "serene"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Skip 'calm'—describe still shoulders, quiet breathing, and eyes watching the world drift by."
   },
   {
     "id": "state-043",
     "category": "states",
-    "text": null,
+    "text": "Disgusted",
     "image": "/assets/cards/states/state-043.png",
-    "tags": [],
+    "tags": [
+      "disgusted",
+      "revolted",
+      "scrunched face",
+      "pinched nose",
+      "gagged",
+      "gross",
+      "sickened"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Don't say 'disgusted'—show a scrunched face, gagging sound, and pinching their nose shut."
   },
   {
     "id": "state-044",
     "category": "states",
-    "text": null,
+    "text": "Embarrassed",
     "image": "/assets/cards/states/state-044.png",
-    "tags": [],
+    "tags": [
+      "embarrassed",
+      "flustered",
+      "blushing ears",
+      "stammered",
+      "stared down",
+      "red-faced",
+      "shy"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show blushing ears, stammered words, and eyes glued tightly to the carpet."
   },
   {
     "id": "state-045",
     "category": "states",
-    "text": null,
+    "text": "Guilty",
     "image": "/assets/cards/states/state-045.png",
-    "tags": [],
+    "tags": [
+      "guilty",
+      "ashamed",
+      "gulped",
+      "shuffled feet",
+      "avoided eyes",
+      "busted",
+      "remorseful"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Skip 'guilty'—show nervous gulping, shuffling feet, and avoiding everyone's gaze."
   },
   {
     "id": "state-046",
     "category": "states",
-    "text": null,
+    "text": "Happy",
     "image": "/assets/cards/states/state-046.png",
-    "tags": [],
+    "tags": [
+      "happy",
+      "thrilled",
+      "wide smile",
+      "sparkling eyes",
+      "raised fists",
+      "delighted",
+      "gleeful"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show delight with a wide smile, raised fists, and eyes sparkling like sunshine."
   },
   {
     "id": "state-047",
     "category": "states",
-    "text": null,
+    "text": "Hungry",
     "image": "/assets/cards/states/state-047.png",
-    "tags": [],
+    "tags": [
+      "hungry",
+      "ravenous",
+      "rumbling belly",
+      "watering mouth",
+      "daydreamed of food",
+      "starving",
+      "peckish"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Don't say 'hungry'—show a rumbling belly, watering mouth, and daydreaming about sizzling food."
   },
   {
     "id": "state-048",
     "category": "states",
-    "text": null,
+    "text": "Satisfied",
     "image": "/assets/cards/states/state-048.png",
-    "tags": [],
+    "tags": [
+      "satisfied",
+      "content",
+      "pleased",
+      "warm smile",
+      "relaxed",
+      "fulfilled",
+      "gratified"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Show contentment through a warm smile, relaxed arms, and a quiet 'Just right.'"
   },
   {
     "id": "state-049",
     "category": "states",
-    "text": null,
+    "text": "Suspicious",
     "image": "/assets/cards/states/state-049.png",
-    "tags": [],
+    "tags": [
+      "suspicious",
+      "skeptical",
+      "narrowed eyes",
+      "folded arms",
+      "questioned",
+      "wary",
+      "guarded"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Skip 'suspicious'—show narrowed eyes, folded arms, and questioning every tiny detail."
   },
   {
     "id": "state-050",
     "category": "states",
-    "text": null,
+    "text": "Tired",
     "image": "/assets/cards/states/state-050.png",
-    "tags": [],
+    "tags": [
+      "tired",
+      "drowsy",
+      "heavy eyelids",
+      "slumped",
+      "nodded off",
+      "sleepy",
+      "worn out"
+    ],
     "a2Level": true,
     "voice": null,
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Don't say 'tired'—show heavy eyelids, slumped posture, and nodding off mid-sentence."
   },
   {
     "id": "starter-001",
     "category": "starters",
-    "text": null,
+    "text": "In a tower that reaches the clouds...",
     "image": "/assets/cards/starters/starter-001.png",
-    "tags": [],
+    "tags": [
+      "tower",
+      "clouds",
+      "sky",
+      "heights",
+      "fantasy"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who lives way up in the clouds, and what do they drop from the window?"
   },
   {
     "id": "starter-002",
     "category": "starters",
-    "text": null,
+    "text": "It was a very cold night...",
     "image": "/assets/cards/starters/starter-002.png",
-    "tags": [],
+    "tags": [
+      "cold",
+      "night",
+      "winter",
+      "frost",
+      "darkness"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What strange sound echoes outside while everyone huddles under blankets?"
   },
   {
     "id": "starter-003",
     "category": "starters",
-    "text": null,
+    "text": "Every Monday...",
     "image": "/assets/cards/starters/starter-003.png",
-    "tags": [],
+    "tags": [
+      "monday",
+      "routine",
+      "week",
+      "habit",
+      "mystery"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What unusual thing happens like clockwork every single Monday morning?"
   },
   {
     "id": "starter-004",
     "category": "starters",
-    "text": null,
+    "text": "A flower grew in my shoe...",
     "image": "/assets/cards/starters/starter-004.png",
-    "tags": [],
+    "tags": [
+      "flower",
+      "shoe",
+      "plant",
+      "magic",
+      "surprise"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "first_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What magical power does this sneaky shoe-flower have when you put it on?"
   },
   {
     "id": "starter-005",
     "category": "starters",
-    "text": null,
+    "text": "It all started with a drawing...",
     "image": "/assets/cards/starters/starter-005.png",
-    "tags": [],
+    "tags": [
+      "drawing",
+      "art",
+      "sketch",
+      "paper",
+      "beginning"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What was drawn on the page, and why did it suddenly wiggle off the paper?"
   },
   {
     "id": "starter-006",
     "category": "starters",
-    "text": null,
+    "text": "Once a year...",
     "image": "/assets/cards/starters/starter-006.png",
-    "tags": [],
+    "tags": [
+      "year",
+      "annual",
+      "tradition",
+      "festival",
+      "rare"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What secret event happens only one special day every single year?"
   },
   {
     "id": "starter-007",
     "category": "starters",
-    "text": null,
+    "text": "Every night...",
     "image": "/assets/cards/starters/starter-007.png",
-    "tags": [],
+    "tags": [
+      "night",
+      "bedtime",
+      "darkness",
+      "routine",
+      "stars"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What mysterious thing sneaks into action the moment the lights go out?"
   },
   {
     "id": "starter-008",
     "category": "starters",
-    "text": null,
+    "text": "On a beach...",
     "image": "/assets/cards/starters/starter-008.png",
-    "tags": [],
+    "tags": [
+      "beach",
+      "sand",
+      "ocean",
+      "waves",
+      "coast"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What shiny or silly treasure just washed up onto the sandy shore?"
   },
   {
     "id": "starter-009",
     "category": "starters",
-    "text": null,
+    "text": "A long, long time ago...",
     "image": "/assets/cards/starters/starter-009.png",
-    "tags": [],
+    "tags": [
+      "ancient",
+      "past",
+      "history",
+      "fairytale",
+      "legend"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What forgotten wonder existed back when the world was brand new?"
   },
   {
     "id": "starter-010",
     "category": "starters",
-    "text": null,
+    "text": "In a world under the water...",
     "image": "/assets/cards/starters/starter-010.png",
-    "tags": [],
+    "tags": [
+      "underwater",
+      "ocean",
+      "sea",
+      "bubbles",
+      "fantasy"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How do the underwater citizens travel to school, and who is their wildest neighbor?"
   },
   {
     "id": "starter-011",
     "category": "starters",
-    "text": null,
+    "text": "In the fifth carriage of a train...",
     "image": "/assets/cards/starters/starter-011.png",
-    "tags": [],
+    "tags": [
+      "train",
+      "carriage",
+      "journey",
+      "railway",
+      "passengers"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who is sitting in the fifth carriage, and what secret luggage are they hiding?"
   },
   {
     "id": "starter-012",
     "category": "starters",
-    "text": null,
+    "text": "In a restaurant...",
     "image": "/assets/cards/starters/starter-012.png",
-    "tags": [],
+    "tags": [
+      "restaurant",
+      "food",
+      "kitchen",
+      "waiter",
+      "dining"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What bizarre dish just arrived at the table still wiggling?"
   },
   {
     "id": "starter-013",
     "category": "starters",
-    "text": null,
+    "text": "In a stuffed toy factory...",
     "image": "/assets/cards/starters/starter-013.png",
-    "tags": [],
+    "tags": [
+      "toys",
+      "factory",
+      "plush",
+      "machines",
+      "workshop"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Which newly stitched plushie just blinked its button eyes and jumped off the belt?"
   },
   {
     "id": "starter-014",
     "category": "starters",
-    "text": null,
+    "text": "It was a normal day until...",
     "image": "/assets/cards/starters/starter-014.png",
-    "tags": [],
+    "tags": [
+      "normal",
+      "day",
+      "twist",
+      "surprise",
+      "change"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What jaw-dropping interruption turned an ordinary afternoon completely upside down?"
   },
   {
     "id": "starter-015",
     "category": "starters",
-    "text": null,
+    "text": "In a house in the countryside...",
     "image": "/assets/cards/starters/starter-015.png",
-    "tags": [],
+    "tags": [
+      "house",
+      "countryside",
+      "fields",
+      "nature",
+      "cottage"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What unusual visitor just knocked on the quiet country cottage door?"
   },
   {
     "id": "starter-016",
     "category": "starters",
-    "text": null,
+    "text": "Everything was blue...",
     "image": "/assets/cards/starters/starter-016.png",
-    "tags": [],
+    "tags": [
+      "blue",
+      "color",
+      "surreal",
+      "world",
+      "mystery"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Why did the whole world turn blue overnight, and what is the only red thing?"
   },
   {
     "id": "starter-017",
     "category": "starters",
-    "text": null,
+    "text": "In the middle of the forest...",
     "image": "/assets/cards/starters/starter-017.png",
-    "tags": [],
+    "tags": [
+      "forest",
+      "trees",
+      "woods",
+      "nature",
+      "adventure"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What hidden door or glowing creature is waiting deep between the tall trees?"
   },
   {
     "id": "starter-018",
     "category": "starters",
-    "text": null,
+    "text": "At a wedding...",
     "image": "/assets/cards/starters/starter-018.png",
-    "tags": [],
+    "tags": [
+      "wedding",
+      "party",
+      "cake",
+      "celebration",
+      "guests"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What hilarious disaster happens right before someone cuts the giant wedding cake?"
   },
   {
     "id": "starter-019",
     "category": "starters",
-    "text": null,
+    "text": "In a town where it never gets dark...",
     "image": "/assets/cards/starters/starter-019.png",
-    "tags": [],
+    "tags": [
+      "town",
+      "sunlight",
+      "daylight",
+      "bright",
+      "sleep"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How does anyone sleep in this sunny town, and what if the sun flickers?"
   },
   {
     "id": "starter-020",
     "category": "starters",
-    "text": null,
+    "text": "In the basement of the house...",
     "image": "/assets/cards/starters/starter-020.png",
-    "tags": [],
+    "tags": [
+      "basement",
+      "house",
+      "cellar",
+      "secret",
+      "shadows"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What glowing box or secret tunnel is tucked behind the dusty basement stairs?"
   },
   {
     "id": "starter-021",
     "category": "starters",
-    "text": null,
+    "text": "On holiday...",
     "image": "/assets/cards/starters/starter-021.png",
-    "tags": [],
+    "tags": [
+      "holiday",
+      "vacation",
+      "travel",
+      "trip",
+      "adventure"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Where did this trip go wonderfully wrong before anyone even unpacked?"
   },
   {
     "id": "starter-022",
     "category": "starters",
-    "text": null,
+    "text": "They said something unexpected on the radio...",
     "image": "/assets/cards/starters/starter-022.png",
-    "tags": [],
+    "tags": [
+      "radio",
+      "broadcast",
+      "news",
+      "announcement",
+      "surprise"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What shocking announcement crackled through the speakers and made everyone freeze?"
   },
   {
     "id": "starter-023",
     "category": "starters",
-    "text": null,
+    "text": "At school...",
     "image": "/assets/cards/starters/starter-023.png",
-    "tags": [],
+    "tags": [
+      "school",
+      "classroom",
+      "students",
+      "teacher",
+      "bell"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What wildly unexpected thing happened right as the morning school bell rang?"
   },
   {
     "id": "starter-024",
     "category": "starters",
-    "text": null,
+    "text": "Yesterday I went...",
     "image": "/assets/cards/starters/starter-024.png",
-    "tags": [],
+    "tags": [
+      "yesterday",
+      "journey",
+      "outing",
+      "adventure",
+      "memory"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "first_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Where did you go yesterday that nobody will ever believe?"
   },
   {
     "id": "starter-025",
     "category": "starters",
-    "text": null,
+    "text": "On a normal day, something fell from the sky...",
     "image": "/assets/cards/starters/starter-025.png",
-    "tags": [],
+    "tags": [
+      "sky",
+      "falling",
+      "surprise",
+      "mystery",
+      "object"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What landed with a giant thump, and is it alive or from outer space?"
   },
   {
     "id": "starter-026",
     "category": "starters",
-    "text": null,
+    "text": "In a faraway place...",
     "image": "/assets/cards/starters/starter-026.png",
-    "tags": [],
+    "tags": [
+      "faraway",
+      "distant",
+      "land",
+      "realm",
+      "fantasy"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What makes this distant land completely different from anywhere on our map?"
   },
   {
     "id": "starter-027",
     "category": "starters",
-    "text": null,
+    "text": "At a biscuit competition...",
     "image": "/assets/cards/starters/starter-027.png",
-    "tags": [],
+    "tags": [
+      "biscuit",
+      "competition",
+      "baking",
+      "cookies",
+      "contest"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What secret ingredient is about to win—or explode—at the big biscuit contest?"
   },
   {
     "id": "starter-028",
     "category": "starters",
-    "text": null,
+    "text": "On a boat...",
     "image": "/assets/cards/starters/starter-028.png",
-    "tags": [],
+    "tags": [
+      "boat",
+      "sea",
+      "sailing",
+      "water",
+      "voyage"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Where is this boat sailing, and what just bumped the hull from below?"
   },
   {
     "id": "starter-029",
     "category": "starters",
-    "text": null,
+    "text": "Legend says...",
     "image": "/assets/cards/starters/starter-029.png",
-    "tags": [],
+    "tags": [
+      "legend",
+      "myth",
+      "folklore",
+      "story",
+      "ancient"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What wild old legend is about to turn out completely true today?"
   },
   {
     "id": "starter-030",
     "category": "starters",
-    "text": null,
+    "text": "A very strange animal followed me home...",
     "image": "/assets/cards/starters/starter-030.png",
-    "tags": [],
+    "tags": [
+      "animal",
+      "creature",
+      "home",
+      "strange",
+      "pet"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "first_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What does this bizarre creature look like, and how will you hide it inside?"
   },
   {
     "id": "starter-031",
     "category": "starters",
-    "text": null,
+    "text": "On holiday...",
     "image": "/assets/cards/starters/starter-031.png",
-    "tags": [],
+    "tags": [
+      "holiday",
+      "vacation",
+      "travel",
+      "trip",
+      "adventure"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What unexpected souvenir or mishap kicks off this unforgettable holiday?"
   },
   {
     "id": "starter-032",
     "category": "starters",
-    "text": null,
+    "text": "They said something unexpected on the radio...",
     "image": "/assets/cards/starters/starter-032.png",
-    "tags": [],
+    "tags": [
+      "radio",
+      "broadcast",
+      "news",
+      "announcement",
+      "surprise"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What wild radio message sent the whole neighborhood scrambling into action?"
   },
   {
     "id": "starter-033",
     "category": "starters",
-    "text": null,
+    "text": "At school...",
     "image": "/assets/cards/starters/starter-033.png",
-    "tags": [],
+    "tags": [
+      "school",
+      "classroom",
+      "students",
+      "teacher",
+      "bell"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Which classroom mystery or talking pet just stole everyone's attention at school?"
   },
   {
     "id": "starter-034",
     "category": "starters",
-    "text": null,
+    "text": "Yesterday I went...",
     "image": "/assets/cards/starters/starter-034.png",
-    "tags": [],
+    "tags": [
+      "yesterday",
+      "journey",
+      "outing",
+      "adventure",
+      "memory"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "first_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What secret place did you visit yesterday, and what followed you back?"
   },
   {
     "id": "starter-035",
     "category": "starters",
-    "text": null,
+    "text": "On a normal day, something fell from the sky...",
     "image": "/assets/cards/starters/starter-035.png",
-    "tags": [],
+    "tags": [
+      "sky",
+      "falling",
+      "surprise",
+      "mystery",
+      "object"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who ran over first to inspect the mysterious thing that dropped from above?"
   },
   {
     "id": "starter-036",
     "category": "starters",
-    "text": null,
+    "text": "In a faraway place...",
     "image": "/assets/cards/starters/starter-036.png",
-    "tags": [],
+    "tags": [
+      "faraway",
+      "distant",
+      "land",
+      "realm",
+      "fantasy"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who rules this faraway place, and what silly rule must everyone obey?"
   },
   {
     "id": "starter-037",
     "category": "starters",
-    "text": null,
+    "text": "At a biscuit competition...",
     "image": "/assets/cards/starters/starter-037.png",
-    "tags": [],
+    "tags": [
+      "biscuit",
+      "competition",
+      "baking",
+      "cookies",
+      "contest"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who sabotaged the crunchy biscuits right before the judges took a bite?"
   },
   {
     "id": "starter-038",
     "category": "starters",
-    "text": null,
+    "text": "On a boat...",
     "image": "/assets/cards/starters/starter-038.png",
-    "tags": [],
+    "tags": [
+      "boat",
+      "sea",
+      "sailing",
+      "water",
+      "voyage"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What weird island just appeared through the mist right ahead of the boat?"
   },
   {
     "id": "starter-039",
     "category": "starters",
-    "text": null,
+    "text": "Legend says...",
     "image": "/assets/cards/starters/starter-039.png",
-    "tags": [],
+    "tags": [
+      "legend",
+      "myth",
+      "folklore",
+      "story",
+      "ancient"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What magical promise or spooky warning does this ancient legend whisper?"
   },
   {
     "id": "starter-040",
     "category": "starters",
-    "text": null,
+    "text": "A very strange animal followed me home...",
     "image": "/assets/cards/starters/starter-040.png",
-    "tags": [],
+    "tags": [
+      "animal",
+      "creature",
+      "home",
+      "strange",
+      "pet"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "first_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What snack does this unusual creature demand the moment it steps inside?"
   },
   {
     "id": "starter-041",
     "category": "starters",
-    "text": null,
+    "text": "In my dreams...",
     "image": "/assets/cards/starters/starter-041.png",
-    "tags": [],
+    "tags": [
+      "dreams",
+      "sleep",
+      "imagination",
+      "night",
+      "fantasy"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "first_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What impossible adventure unfolds every time you close your eyes to dream?"
   },
   {
     "id": "starter-042",
     "category": "starters",
-    "text": null,
+    "text": "Many years ago...",
     "image": "/assets/cards/starters/starter-042.png",
-    "tags": [],
+    "tags": [
+      "years",
+      "past",
+      "history",
+      "memory",
+      "story"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What secret happened back then that still echoes in the present day?"
   },
   {
     "id": "starter-043",
     "category": "starters",
-    "text": null,
+    "text": "On a faraway planet...",
     "image": "/assets/cards/starters/starter-043.png",
-    "tags": [],
+    "tags": [
+      "planet",
+      "space",
+      "aliens",
+      "galaxy",
+      "scifi"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What color is the sky on this planet, and what lives in its craters?"
   },
   {
     "id": "starter-044",
     "category": "starters",
-    "text": null,
+    "text": "Sometimes...",
     "image": "/assets/cards/starters/starter-044.png",
-    "tags": [],
+    "tags": [
+      "sometimes",
+      "mystery",
+      "moment",
+      "quirk",
+      "surprise"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What wonderfully weird thing happens only when nobody is paying attention?"
   },
   {
     "id": "starter-045",
     "category": "starters",
-    "text": null,
+    "text": "In a tower that reaches the clouds...",
     "image": "/assets/cards/starters/starter-045.png",
-    "tags": [],
+    "tags": [
+      "tower",
+      "clouds",
+      "sky",
+      "heights",
+      "fantasy"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "How many dizzying stairs lead to the top, and who awaits up there?"
   },
   {
     "id": "starter-046",
     "category": "starters",
-    "text": null,
+    "text": "It was a very cold night...",
     "image": "/assets/cards/starters/starter-046.png",
-    "tags": [],
+    "tags": [
+      "cold",
+      "night",
+      "winter",
+      "frost",
+      "darkness"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who is out braving the freezing wind, and what warm glowing secret do they find?"
   },
   {
     "id": "starter-047",
     "category": "starters",
-    "text": null,
+    "text": "Every Monday...",
     "image": "/assets/cards/starters/starter-047.png",
-    "tags": [],
+    "tags": [
+      "monday",
+      "routine",
+      "week",
+      "habit",
+      "mystery"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Why does everyone in town lock their hats away every single Monday?"
   },
   {
     "id": "starter-048",
     "category": "starters",
-    "text": null,
+    "text": "A flower grew in my shoe...",
     "image": "/assets/cards/starters/starter-048.png",
-    "tags": [],
+    "tags": [
+      "flower",
+      "shoe",
+      "plant",
+      "magic",
+      "surprise"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "first_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Where does this talking shoe-flower insist you walk today?"
   },
   {
     "id": "starter-049",
     "category": "starters",
-    "text": null,
+    "text": "It all started with a drawing...",
     "image": "/assets/cards/starters/starter-049.png",
-    "tags": [],
+    "tags": [
+      "drawing",
+      "art",
+      "sketch",
+      "paper",
+      "beginning"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "Who sketched the picture, and what chaos began once it came to life?"
   },
   {
     "id": "starter-050",
     "category": "starters",
-    "text": null,
+    "text": "The wind spoke for the first time...",
     "image": "/assets/cards/starters/starter-050.png",
-    "tags": [],
+    "tags": [
+      "wind",
+      "voice",
+      "nature",
+      "magic",
+      "whisper"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What urgent secret did the wind whisper to the only person listening?"
   },
   {
     "id": "starter-051",
     "category": "starters",
-    "text": null,
+    "text": "Travelling through space...",
     "image": "/assets/cards/starters/starter-051.png",
-    "tags": [],
+    "tags": [
+      "space",
+      "travel",
+      "spaceship",
+      "stars",
+      "scifi"
+    ],
     "a2Level": true,
-    "voice": null,
+    "voice": "third_person",
     "wildcard": false,
-    "notes": ""
+    "notes": "",
+    "promptHint": "What unexpected warning light just started flashing on the spaceship dashboard?"
   }
 ]

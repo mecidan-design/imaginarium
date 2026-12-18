@@ -2,7 +2,7 @@
 
 An interactive, storybook-inspired English creative writing game powered by **299 illustrated cards** across 6 enchanted decks, **7 authentic classroom modes**, live **CEFR A1–B2 story evaluation** with **7 storytelling pillars & 5/5 unlockable medals**, **`✦✦✦ Creative Spark`** assistance, and frictionless **Word (`.docx`) & Email Draft** delivery.
 
-- Live demo target: [https://mecidesign.com/imaginarium-demo/#/](https://mecidesign.com/imaginarium-demo/#/)
+- Live URL: [https://mecidesign.com/imaginarium](https://mecidesign.com/imaginarium)
 - Created by [Prof. Dan Mecikovsky](https://mecidan-design.github.io/)
 
 ## What's Inside
@@ -37,7 +37,7 @@ An interactive, storybook-inspired English creative writing game powered by **29
 # Development server
 npm run dev
 
-# Type-check & production web build (~8 MB, ready for mecidesign.com/imaginarium-demo/)
+# Type-check & production web build (~6.9 MB, ready for mecidesign.com/imaginarium)
 npm run build
 
 # Single-file offline classroom HTML build

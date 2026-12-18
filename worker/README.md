@@ -70,12 +70,12 @@ Si `"configured": true`, ¡el Worker está listo!
 
 ---
 
-### Paso 3: Activar la IA en la app (`mecidesign.com/imaginarium-demo/`)
+### Paso 3: Activar la IA en la app (`mecidesign.com/imaginarium`)
 
 Tenés **dos formas** de conectar el Worker (podés usar la primera para pruebas rápidas y la segunda para dejarlo fijo para todos tus alumnos):
 
 #### Opción A — Desde Teacher Mode (al instante, sin reconstruir)
-1. Abrí `https://mecidesign.com/imaginarium-demo/` (o tu versión local).
+1. Abrí `https://mecidesign.com/imaginarium` (o tu versión local).
 2. Entrá a **Teacher Mode**.
 3. Pegá la URL de tu Worker en el campo **AI Worker URL**:
    ```text
@@ -88,7 +88,7 @@ Tenés **dos formas** de conectar el Worker (podés usar la primera para pruebas
    ```env
    VITE_AI_WORKER_URL=https://imaginarium-ai-spark.<tu-subdominio>.workers.dev
    ```
-2. Compilá y subí la app (`npm run build`) a `mecidesign.com/imaginarium-demo/`.
+2. Compilá y subí la app (`npm run build`) a `mecidesign.com/imaginarium`.
 
 ---
 
@@ -123,7 +123,7 @@ Confirm it is healthy by opening `https://imaginarium-ai-spark.<subdomain>.worke
 ### Step 3: Connect the Worker to the Imaginarium App
 
 - **Quick setup (Teacher Mode):** Open **Teacher Mode** in the app, paste `https://imaginarium-ai-spark.<subdomain>.workers.dev` into the **AI Worker URL** setting, and save.
-- **Permanent deploy (`mecidesign.com/imaginarium-demo/`):** Add the URL to `.env` in the project root before building:
+- **Permanent deploy (`mecidesign.com/imaginarium`):** Add the URL to `.env` in the project root before building:
   ```env
   VITE_AI_WORKER_URL=https://imaginarium-ai-spark.<subdomain>.workers.dev
   ```
@@ -165,6 +165,6 @@ Useful commands inside `worker/`:
 
 ### Security & Limits
 
-- **CORS Allowlist:** Configured via `ALLOWED_ORIGINS` in `wrangler.jsonc` (`https://mecidesign.com`, `https://mecidan-design.github.io`, `http://localhost:5173`, `http://localhost:3001`, plus `Origin: null` for offline single-file HTML demos). If you host the app on a new domain, add it to `ALLOWED_ORIGINS` and re-run `npx wrangler deploy`.
+- **CORS Allowlist:** Configured via `ALLOWED_ORIGINS` in `wrangler.jsonc` (`https://mecidesign.com`, `http://mecidesign.com`, `https://mecidan-design.github.io`, `http://localhost:5173`, `http://localhost:4173`, `http://localhost:3001`, plus `Origin: null` for offline single-file HTML demos). If you host the app on a new domain, add it to `ALLOWED_ORIGINS` and re-run `npx wrangler deploy`.
 - **Body Size Limit:** Requests larger than **32 KB** are rejected immediately with `413 Payload Too Large`.
 - **Observability:** Workers Logs & Traces are enabled in `wrangler.jsonc` with structured JSON logs and `X-Request-Id` response headers.

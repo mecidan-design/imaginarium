@@ -108,7 +108,7 @@ interface CorsResolution {
 }
 
 const SERVICE_NAME = "imaginarium-ai-spark";
-const DEFAULT_GEMINI_MODEL = "gemini-2.5-flash";
+const DEFAULT_GEMINI_MODEL = "gemini-flash-lite-latest";
 const DEFAULT_ALLOWED_ORIGINS = [
   "https://mecidesign.com",
   "https://mecidan-design.github.io",
@@ -645,19 +645,57 @@ interface GeminiCallOptions {
   maxOutputTokens: number;
 }
 
-async function callGeminiJson(options: GeminiCallOptions): Promise<unknown> {
+async function discoverBestFlashModel(apiKey: string): Promise<string | null> {
+  try {
+    const res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(apiKey)}`
+    );
+    if (!res.ok) return null;
+    const data = (await res.json()) as {
+      models?: Array<{ name?: string; supportedGenerationMethods?: string[] }>;
+    };
+    const candidates = (data.models ?? [])
+      .filter(
+        (m) =>
+          typeof m.name === "string" &&
+          Array.isArray(m.supportedGenerationMethods) &&
+          m.supportedGenerationMethods.includes("generateContent")
+      )
+      .map((m) => (m.name as string).replace(/^models\//, ""));
+
+    const preferredOrder = [
+      (n: string) => n === "gemini-flash-latest",
+      (n: string) => /^gemini-[\d.]+-flash$/.test(n) && !n.includes("2.0"),
+      (n: string) => /^gemini-[\d.]+-flash-lite$/.test(n),
+      (n: string) => n.includes("flash") && !n.includes("image") && !n.includes("audio") && !n.includes("tts"),
+      (n: string) => n.startsWith("gemini-"),
+    ];
+
+    for (const matcher of preferredOrder) {
+      const hits = candidates.filter(matcher).sort().reverse();
+      if (hits.length > 0) return hits[0];
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+async function callGeminiJson(
+  options: GeminiCallOptions,
+  allowModelFallback = true,
+  disableThinking = true
+): Promise<unknown> {
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
     options.model
   )}:generateContent?key=${encodeURIComponent(options.apiKey)}`;
 
-  // For Gemini 2.5 models, disable thinking tokens so the full output token
-  // budget is reserved for the JSON payload and classroom latency stays low.
   const generationConfig: Record<string, unknown> = {
     responseMimeType: "application/json",
     temperature: options.temperature,
     maxOutputTokens: options.maxOutputTokens,
   };
-  if (options.model.includes("2.5")) {
+  if (disableThinking && options.model.includes("flash")) {
     generationConfig.thinkingConfig = { thinkingBudget: 0 };
   }
 
@@ -715,6 +753,19 @@ async function callGeminiJson(options: GeminiCallOptions): Promise<unknown> {
 
   if (!upstreamResponse.ok) {
     const upstreamStatus = upstreamResponse.status;
+    if (upstreamStatus === 400 && disableThinking) {
+      return callGeminiJson(options, allowModelFallback, false);
+    }
+    if ((upstreamStatus === 503 || upstreamStatus === 429) && allowModelFallback) {
+      await new Promise((resolve) => setTimeout(resolve, 1200));
+      return callGeminiJson(options, false, disableThinking);
+    }
+    if (upstreamStatus === 404 && allowModelFallback) {
+      const discovered = await discoverBestFlashModel(options.apiKey);
+      if (discovered && discovered !== options.model) {
+        return callGeminiJson({ ...options, model: discovered }, false, disableThinking);
+      }
+    }
     if (upstreamStatus === 429) {
       throw new HttpRequestError(
         "The AI mentor is momentarily busy (rate limit). Please wait a few seconds and try again.",
@@ -729,8 +780,9 @@ async function callGeminiJson(options: GeminiCallOptions): Promise<unknown> {
         "UPSTREAM_AUTH_ERROR"
       );
     }
+    const detail = parsedEnvelope.error?.message ? ` (${parsedEnvelope.error.message})` : "";
     throw new HttpRequestError(
-      `Gemini AI service returned status ${upstreamStatus}.`,
+      `Gemini AI service returned status ${upstreamStatus}${detail}.`,
       502,
       "UPSTREAM_ERROR"
     );

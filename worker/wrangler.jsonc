@@ -19,7 +19,7 @@
   // Production secret: `npx wrangler secret put GEMINI_API_KEY`
   // Local dev secret:  create `worker/.dev.vars` with `GEMINI_API_KEY=your-key`
   "vars": {
-    "GEMINI_MODEL": "gemini-2.5-flash",
+    "GEMINI_MODEL": "gemini-flash-lite-latest",
     "ALLOWED_ORIGINS": "https://mecidesign.com,http://mecidesign.com,https://mecidan-design.github.io,http://localhost:5173,http://localhost:4173,http://localhost:3001"
   }
 }

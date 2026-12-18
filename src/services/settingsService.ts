@@ -8,7 +8,8 @@ const DEFAULT_AI_WORKER_URL =
 
 const DEFAULT_GOOGLE_CLIENT_ID =
   (import.meta as ImportMeta & { env?: Record<string, string | undefined> }).env
-    ?.VITE_GOOGLE_CLIENT_ID?.trim() ?? "";
+    ?.VITE_GOOGLE_CLIENT_ID?.trim() ||
+  "1028322426405-73bkvju73jr3840ar793bu8cp3jtmd2u.apps.googleusercontent.com";
 
 export function createDefaultTeacherSettings(): TeacherSettings {
   return {

@@ -367,7 +367,7 @@ async function readBoundedJsonBody(request: Request): Promise<unknown> {
     offset += chunk.byteLength;
   }
 
-  const decoded = new TextDecoder("utf-8", { fatal: false }).decode(combined);
+  const decoded = new TextDecoder("utf-8", { fatal: false, ignoreBOM: false }).decode(combined);
   try {
     return JSON.parse(decoded) as unknown;
   } catch {

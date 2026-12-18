@@ -4,7 +4,7 @@ export const TEACHER_SETTINGS_STORAGE_KEY = "imaginarium.teacherSettings";
 
 const DEFAULT_AI_WORKER_URL =
   (import.meta as ImportMeta & { env?: Record<string, string | undefined> }).env
-    ?.VITE_AI_WORKER_URL?.trim() ?? "";
+    ?.VITE_AI_WORKER_URL?.trim() || "https://imaginarium-ai-spark.meci-dan.workers.dev";
 
 const DEFAULT_GOOGLE_CLIENT_ID =
   (import.meta as ImportMeta & { env?: Record<string, string | undefined> }).env
